@@ -84,3 +84,26 @@ Grass Type Changer lets you change the Grass Type of your town. The cheat is onl
 Mayor Permit 100% lets you finish your mayor permit instantly. The cheat is only usable if a player is loaded!
 ### Real Time Acre Editor
 The Real Time Acre Editor lets you edit your towns acre tiles. Just press onto the tiles and type in a new Acre ID. Warning Invalid acre-structures can break your save, always make save backups before using this cheat. The cheat is only usable if a player is loaded!
+## Movement Codes
+### Other Players Can't Push You
+This cheats disables other players being able to push you around.
+### Coordinate Modifier
+The Coordinate Modifier lets you move around your player without actually walking. To move around press the `A` Button and one of the Directions of the `DPad`. To modify the speed the player is moving press the Keyboard Symbol on the bottom screen while on the cheat!
+### Moonjump
+The Moonjump cheat lets you move your player up/down. To move press `L` and `DPadUp`/`DPadDown`.
+### Touch Warp
+Touch Warp lets you move around your player by tapping onto the Town Map on the bottom screen.
+### Walk Over Things
+Walk Over Things disables collisions for your player so you can walk over buildings etc. To enable/disable it press `L` + `DPadUp`.
+### Movement Changer
+Movement Changer lets you switch between swimming and walking. To switch press `B` + `L`.
+### Walk Particle Changer
+Walk Particle Changer lets you change the particles the player is creating while walking. To change the particle effect press `L` + `X` and enter a new Particle ID, then press the `Enter` Button on the right side of the keyboard to accept it.
+### Player Teleporter
+Player Teleporter lets you teleport a selected player to your position. To switch between players press `R` + `DPadLeft`. To teleport the player to you press `R` + `DPadRight`.
+### Visibility Modifier
+The Visibility Modifier lets you modify your players visibility. To change the visibility press `A` + `L`.
+### Speed Modifier
+The Speed Modifier lets you change the speed of your player (the walking speed. To change the speed press the Keyboard on the bottom screen while on the cheat. Press the `Enter` Button on the right side of the keyboard afterwards to accept it.
+### Room Warping
+Room Warping lets you warp to any room you want to. To warp to a room press `L` + `X`. The two options `Arrive at Hut` and `Return to town` will teleport every player in your session to that room.
