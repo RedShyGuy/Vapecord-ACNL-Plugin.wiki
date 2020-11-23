@@ -27,3 +27,4 @@
 
 7. Now just start your game and on the top screen should appear a blue screen for a moment, then the plugin is ready to be used!
 
+### [Continue to How to use](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use)
