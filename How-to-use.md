@@ -22,6 +22,18 @@ To open the Cheat-Menu press the `SELECT` Button.
 * [Grass Type Changer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#grass-type-changer)
 * [Mayor Permit 100%](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#mayor-permit-100)
 * [Real Time Acre Editor](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#real-time-acre-editor)
+#### 1. [Movement Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#movement-codes)
+* [Other Players Can't Push You](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#other-players-cant-push-you)
+* [Coordinate Modifier](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#coordinate-modifier)
+* [Moonjump](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#moonjump)	
+* [Touch Warp](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#touch-warp)
+* [Walk Over Things](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#walk-over-things)
+* [Movement Changer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#movement-changer)
+* [Walk Particle Changer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#walk-particle-changer)
+* [Player Teleporter](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-teleporter)
+* [Visibility Modifier](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#visibility-modifier)
+* [Speed Modifier](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#speed-modifier)
+* [Room Warping](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#room-warping)
 
 ## Save Codes
 ### Name Changer
