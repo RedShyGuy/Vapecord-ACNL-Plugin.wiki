@@ -34,6 +34,7 @@ To open the Cheat-Menu press the `SELECT` Button.
 * [Visibility Modifier](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#visibility-modifier)
 * [Speed Modifier](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#speed-modifier)
 * [Room Warping](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#room-warping)
+[How to use for other folders is still WIP, please be patient]
 
 ## Save Codes
 ### Name Changer
