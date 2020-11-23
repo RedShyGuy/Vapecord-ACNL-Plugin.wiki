@@ -14,6 +14,16 @@
 8. Now just start your game and on the top screen should appear a blue screen for a moment, then the plugin is ready to be used!
 
 ## Direct Install
-1. Download the [Universal Updater](https://universal-team.net/projects/universal-updater.html)!
-2. Open the App on your 3DS and look for the Vapecord-ACNL-Plugin, there you can install it directly on your 3DS!
+1. Make sure you have [Luma Custom Firmware](https://3ds.hacks.guide/) installed!
+2. Download the [Universal Updater](https://universal-team.net/projects/universal-updater.html) and install it on your 3DS!
+3. Open the App on your 3DS and look for the Vapecord-ACNL-Plugin, there you can install it directly on your 3DS!
+4. While in the Home Menu of your 3DS/2DS press `L` + `DPadDown` + `SELECT` to open the Rosalina Menu.
+5. Activate the Plugin Loader. (If the Plugin Loader is not present in the Rosalina Menu redo the third step!)
+6. Make sure you have the newest Version of Animal Crossing New Leaf Welcome Amiibo
+* Both of these Game Icons work!
+
+   ![](https://cdn.discordapp.com/emojis/690328140316541028.png?v=1) ![](https://cdn.discordapp.com/emojis/690327952357064825.png?v=1)
+
+
+7. Now just start your game and on the top screen should appear a blue screen for a moment, then the plugin is ready to be used!
 
