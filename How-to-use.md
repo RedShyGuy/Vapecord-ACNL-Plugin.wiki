@@ -191,3 +191,41 @@ Backup Player lets you dump your players data to the SD-Card. To dump your playe
 Restore Player lets you restore your dumped player data which is saved on the SD-Card. To restore your player just select the wanted player data you dumped and it will restore it (if there is no dump you did not create one).
 ### Player Loader
 Player Loader lets you load one of your players of your town directly without the need of Saving And Quitting the game. Just select the player you want while you are in your town.
+## Animation Codes
+### Player Selector
+Player Selector lets you select other players to put animations onto them, drop items from their location and more! To select a player press `DPadRight` + `L` and select the wanted player. To deselect the player press `DPadLeft` + `L`.
+### Anti Animation
+Anti Animations prevents other hackers to teleport you around or put animations onto you.
+### Animation Modifier
+The Animation Modifier lets you modify the current animation of the selected player. There are several animation modes which you can set with `A` + `DPadRight`. Here is a short explanation what which mode does:
+
+* Animation Mode
+
+Is the main mode, which can do almost everything and needs Animation ID's to be inputted.
+* Tool Mode
+
+The tool mode lets you spawn a given tool into the hands of your player, only Tool Item ID's work with it.
+* Snake Mode
+
+The snake mode lets you use snake animations (more precised animations), uses Snake ID's.
+* Emotion Mode
+
+The emotion mode lets you use emotions, uses Emotion ID's.
+* Sound Mode
+
+The sound mode lets you play any sound/music you want, uses Sound ID's.
+* Appearance Mode
+
+The appearance mode lets you change the selected players hairstyle, hair color and eye color, uses Hair Style/Color and Eye Color ID's
+
+If you selected the wanted mode you can now type in the wanted ID for it by pressing `A` + `DPadLeft`.
+After setting the ID you can execute the mode by pressing `A` + `B`. If you want the specific mode to be executed faster you can set the speed by pressing `A` + `DPadUp`.
+### Emotion Loop
+Emotion Loop lets you loop a selected emotion (selected in the emotion menu) if you hold down `B` while using the emotion.
+### Idle
+Idle lets you idle/reset your players animation, useful if your player is stuck and can't move anymore. To idle just press `R`
+### Slow-Motion Animations
+Slow-Motion Animations lets you slow down your players animations (which will result in a funny way of the player walking around). To enable it press `L` + `DPadLeft`.
+### Set Animations On Everyone
+Set Animations On Everyone lets you set animations on every present player at the same time. The Animation Mode is linked to the [Animation Mod](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#animation-modifier), refer to that cheat to set the Animation Mode. To put the animation onto the players press `A` + `R`. This cheat also lets you idle all the players at once with `R` + `B`. And you can also make every player fly up by pressing `Y` + `R`.
+### Seeding Codes 
