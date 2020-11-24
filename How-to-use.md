@@ -264,7 +264,7 @@ The Walking Remover lets you remove/destroy items you are walking over. To enabl
 ### Firework Seeder
 The Firework Seeder lets you change the item which will appear after a fountain firework is used up. To change the ID just go to `Change Item ID`. To spawn a fountain firework into your inventory go to `Spawn Firework to Slot 1`. Here is a GIF showing how the code changes the used fountain firework.
 
-![](ezgif.com-optimize.gif)
+![](https://raw.githubusercontent.com/RedShyGuy/Vapecord-ACNL-Plugin/master/ezgif.com-resize.gif)
 ### Map Editor
 ### Everything Seeder
 ## Drop Codes (Sub-Folder From [Seeding Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#seeding-codes))
