@@ -151,7 +151,7 @@ Duplicate Items will duplicate the item that is on your first inventory slot. To
 ### Catalog To Pockets
 Catalog To Pockets lets you spawn any item that is located in the catalog to your inventory. To open the catalog either open it the regular way (through the catalog inside the shop) or by pressing `DPadRight` + `L`. Then select the item you want and press `L` + `Y` to spawn it into your inventory.
 
-**WARNING!** Do **NOT** press the red **CRASH** box, it will **crash** your game and will force you to reboot your 3DS (will not break your game/break your 3DS, you just need to restart your 3DS, mainly annoying)
+**WARNING!** Do **NOT** press the red **CRASH** box, it will **crash** your game and will force you to reboot your 3DS (will not break your game/break your 3DS, you just need to restart your 3DS, mainly annoying).
 
 ![](https://cdn.discordapp.com/attachments/635194808859623444/780832517355208704/Snickerstream_-_17_FPS_24_11_2020_17_29_07.png)
 ### Chat Text2Item
