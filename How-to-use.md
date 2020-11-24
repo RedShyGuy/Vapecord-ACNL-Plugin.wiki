@@ -81,7 +81,6 @@ To open the Cheat-Menu press the `SELECT` Button.
 * [Meow Coupons](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#meow-coupons)
 * [Badges](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#badges)
 * [Medals](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#medals)
-* [Turnips](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#turnips)
 #### 8. [Island Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#island-codes)
 * [Fill Inv With Bonus Ore](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fill-inv-with-bonus-ore)
 * [Fill Inv With Needed Fruit](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fill-inv-with-needed-fruit)
@@ -136,8 +135,10 @@ To open the Cheat-Menu press the `SELECT` Button.
 * [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
 * [Fast Text Speed](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-text-speed)
 * [Fast Game Speed](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-game-speed)
-#### 12. [Special Codes]()
-* [Non-Hacker Commands]()
+#### 12. [Special Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#special-codes-cheats-which-arent-in-any-folders)
+* [Plugin Settings](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#plugin-settings)
+* [Random Colors](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#random-colors)
+* [Non-Hacker Commands](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#non-hacker-commands)
 
 ## Save Codes
 ### Name Changer
@@ -367,66 +368,135 @@ Fruit Tree Item Modifier lets you modify the item that is present on a tree (for
 Instant Tree Chop lets you chop trees by chopping them only once instead of the regular 3 times!
 ## Money Codes
 ### Wallet
+The Wallet cheat lets you choose a wanted amount of bells which will be transferred to your wallet.
 ### Bank
+The Bank cheat lets you choose a wanted amount of bells which will be transferred to your ABD/Bellpoint.
 ### Meow Coupons
+The Meow Coupons cheat lets you choose a wanted amount of meow coupons which will be transferred to your coupons.
 ### Badges
+The Badges cheat lets you choose of 4 different options:
+* Gold
+
+Gives you every gold badge.
+* Silver
+
+Gives you every silver badge.
+* Bronze
+
+Gives you every bronze badge.
+* None
+
+Clears your badge list.
 ### Medals
-### Turnips
+The Medals cheat lets you choose a wanted amount of medals which will be transferred to your medals.
 ## Island Codes
 ### Fill Inv With Bonus Ore
+[WIP]
 ### Fill Inv With Needed Fruit
+[WIP]
 ### Hacker Island Spoof
+[WIP]
 ### Island Country Spoof
+[WIP]
 ### Island Shop Slot Modifier
+[WIP]
 ### All Tours Selectable
+[WIP]
 ### Island Acre Modifier
+[WIP]
 ### Island Buildings Modifier
+[WIP]
 ## Fun Codes
 ### Size Codes
+[WIP]
 ### T-Pose
+[WIP]
 ### Neck Position
+[WIP]
 ### Take TPC Pic
+[WIP]
 ### Force Send Chat
+[WIP]
 ### Max Turbo Presses
+[WIP]
 ### Ultimate Party Popper
+[WIP]
 ## Extra Codes
 ### Shops Always Open
+[WIP]
 ### Shop Unlocker
+[WIP]
 ### Disable Save Menus
+[WIP]
 ### Disable Item Locks
+[WIP]
 ### Can't Fall In Holes Or Pitfalls
+[WIP]
 ### Chat Bubbles Don't Disappear
+[WIP]
 ### Multi-Presses
+[WIP]
 ### Show Mail Text
+[WIP]
 ### Water All Flowers
+[WIP]
 ### Weed Remover
+[WIP]
 ### Fish Bite Always
+[WIP]
 ### Fish Can't Be Scared
+[WIP]
 ### Edit Every Pattern
+[WIP]
 ### Grass Editor
+[WIP]
 ## Misc Codes
 ### Change Tool Animation
+[WIP]
 ### Change Gametype
+[WIP]
 ### Unbreakable Flowers
+[WIP]
 ### Weather Modifier
+[WIP]
 ### Music Speed Modifier
+[WIP]
 ### Show Players On The Map
+[WIP]
 ### Player Info
+[WIP]
 ### Disable Non-Hacker Commands
+[WIP]
 ### Quick Menu
+[WIP]
 ### More Than 3 Number On Island
+[WIP]
 ### Large FOV
+[WIP]
 ### Move Furniture
+[WIP]
 ### Can Walk When Talk
+[WIP]
 ### Keyboard Extender
+[WIP]
 ### Custom Keyboard Symbols
+[WIP]
 ### Faint
+[WIP]
 ### Beans Particle Changer
+[WIP]
 ### Always Daytime
+[WIP]
 ### Fast Mode
+[WIP]
 ### Fast Text Speed
+[WIP]
 ### Fast Game Speed
+[WIP]
 ## Special Codes (**CHEATS WHICH AREN'T IN ANY FOLDERS**)
 ### Plugin Settings
+[WIP]
 ### Random Colors
+[WIP]
 ### Non-Hacker Commands
+[WIP]
