@@ -258,8 +258,13 @@ Set Animations On Everyone lets you set animations on every present player at th
 ## Seeding Codes 
 ## Seed Codes (Sub-Folder From [Seeding Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#seeding-codes))
 ### PickUp Seeder
+The PickUp Seeder lets you spawn every item to the ground by using one of the pickup modes. To set a pickup mode press `B` + `DPadRight`. After setting a pickup mode you can set an item ID by pressing `B` + `DPadLeft`. To spawn the item just press `Y` (the standard way of picking up items). You can also pickup every item that is on the ground through the PickUp Seeder by switching over to the `Remove Item` Mode by pressing `B` + `DPadDown` (to switch back to spawning items just press the keys again). You can also set the speed how fast you do the animation of the pickup mode by pressing `B` + `DPadUp`. There is also a Auto Pickup which will automatically spam the PickUp Seeder with no need of pressing `Y` anymore, to enable/disable it press `B` + `L`.
 ### Walking Remover
+The Walking Remover lets you remove/destroy items you are walking over. To enable/disable it press `B` + `R`.
 ### Firework Seeder
+The Firework Seeder lets you change the item which will appear after a fountain firework is used up. To change the ID just go to `Change Item ID`. To spawn a fountain firework into your inventory go to `Spawn Firework to Slot 1`. Here is a GIF showing how the code changes the used fountain firework.
+
+![](https://cdn.discordapp.com/attachments/635194808859623444/780879144635596830/ezgif.com-optimize.gif)
 ### Map Editor
 ### Everything Seeder
 ## Drop Codes (Sub-Folder From [Seeding Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#seeding-codes))
