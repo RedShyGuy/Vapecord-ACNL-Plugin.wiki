@@ -42,6 +42,12 @@ To open the Cheat-Menu press the `SELECT` Button.
 * [Item Settings](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#item-settings)
 * [Design Menu Changer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#design-menu-changer)
 * [Get Set](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#get-set)
+#### 4. [Player Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-codes)
+* [Wear Helmet And Accessory](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#wear-helmet-and-accessory)
+* [Player Appearance](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-appearance)
+* [Random Player](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#random-player)
+* [Player Backup](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-backup)
+* [Player Loader](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-loader)
 
 [**How to use for the other folders is still WIP, please be patient**]
 
