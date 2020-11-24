@@ -48,6 +48,14 @@ To open the Cheat-Menu press the `SELECT` Button.
 * [Random Player](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#random-player)
 * [Player Backup](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-backup)
 * [Player Loader](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-loader)
+#### 5. [Animation Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#animation-codes)
+* [Player Selector](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-selector)
+* [Anti Animation](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#anti-animation)
+* [Animation Modifier](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#animation-modifier)
+* [Emotion Loop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#emotion-loop)
+* [Idle](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#idle)
+* [Slow-Motion Animations](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#slow-motion-animations)
+* [Set Animations On Everyone](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#set-animations-on-everyone)
 
 [**How to use for the other folders is still WIP, please be patient**]
 
@@ -197,7 +205,7 @@ Player Selector lets you select other players to put animations onto them, drop 
 ### Anti Animation
 Anti Animations prevents other hackers to teleport you around or put animations onto you.
 ### Animation Modifier
-The Animation Modifier lets you modify the current animation of the selected player. There are several animation modes which you can set with `A` + `DPadRight`. Here is a short explanation what which mode does:
+The Animation Modifier lets you modify the current animation of the selected player (selectable through the [Player Selector](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-selector)). There are several animation modes which you can set with `A` + `DPadRight`. Here is a short explanation what which mode does:
 
 * Animation Mode
 
@@ -223,9 +231,9 @@ After setting the ID you can execute the mode by pressing `A` + `B`. If you want
 ### Emotion Loop
 Emotion Loop lets you loop a selected emotion (selected in the emotion menu) if you hold down `B` while using the emotion.
 ### Idle
-Idle lets you idle/reset your players animation, useful if your player is stuck and can't move anymore. To idle just press `R`
+Idle lets you idle/reset the selected players (selectable through the [Player Selector](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-selector)) animation, useful if your player is stuck and can't move anymore. To idle just press `R`
 ### Slow-Motion Animations
 Slow-Motion Animations lets you slow down your players animations (which will result in a funny way of the player walking around). To enable it press `L` + `DPadLeft`.
 ### Set Animations On Everyone
-Set Animations On Everyone lets you set animations on every present player at the same time. The Animation Mode is linked to the [Animation Mod](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#animation-modifier), refer to that cheat to set the Animation Mode. To put the animation onto the players press `A` + `R`. This cheat also lets you idle all the players at once with `R` + `B`. And you can also make every player fly up by pressing `Y` + `R`.
+Set Animations On Everyone lets you set animations on every present player at the same time. The Animation Mode is linked to the [Animation Modifier](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#animation-modifier), refer to that cheat to set the Animation Mode. To put the animation onto the players press `A` + `R`. This cheat also lets you idle all the players at once with `R` + `B`. And you can also make every player fly up by pressing `Y` + `R`.
 ### Seeding Codes 
