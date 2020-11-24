@@ -40,28 +40,28 @@ To open the Cheat-Menu press the `SELECT` Button.
 ## Save Codes
 ### Name Changer
 The Name Changer lets you change the name of the current player you are using. The cheat is only usable if a player is loaded!
-To enter the name just press `A` and enter the new name. To accept the new name press the `Enter` Button on the right side of the keyboard!
+To enter the name just press `A` and enter the new name.
 ### TPC Message Changer
 The TPC Message Changer lets you change the TPC Message of the current player you are using. The cheat is only usable if a player is loaded!
-To enter the name just press `A` and enter the new Message. To accept the new Message press the `Enter` Button on the right side of the keyboard!
+To enter the name just press `A` and enter the new Message.
 ### Save Options
 * Save Dumper
 
-The Save Dumper lets you dump your current Game Save to the SD-Card. If you dump the Game Save while in a Dream-Town you will dump the Game Save of the person you are dreaming about! The cheat is only usable if a player is loaded! To create a dump you need to name the dump, after naming it press the `Enter` Button on the right side of the keyboard to accept it and dump the Game Save!
+The Save Dumper lets you dump your current Game Save to the SD-Card. If you dump the Game Save while in a Dream-Town you will dump the Game Save of the person you are dreaming about! The cheat is only usable if a player is loaded! To create a dump you need to name the dump and it will create the Game Save Dump for you!
 * Save Restore
 
 The Save Restorer lets you restore a selected dump of a Game Save that is saved on your SD-Card. The cheat is only usable if a player is loaded! To restore the save just press onto a dump (if there is none you did not create one) and it will restore it for you.
 ### TPC Settings
 * Dump TPC Picture
 
-The TPC Picture dumper lets you dump a specific TPC Picture to the SD-Card (into `.jpg` picture format). The cheat is only usable if a player is loaded! To dump a TPC Picture just select the wanted player and name the dump how you like, after naming it press the `Enter` Button on the right side of the keyboard to accept it (if the player is not loaded it will not create a dump).
+The TPC Picture dumper lets you dump a specific TPC Picture to the SD-Card (into `.jpg` picture format). The cheat is only usable if a player is loaded! To dump a TPC Picture just select the wanted player and name the dump how you like (if the player is not loaded it will not create a dump).
 * Restore TPC Picture
 
 The TPC Picture Restorer lets you restore a selected TPC Picture that is saved on your SD-Card. The cheat is only usable if a player is loaded! To restore a TPC Picture just select the wanted TPC Picture (if there is none you did not create one) and it will restore it onto your TPC Image!
 ### Design Dumper
 * Dump Design
 
-The Design Dumper lets you dump one of your designs to your SD-Card. The cheat is only usable if a player is loaded! To dump a design just select the wanted design and name the dump how you like, after naming it press the `Enter` Button on the right side of the keyboard to accept it.
+The Design Dumper lets you dump one of your designs to your SD-Card. The cheat is only usable if a player is loaded! To dump a design just select the wanted design and name the dump how you like.
 * Restore Design
 
 The Design Restorer lets you restore a selected design that is saved on your SD-Card. The cheat is only usable if a player is loaded! To restore a design just select the wanted design (if there is none you did not create one) and it will restore it onto the selected design slot!
@@ -70,13 +70,13 @@ Emotion List lets you fill/clear your Emotion List. The cheat is only usable if 
 ### Encyclopedia List
 The Encyclopedia List lets you fill/clear your Encyclopedia List. The cheat is only usable if a player is loaded!
 ### Dream Code Modifier
-The Dream Code Modifier lets you modify your current Dream Code. The cheat is only usable if a player is loaded and if you already have a Dream Code! To enter a new Dream Code just type in the new 12 Digit Dream Code and press the `Enter` Button on the right side of the keyboard.
+The Dream Code Modifier lets you modify your current Dream Code. The cheat is only usable if a player is loaded and if you already have a Dream Code! To enter a new Dream Code just type in the new 12 Digit Dream Code.
 ### Debug Menu
 The Debug Menu is an unused menu in New Leaf, the correct name is "Census Menu". It is present in the TPC Menu. The cheat is only usable if a player is loaded!
 ### Bulletin Board Dumper
 * Backup Message
 
-Backup Message lets you dump a selected Bulletin Board Message to your SD-Card. The cheat is only usable if a player is loaded! To use it just select a message and name the dump how you like, after naming it press the `Enter` Button on the right side of the keyboard to accept it.
+Backup Message lets you dump a selected Bulletin Board Message to your SD-Card. The cheat is only usable if a player is loaded! To use it just select a message and name the dump how you like.
 * Restore Message
 
 Restore Message lets you restore a wanted Bulletin Board Message that is saved on your SD-Card. The cheat is only usable if a player is loaded! To restore a dump just select the wanted dump (if there is none you did not create one) and it will restore it onto the selected message slot!
@@ -112,12 +112,68 @@ Walk Over Things disables collisions for your player so you can walk over buildi
 ### Movement Changer
 Movement Changer lets you switch between swimming and walking. To switch press `B` + `L`.
 ### Walk Particle Changer
-Walk Particle Changer lets you change the particles the player is creating while walking. To change the particle effect press `L` + `X` and enter a new Particle ID, then press the `Enter` Button on the right side of the keyboard to accept it.
+Walk Particle Changer lets you change the particles the player is creating while walking. To change the particle effect press `L` + `X` and enter a new Particle ID.
 ### Player Teleporter
 Player Teleporter lets you teleport a selected player to your position. To switch between players press `R` + `DPadLeft`. To teleport the player to you press `R` + `DPadRight`.
 ### Visibility Modifier
 The Visibility Modifier lets you modify your players visibility. To change the visibility press `A` + `L`.
 ### Speed Modifier
-The Speed Modifier lets you change the speed of your player (the walking speed. To change the speed press the Keyboard on the bottom screen while on the cheat. Press the `Enter` Button on the right side of the keyboard afterwards to accept it.
+The Speed Modifier lets you change the speed of your player (the walking speed. To change the speed press the Keyboard on the bottom screen while on the cheat and type in a speed value.
 ### Room Warping
 Room Warping lets you warp to any room you want to. To warp to a room press `L` + `X`. The two options `Arrive at Hut` and `Return to town` will teleport every player in your session to that room.
+## Inventory Codes
+### Text To Items
+* Write Item in first slot
+
+Text To Items lets you spawn an item into the first slot of your inventory by pressing `X` + `DPadRight` and typing in the item ID you want.
+* Write Item Set to Inventory
+
+Write Item Set will fill your inventory with a set starting with the ID you type in by pressing `X` + `DPadUp`. For example type in `2117` and the set will be `2117`;`2118`;`2119`;etc..
+* Write Item you are standing on
+
+This will write the item your player is standing on to the first slot of your inventory by pressing `X` + `DPadDown`.
+### Duplicate Items
+Duplicate Items will duplicate the item that is on your first inventory slot. To duplicate it to the second slot press `R`, to fill your whole inventory with that item press `R` + `X`.
+### Catalog To Pockets
+Catalog To Pockets lets you spawn any item that is located in the catalog to your inventory. To open the catalog either open it the regular way (through the catalog inside the shop) or by pressing `DPadRight` + `L`. Then select the item you want and press `L` + `Y` to spawn it into your inventory.
+
+**WARNING!** Do **NOT** press the red **CRASH** box, it will **crash** your game and will force you to reboot your 3DS (will not break your game/break your 3DS, you just need to restart your 3DS, mainly annoying)
+
+![](https://cdn.discordapp.com/attachments/635194808859623444/780832517355208704/Snickerstream_-_17_FPS_24_11_2020_17_29_07.png)
+### Chat Text2Item
+Chat Text To Item lets you spawn any item you type in the **ACNL Keyboard** into your inventory. To spawn the item type in the Item ID like the image shows and press `R` + `DPadLeft` (you do not need to send the message).
+
+![](https://cdn.discordapp.com/attachments/635194808859623444/780833468799385641/Snickerstream_-_17_FPS_24_11_2020_17_32_55.png)
+### Item Settings
+* Show Off Everything
+
+Lets you show off every item from your inventory, such as trees, tools etc.
+* Infinite Items
+
+If you drop an item from your inventory it will not disappear which lets you drop it infinite times.
+* Eat Everything
+
+Lets you eat every item from your inventory, such as trees, tools etc.
+### Design Menu Changer
+The Design Menu Changer lets you change the menu which appears if you edit designs (see image). Just change the Menu to one of the given ones or a custom one.
+
+![](https://cdn.discordapp.com/attachments/635194808859623444/780836353855193149/Snickerstream_-_17_FPS_24_11_2020_17_43_10.png)
+### Get Set
+Get Set lets you spawn a Item Set to your inventory, just press on the given sets to spawn it.
+To create a custom Item Set place the Items you want to be in the set into your inventory, then press `Backup Custom Set` and name the custom set how you want. To use the custom Item Set just go to `Restore Custom Set` and select your wanted custom set (if there is no set you did not create any).
+## Player Codes
+### Wear Helmet And Accessory
+Wear Helmet And Accessory lets you wear helmets and accessories at the same time, make sure to wear the accessory first!
+### Player Appearance
+Player Appearance lets you change your players appearance and outfit. Just select the part you want to change and type in the ID!
+### Random Player
+Random Player can randomize your outfit and whole players appearance. Just select if you only want to randomize the outfit or randomize the outfit and appearance.
+### Player Backup
+* Backup Player
+
+Backup Player lets you dump your players data to the SD-Card. To dump your player just name the dump how you like and it will create the dump for you.
+* Restore Player
+
+Restore Player lets you restore your dumped player data which is saved on the SD-Card. To restore your player just select the wanted player data you dumped and it will restore it (if there is no dump you did not create one).
+### Player Loader
+Player Loader lets you load one of your players of your town directly without the need of Saving And Quitting the game. Just select the player you want while you are in your town.
