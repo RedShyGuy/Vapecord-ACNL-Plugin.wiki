@@ -304,3 +304,65 @@ Axe Tree Shake lets you chop down trees by just shaking them.
 Fruit Tree Item Modifier lets you modify the item that is present on a tree (for example apples) to whatever Item you want! Just press `A` + `DPadLeft` to set an Item ID which should appear on every tree (not permanent, will be reverted back to previous item (for example apples) after switching off the cheat!
 ### Instant Tree Chop
 Instant Tree Chop lets you chop trees by chopping them only once instead of the regular 3 times!
+## Money Codes
+### Wallet
+### Bank
+### Meow Coupons
+### Badges
+### Medals
+### Turnips
+## Island Codes
+### Fill Inv With Bonus Ore
+### Fill Inv With Needed Fruit
+### Hacker Island Spoof
+### Island Country Spoof
+### Island Shop Slot Modifier
+### All Tours Selectable
+### Island Acre Modifier
+### Island Buildings Modifier
+## Fun Codes
+### Size Codes
+### T-Pose
+### Neck Position
+### Take TPC Pic
+### Force Send Chat
+### Max Turbo Presses
+### Ultimate Party Popper
+## Extra Codes
+### Shops Always Open
+### Shop Unlocker
+### Disable Save Menus
+### Disable Item Locks
+### Can't Fall In Holes Or Pitfalls
+### Chat Bubbles Don't Disappear
+### Multi-Presses
+### Show Mail Text
+### Water All Flowers
+### Weed Remover
+### Fish Bite Always
+### Fish Can't Be Scared
+### Edit Every Pattern
+### Grass Editor
+## Misc Codes
+### Change Tool Animation
+### Change Gametype
+### Unbreakable Flowers
+### Weather Modifier
+### Music Speed Modifier
+### Show Players On The Map
+### Player Info
+### Disable Non-Hacker Commands
+### Quick Menu
+### More Than 3 Number On Island
+### Large FOV
+### Move Furniture
+### Can Walk When Talk
+### Keyboard Extender
+### Custom Keyboard Symbols
+### Faint
+### Beans Particle Changer
+### Always Daytime
+### Fast Mode
+### Fast Text Speed
+### Fast Game Speed
+## Special Codes (**NOT A FOLDER, JUST CHEATS WHICH ARE NOT PRESENT IN ANY FOLDERS**)
