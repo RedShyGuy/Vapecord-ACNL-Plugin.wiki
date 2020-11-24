@@ -34,6 +34,14 @@ To open the Cheat-Menu press the `SELECT` Button.
 * [Visibility Modifier](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#visibility-modifier)
 * [Speed Modifier](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#speed-modifier)
 * [Room Warping](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#room-warping)
+#### 3. [Inventory Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#inventory-codes)
+* [Text To Items](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#text-to-items)
+* [Duplicate Items](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#duplicate-items)
+* [Catalog To Pockets](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#catalog-to-pockets)
+* [Chat Text2Item](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#chat-text2item)
+* [Item Settings](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#item-settings)
+* [Design Menu Changer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#design-menu-changer)
+* [Get Set](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#get-set)
 
 [**How to use for the other folders is still WIP, please be patient**]
 
