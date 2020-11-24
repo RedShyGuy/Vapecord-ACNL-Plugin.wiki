@@ -266,16 +266,41 @@ The Firework Seeder lets you change the item which will appear after a fountain 
 
 ![](https://raw.githubusercontent.com/RedShyGuy/Vapecord-ACNL-Plugin/master/ezgif.com-resize.gif)
 ### Map Editor
+The Map Editor lets you precisely spawn one or multiple items at once onto the ground. Enable/Disable it by pressing `START` + `DPadUp`. To move around press the `DPad`-Directions. To spawn the item/items press `A`. To make the spawn-size bigger/smaller to spawn more/less items press `START` + `DPadDown`. To set an Item ID you can either scroll through the Items by pressing `L`/`R` or manually set the Item ID by pressing `START` + `DPadRight`. This cheat can use the [Item Sequencer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#item-sequencer), more to that at the [Item Sequencer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#item-sequencer) part!
 ### Everything Seeder
+The Everything Seeder lets you change every item you interact with, with the chosen Item ID. To set the ID press the keyboard symbol on the bottom screen while on the cheat. To activate it hold down `L`, if you stop holding down it will not change the Items you interact with. Examples of interactions which will change through the cheat: Dropping Items, Picking Up Items, plucking weed, etc.
 ## Drop Codes (Sub-Folder From [Seeding Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#seeding-codes))
 ### Item Sequencer
+The Item Sequencer is a cheat which allows you to drop a chain of different items. To set the chain refer to [Drop Modifiers](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#drop-modifiers). If you set a chain of items and drop an item with one of the dropper cheats ([Drop Items](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#drop-items), [Auto Drop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#auto-drop), [Touch Drop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#touch-drop), [Slot Drop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#slot-drop)) it will now switch over to the next item in the chain every time you drop. 
+
+For example: Drop Chain(`2117`, `335B`, `0070`), if you now drop, the first item will be `2117`, drop again and the next one is `335B`, the next one will be `0070` and then the chain begins from the start again!
 ### Drop Modifiers
+* Change Drop Animation
+
+The drop animation is the animation which appears if you use one of the dropper cheats ([Drop Items](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#drop-items), [Auto Drop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#auto-drop), [Touch Drop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#touch-drop), [Slot Drop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#slot-drop)). To set the animation press `A` + `DPadRight` and choose the wanted animation.
+* Change Drop Radius
+
+The drop radius is how big of a radius you can drop items, the standard game only allows 3x3, the plugin will allow a far bigger radius! To set the radius just press `A` + `DPadLeft` and set the radius, there are different patterns you can choose.
+* Change Item To Replace
+
+The Item To Replace is the item that gets replaced if you drop an Item. Normally you can only replace `7FFE` (which is a Blank Spot with no item on it), but you can change it to any Item you want by pressing `A` + `DPadDown`. If you enter `FFFFFFFF` you will be able to replace every item. Example of replacing item `2117`: If you set it to `2117` you can now **only** drop items onto the item `2117`, which will replace it with the wanted item.
+* Item Sequencer
+
+Here you can set the chain for the [Item Sequencer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#item-sequencer). Just press `A` + `DPadUp` and set the items you want to use for the chain, if you want to remove items out of the chain just press onto the item you want to remove and press `B`.
 ### Drop Items
+Drop Items lets you drop items instantly with no need of opening the inventory or having items in the inventory. To set an Item ID you want to drop press `Y` + `DPadRight`. To drop the item press `L` + `DPadDown`.
 ### Auto Drop
+Auto Drop lets you drop items automatically while you walk with no need to spam buttons. To set an Item ID you want to drop press `Y` + `DPadRight`. To start/end the auto dropper press `Y` + `DPadLeft`.
 ### Touch Drop
+Touch Drop lets you drop items at the position where you tapped on the town map. To set an Item ID you want to drop press `Y` + `DPadRight`.
 ### Slot Drop
+Slot Drop lets you drop items which are selected in your inventory, just select the item and either press `R` + `Y` to single drop the item or `R` + `X` to automatically drop that item onto the ground.
 ## Tree Codes (Sub-Folder From [Seeding Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#seeding-codes))
 ### Infinite Fruit Tree
+Infinite Fruit Tree will let you shake fruit trees forever without the tree losing its fruits (or items, refer to [Fruit Tree Item Modifier](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fruit-tree-item-modifier) for more info on that).
 ### Axe Tree Shake
+Axe Tree Shake lets you chop down trees by just shaking them.
 ### Fruit Tree Item Modifier
+Fruit Tree Item Modifier lets you modify the item that is present on a tree (for example apples) to whatever Item you want! Just press `A` + `DPadLeft` to set an Item ID which should appear on every tree (not permanent, will be reverted back to previous item (for example apples) after switching off the cheat!
 ### Instant Tree Chop
+Instant Tree Chop lets you chop trees by chopping them only once instead of the regular 3 times!
