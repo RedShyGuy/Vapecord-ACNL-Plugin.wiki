@@ -236,4 +236,22 @@ Idle lets you idle/reset the selected players (selectable through the [Player Se
 Slow-Motion Animations lets you slow down your players animations (which will result in a funny way of the player walking around). To enable it press `L` + `DPadLeft`.
 ### Set Animations On Everyone
 Set Animations On Everyone lets you set animations on every present player at the same time. The Animation Mode is linked to the [Animation Modifier](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#animation-modifier), refer to that cheat to set the Animation Mode. To put the animation onto the players press `A` + `R`. This cheat also lets you idle all the players at once with `R` + `B`. And you can also make every player fly up by pressing `Y` + `R`.
-### Seeding Codes 
+## Seeding Codes 
+## Seed Codes (Sub-Folder From [Seeding Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#seeding-codes))
+### PickUp Seeder
+### Walking Remover
+### Firework Seeder
+### Map Editor
+### Everything Seeder
+## Drop Codes (Sub-Folder From [Seeding Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#seeding-codes))
+### Item Sequencer
+### Drop Modifiers
+### Drop Items
+### Auto Drop
+### Touch Drop
+### Slot Drop
+## Tree Codes (Sub-Folder From [Seeding Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#seeding-codes))
+### Infinite Fruit Tree
+### Axe Tree Shake
+### Fruit Tree Item Modifier
+### Instant Tree Chop
