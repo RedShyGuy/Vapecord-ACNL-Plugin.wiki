@@ -427,3 +427,6 @@ Instant Tree Chop lets you chop trees by chopping them only once instead of the 
 ### Fast Text Speed
 ### Fast Game Speed
 ## Special Codes (**CHEATS WHICH AREN'T IN ANY FOLDERS**)
+### Plugin Settings
+### Random Colors
+### Non-Hacker Commands
