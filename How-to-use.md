@@ -2,7 +2,10 @@
 To open the Cheat-Menu press the `SELECT` Button.
 
 **Quick Search:**
-#### 1. [Save Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#save-codes)
+
+<details>
+ <summary>1. Save Codes</summary>
+
 * [Name Changer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#name-changer)
 * [TPC Message Changer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#tpc-message-changer)
 * [Save Options](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#save-options)
@@ -22,7 +25,12 @@ To open the Cheat-Menu press the `SELECT` Button.
 * [Grass Type Changer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#grass-type-changer)
 * [Mayor Permit 100%](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#mayor-permit-100)
 * [Real Time Acre Editor](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#real-time-acre-editor)
-#### 2. [Movement Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#movement-codes)
+
+</details>
+
+<details>
+ <summary>2. Movement Codes</summary>
+
 * [Other Players Can't Push You](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#other-players-cant-push-you)
 * [Coordinate Modifier](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#coordinate-modifier)
 * [Moonjump](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#moonjump)	
@@ -34,7 +42,12 @@ To open the Cheat-Menu press the `SELECT` Button.
 * [Visibility Modifier](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#visibility-modifier)
 * [Speed Modifier](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#speed-modifier)
 * [Room Warping](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#room-warping)
-#### 3. [Inventory Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#inventory-codes)
+
+</details>
+
+<details>
+ <summary>3. Inventory Codes</summary>
+
 * [Text To Items](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#text-to-items)
 * [Duplicate Items](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#duplicate-items)
 * [Catalog To Pockets](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#catalog-to-pockets)
@@ -42,13 +55,24 @@ To open the Cheat-Menu press the `SELECT` Button.
 * [Item Settings](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#item-settings)
 * [Design Menu Changer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#design-menu-changer)
 * [Get Set](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#get-set)
-#### 4. [Player Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-codes)
+
+</details>
+
+
+<details>
+ <summary>4. Player Codes</summary>
+
 * [Wear Helmet And Accessory](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#wear-helmet-and-accessory)
 * [Player Appearance](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-appearance)
 * [Random Player](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#random-player)
 * [Player Backup](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-backup)
 * [Player Loader](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-loader)
-#### 5. [Animation Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#animation-codes)
+
+</details>
+
+<details>
+ <summary>5. Animation Codes</summary>
+
 * [Player Selector](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-selector)
 * [Anti Animation](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#anti-animation)
 * [Animation Modifier](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#animation-modifier)
@@ -56,32 +80,62 @@ To open the Cheat-Menu press the `SELECT` Button.
 * [Idle](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#idle)
 * [Slow-Motion Animations](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#slow-motion-animations)
 * [Set Animations On Everyone](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#set-animations-on-everyone)
-#### 6. [Seeding Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#seeding-codes)
-#### 6.1. [Seed Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#seed-codes-sub-folder-from-seeding-codes)
+
+</details>
+
+<details> 
+ <summary>6. Seeding Codes</summary>
+
+<details>
+ <summary>6.1. Seed Codes</summary>
+
 * [PickUp Seeder](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#pickup-seeder)
 * [Walking Remover](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#walking-remover)
 * [Firework Seeder](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#firework-seeder)
 * [Map Editor](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#map-editor)
 * [Everything Seeder](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#everything-seeder)
-#### 6.2. [Drop Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#drop-codes-sub-folder-from-seeding-codes)
+
+</details>
+
+<details>
+ <summary>6.2. Drop Codes</summary>
+
 * [Item Sequencer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#item-sequencer)
 * [Drop Modifiers](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#drop-modifiers)
 * [Drop Items](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#drop-items)
 * [Auto Drop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#auto-drop)
 * [Touch Drop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#touch-drop)
 * [Slot Drop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#slot-drop)
-#### 6.3. [Tree Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#tree-codes-sub-folder-from-seeding-codes)
+
+</details>
+
+
+<details>
+ <summary>6.3. Tree Codes</summary>
+
 * [Infinite Fruit Tree](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#infinite-fruit-tree)
 * [Axe Tree Shake](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#axe-tree-shake)
 * [Fruit Tree Item Modifier](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fruit-tree-item-modifier)
 * [Instant Tree Chop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#instant-tree-chop)
-#### 7. [Money Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#money-codes)
+
+</details>
+
+</details>
+
+<details>
+ <summary>7. Money Codes</summary>
+
 * [Wallet](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#wallet)
 * [Bank](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#bank)
 * [Meow Coupons](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#meow-coupons)
 * [Badges](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#badges)
 * [Medals](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#medals)
-#### 8. [Island Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#island-codes)
+
+</details>
+
+<details>
+ <summary>8. Island Codes</summary>
+
 * [Fill Inv With Bonus Ore](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fill-inv-with-bonus-ore)
 * [Fill Inv With Needed Fruit](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fill-inv-with-needed-fruit)
 * [Hacker Island Spoof](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#hacker-island-spoof)
@@ -90,7 +144,12 @@ To open the Cheat-Menu press the `SELECT` Button.
 * [All Tours Selectable](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#all-tours-selectable)
 * [Island Acre Modifier](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#island-acre-modifier)
 * [Island Buildings Modifier](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#island-buildings-modifier)
-#### 9. [Fun Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fun-codes)
+
+</details>
+
+<details>
+ <summary>9. Fun Codes</summary>
+
 * [Size Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#size-codes)
 * [T-Pose](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#t-pose)
 * [Neck Position](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#neck-position)
@@ -98,7 +157,12 @@ To open the Cheat-Menu press the `SELECT` Button.
 * [Force Send Chat](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#force-send-chat)
 * [Max Turbo Presses](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#max-turbo-presses)
 * [Ultimate Party Popper](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#ultimate-party-popper)
-#### 10. [Extra Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#extra-codes)
+
+</details>
+
+<details>
+ <summary>10. Extra Codes</summary>
+
 * [Shops Always Open](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#shops-always-open)
 * [Shop Unlocker](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#shop-unlocker)
 * [Disable Save Menus](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#disable-save-menus)
@@ -113,7 +177,12 @@ To open the Cheat-Menu press the `SELECT` Button.
 * [Fish Can't Be Scared](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fish-cant-be-scared)
 * [Edit Every Pattern](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#edit-every-pattern)
 * [Grass Editor](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#grass-editor)
-#### 11. [Misc Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#misc-codes)
+
+</details>
+
+<details>
+ <summary>11. Misc Codes</summary>
+
 * [Change Tool Animation](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#change-tool-animation)
 * [Change Gametype](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#change-gametype)
 * [Unbreakable Flowers](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#unbreakable-flowers)
@@ -135,10 +204,17 @@ To open the Cheat-Menu press the `SELECT` Button.
 * [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
 * [Fast Text Speed](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-text-speed)
 * [Fast Game Speed](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-game-speed)
-#### 12. [Special Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#special-codes-cheats-which-arent-in-any-folders)
+
+</details>
+
+<details>
+ <summary>12. Special Codes</summary>
+
 * [Plugin Settings](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#plugin-settings)
 * [Random Colors](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#random-colors)
 * [Non-Hacker Commands](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#non-hacker-commands)
+
+</details>
 
 ## Save Codes
 ### Name Changer
