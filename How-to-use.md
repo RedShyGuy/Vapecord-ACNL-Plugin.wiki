@@ -226,7 +226,7 @@ To enter the name just press `A` and enter the new Message.
 ### Save Options
 * Save Dumper
 
-The Save Dumper lets you dump your current Game Save to the SD-Card. If you dump the Game Save while in a Dream-Town you will dump the Game Save of the person you are dreaming about! The cheat is only usable if a player is loaded! To create a dump you need to name the dump and it will create the Game Save Dump for you!
+The Save Dumper lets you dump your current Game Save to the SD-Card. If you dump the Game Save while in a Dream-Town you will dump the Game Save of the person you are dreaming about (the same applies to you visiting other towns)! To create a dump you need to name the dump and it will create the Game Save Dump for you!
 * Save Restore
 
 The Save Restorer lets you restore a selected dump of a Game Save that is saved on your SD-Card. The cheat is only usable if a player is loaded! To restore the save just press onto a dump (if there is none you did not create one) and it will restore it for you.
