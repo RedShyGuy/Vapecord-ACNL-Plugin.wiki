@@ -229,7 +229,7 @@ To enter the name just press `A` and enter the new Message.
 The Save Dumper lets you dump your current Game Save to the SD-Card. If you dump the Game Save while in a Dream-Town you will dump the Game Save of the person you are dreaming about (the same applies to you visiting other towns)! To create a dump you need to name the dump and it will create the Game Save Dump for you!
 * Save Restore
 
-The Save Restorer lets you restore a selected dump of a Game Save that is saved on your SD-Card. The cheat is only usable if a player is loaded! To restore the save just press onto a dump (if there is none you did not create one) and it will restore it for you.
+The Save Restorer lets you restore a selected dump of a Game Save that is saved on your SD-Card. To restore the save just press onto a dump (if there is none you did not create one) while being in your own town and it will restore it for you.
 ### TPC Settings
 * Dump TPC Picture
 
@@ -467,21 +467,21 @@ Clears your badge list.
 The Medals cheat lets you choose a wanted amount of medals which will be transferred to your medals.
 ## Island Codes
 ### Fill Inv With Bonus Ore
-[WIP]
+Fill Inv With Bonus Ore will fill your inventory with the bonus ore of the current Ore-Hunter Tour.
 ### Fill Inv With Needed Fruit
-[WIP]
+Fill Inv With Needed Fruit will fill your inventory with the fruits you need for the current Labyrinth Tour.
 ### Hacker Island Spoof
-[WIP]
+Hacker Island Spoof will let you go to a custom island which is only accessible through this cheat. Just enable the cheat and go to the local online island through talking to Kappn at his boat. There will be only people who also enabled this cheat!
 ### Island Country Spoof
-[WIP]
+Island Country Spoof will let you go to others countries islands. Just type in a Country ID and go to the local online island through talking to Kappn at his boat.
 ### Island Shop Slot Modifier
-[WIP]
+Island Shop Slot Modifier lets you modify the items which are present at the island shop in the island hut. Just type in 4 Item ID's (for every different Shop Item). For others to see the changes you must be the first person on the island!
 ### All Tours Selectable
-[WIP]
+All Tours Selectable lets you unlock every single Island Tour to play. Just enable the cheat and regularly go to Leilani to view the tours list!
 ### Island Acre Modifier
-[WIP]
+Island Acre Modifier lets you modify the different acre tiles on the island. Just enable the cheat and type in the Acre ID's. For you to see it you must enable the cheat before going to the island. For others to see it too you also need to be the first person on the island.
 ### Island Buildings Modifier
-[WIP]
+Island Building Modifier lets you modify the Island Hut Building and the Lloid Gyroid on the island. Just enable the cheat and enter the Building ID and the X and Y Coordinates of the Buildings. (To know which Coordinates you need to type in see World Coordinates in the [Player Info](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-info) cheat!)
 ## Fun Codes
 ### Size Codes
 [WIP]
