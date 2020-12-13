@@ -23,6 +23,7 @@ To open the Cheat-Menu press the `SELECT` Button.
 * [Unlock QR Machine](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#unlock-qr-machine)
 * [Fill Catalog](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fill-catalog)
 * [Grass Type Changer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#grass-type-changer)
+* [House Editor](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#house-editor)
 * [Mayor Permit 100%](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#mayor-permit-100)
 * [Real Time Acre Editor](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#real-time-acre-editor)
 
@@ -130,6 +131,7 @@ To open the Cheat-Menu press the `SELECT` Button.
 * [Meow Coupons](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#meow-coupons)
 * [Badges](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#badges)
 * [Medals](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#medals)
+* [Turnips](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#turnips)
 
 </details>
 
