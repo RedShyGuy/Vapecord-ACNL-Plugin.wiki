@@ -6,5 +6,5 @@ This wiki will explain how to install the plugin and how to use the features of 
 ### [How to install](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-install)
 ### [How to use](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use)
 
-```Wiki created for Plugin-Version 1.8.1!```
+```Wiki created for Plugin-Version 1.8.2!```
 
