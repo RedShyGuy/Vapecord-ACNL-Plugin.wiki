@@ -249,7 +249,7 @@ Emotion List lets you fill/clear your Emotion List. The cheat is only usable if 
 ### Encyclopedia List
 The Encyclopedia List lets you fill/clear your Encyclopedia List. The cheat is only usable if a player is loaded!
 ### Dream Code Modifier
-The Dream Code Modifier lets you modify your current Dream Code. The cheat is only usable if a player is loaded and if you already have a Dream Code! To enter a new Dream Code just type in the new 12 Digit Dream Code.
+The Dream Code Modifier lets you modify your current Dream Code. The cheat is only usable if a player is loaded and if you already have a Dream Code! To enter a new Dream Code just type in all the 12 Digits of the Dream Code. It will not replace your Dream Code!! Other players will see the custom Dream Code in your TPC but it will not function as a new Dream Code!
 ### Debug Menu
 The Debug Menu is an unused menu in New Leaf, the correct name is "Census Menu". It is present in the TPC Menu. The cheat is only usable if a player is loaded!
 ### Bulletin Board Dumper
@@ -273,6 +273,14 @@ Unlock QR Machine lets you unlock/lock the QR Machine inside the tailor shop. Th
 Fill Catalog lets you fill/clear your Catalog. The cheat is only usable if a player is loaded!
 ### Grass Type Changer
 Grass Type Changer lets you change the Grass Type of your town. The cheat is only usable if a player is loaded!
+### House Editor
+The House Editor lets you fully customize the exterior and the interior of your player house! First select the player, then select if you want to customize the exterior or the interior:
+* Exterior
+
+You can customize the House Size, the House Style, the House Door Shape, the House Brick, the House Roof, the House Door, the House Fence, the House Pavement and the House Mailbox. Select the one you want to customize and enter the ID for it.
+* Interior
+
+You can customize the sizes of the different rooms with this. Just select the room you want to use and enter one of the ID's which are given on the top screen!
 ### Mayor Permit 100%
 Mayor Permit 100% lets you finish your mayor permit instantly. The cheat is only usable if a player is loaded!
 ### Real Time Acre Editor
@@ -465,6 +473,8 @@ Gives you every bronze badge.
 Clears your badge list.
 ### Medals
 The Medals cheat lets you choose a wanted amount of medals which will be transferred to your medals.
+### Turnips
+The Turnips cheat lets you edit the turnip price for the whole current week.
 ## Island Codes
 ### Fill Inv With Bonus Ore
 Fill Inv With Bonus Ore will fill your inventory with the bonus ore of the current Ore-Hunter Tour.
@@ -484,65 +494,83 @@ Island Acre Modifier lets you modify the different acre tiles on the island. Jus
 Island Building Modifier lets you modify the Island Hut Building and the Lloid Gyroid on the island. Just enable the cheat and enter the Building ID and the X and Y Coordinates of the Buildings. (To know which Coordinates you need to type in see World Coordinates in the [Player Info](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-info) cheat!)
 ## Fun Codes
 ### Size Codes
-[WIP]
+Size Codes lets you change some of the sizes of different objects in the game. Only you can see the changes. Just select one of the object's you want to change and select if it should be bigger or smaller, setting default will set it back to the standard size. If you want to disable all at once scroll down to the bottom and select `Reset all`.
 ### T-Pose
-[WIP]
+The T-Pose cheat lets you disable the skeletal animations of the player and villager's. Which will end up in a t-shaped form of the player/villager (see picture).
+
+![](https://cdn.discordapp.com/attachments/635194808859623444/787796175004762142/Snickerstream_-_21_FPS_13_12_2020_22_39_48.png)
 ### Neck Position
-[WIP]
+The Neck Position cheat lets you move your necks position around weirdly. Just press `L` + `DPadDown` to move it around.
 ### Take TPC Pic
-[WIP]
+The Take TPC Pic cheat lets you make cool TPC Pictures from anywhere you want! First hold down `A` to freeze the picture of the game, it will outline the position of where the TPC Picture will be taken. While holding down `A` press `L` once. Then wait until the shutter sound is finished and let go off `A`, you should now have your custom TPC Picture! If it did not work make sure you followed the tutorial correctly.
 ### Force Send Chat
-[WIP]
+The Force Send Chat cheat lets you spam the chat message box very quickly by holding down `R`. For it to work you need to send one message manually before hand!
 ### Max Turbo Presses
-[WIP]
+The Max Turbo Presses cheat makes it so you can spam stuff by just holding down your buttons. For example instead of needing to press `Y` very often to pickup multiple items you can just hold down `A`!
 ### Ultimate Party Popper
-[WIP]
+The Ultimate Party Popper cheat will modify the party popper tool to edit the particles which it will spawn. It will also pop instantly without the popping animation and after usage the popper will not disappear, therefore you can use it unlimited times.
 ## Extra Codes
 ### Shops Always Open
-[WIP]
+The Shops Always Open cheat will bypass any closing times of the shops which will make every shop open 24/7.
 ### Shop Unlocker
-[WIP]
+The Shop Unlocker Cheat lets you unlock or lock the shops of the main street. Already unlocked shops will be displayed green and locked shops red. To unlock or lock them just press onto them in the list. If you want to upgrade the nook store just select one of the different stages!
 ### Disable Save Menus
-[WIP]
+The Disable Save Menus cheat disables the appearing of the save menu which will appear if `SELECT`/`START` is pressed. Which removes the annoying opening of it after the Plugin Cheat Menu has been opened (because the standard hotkey for the plugin `SELECT` is).
 ### Disable Item Locks
-[WIP]
+The Disable Item Locks cheat disables any items of locking by usage. For example, if you fall into a hole that hole gets locked, which means no other player can fall into the same hole as you. The same happens with tree stumps. If you sit down on a tree stump the stump gets locked, which means no other player can sit down onto it. This cheat disables that! It also makes dropping items much faster!
 ### Can't Fall In Holes Or Pitfalls
-[WIP]
+The Can't Fall In Holes Or Pitfalls cheat disables the falling into pitfalls/holes. The player can just walk over it with nothing happening!
 ### Chat Bubbles Don't Disappear
-[WIP]
+The Chat Bubbles Don't Disappear cheat locks any chat bubble from disappearing after it was sent by any of the players which are present. If a new message gets sent the old one will simply disappear and the new one will be locked!
 ### Multi-Presses
-[WIP]
+The Multi-Presses cheat lets you spam stuff with your buttons much quicker by spamming your buttons, for example you can pickup items super fast by spamming the `Y` button.
 ### Show Mail Text
-[WIP]
+The Show Mail Text cheat lets you display the contents of a mail in your inventory by just clicking onto the mail. Useful if you want to read the contents of the mail without opening it!
 ### Water All Flowers
-[WIP]
+The Water All Flowers cheat lets you water every single flower on the whole map in an instant by just pressing `DPadLeft` + `R`. It also works online in other player's town!
 ### Weed Remover
-[WIP]
+The Weed Remover cheat lets you remove every single weed on the whole map by just pressing `DPadLeft` + `L`. There are two different size modes for it (to edit the size mode press `DPadRight` + `L`), the `Offline Mode` and the `Online Mode`. The `Offline Mode` lets you remove every weed in an instant, but will break the internet connection if used online. To remove weeds online select the `Online Mode`, weeds won't be removed in an instant but still very quick, and it won't break the connection!
 ### Fish Bite Always
-[WIP]
+The Fish Bite Always cheat will let you instantly catch a fish after it's first bite onto the bobber. So no need to wait for the fish to bite into it!
 ### Fish Can't Be Scared
-[WIP]
+The Fish Can't Be Scared cheat will disable the disappearing of fish if you scare them by running at them, they will simply stay!
 ### Edit Every Pattern
-[WIP]
+The Edit Every Pattern cheat will edit every pattern so the game thinks it's your design, which will let you edit every design, even if it is not made by you. You only need to activate this cheat once, it will disable on its own after usage and the designs will stay editable forever if you save your game!
 ### Grass Editor
-[WIP]
+The Grass Editor cheat lets you edit the grass state instantly. To clear/fill all grass in your town press the keyboard on the bottom screen while on the cheat, there you can select one of the 2 options (clear or fill). To edit the exact grass spot you are standing on you first need to set a mode by pressing `DPadRight` + `R`, either the `clear-mode` or the `fill-mode`. Then press `DPadDown` + `R` to apply the edit to the grass spot, to see the changes reload the room (you can press `DPadUp` + `R` to instantly reload the room!).
 ## Misc Codes
 ### Change Tool Animation
-[WIP]
+The Change Tool Animation cheat lets you edit the animation for every tool you can use, just type in the Animation ID you want for the tools to use. If you want to revert it back to the original animations just type `00` as an Animation ID into the cheat.
 ### Change Gametype
-[WIP]
+The Change Gametype cheat lets you change the current game type of the game. 
+
+There are 4 different game types: 
+* `Offline`
+* `Online (Mode 1)`
+* `Online (Mode 2)`
+* `Dream`
+
+`Offline` is the standard mode if you are in your town alone with no other players. 
+
+`Online (Mode 1)` is the online mode if you are in others towns or in your town with other players. 
+
+`Online (Mode 2)` is the online mode if you are on the online island.
+
+`Dream` is the mode if you are in a dream town.
+
+The `Offline` mode is pretty boring, but if you are on the online island and use the `Online (Mode 1)` you can add other players to your friend list just like you could online in yours or others towns! The `Dream` mode also has something cool, if you enable it and go into your own player house you may see a clone of your player inside of it! If you change any mode during an online session and a loading screen appears it could happen that the connection breaks, make sure to only have a different mode active if you really need it!
 ### Unbreakable Flowers
-[WIP]
+The Unbreakable Flowers cheat makes every flower unbreakable, which means you can't destroy any flower by running over it.
 ### Weather Modifier
-[WIP]
+The Weather Modifier lets you modify the current weather (only you can see the changes). Just select one of the given weather. If you want to disable the cheat scroll down and select `Disable`.
 ### Music Speed Modifier
-[WIP]
+The Music Speed Modifier cheat lets you modify the speed of certain sounds in the game. Just select one of the speed options. If you want to disable the cheat scroll down and select `Disable`.
 ### Show Players On The Map
-[WIP]
+The Show Player On The Map cheat shows every player which is currently on the same map as you on your map as colored squares. The blue square is player 1, the red square player 2, the green square player 3 and the yellow square player 4.
 ### Player Info
-[WIP]
+The Player Info cheat shows you many different useful information about the current selected player. For example the players coordinates, the animation which the player is currently executing, the item the player is standing on and more!
 ### Disable Non-Hacker Commands
-[WIP]
+The Disable Non-Hacker Commands cheat lets you disable the [Non-Hacker Commands](), which are enabled by default.
 ### Quick Menu
 [WIP]
 ### More Than 3 Number On Island
