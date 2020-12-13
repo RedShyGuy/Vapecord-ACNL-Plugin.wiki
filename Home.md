@@ -1,7 +1,7 @@
 # Welcome to the Vapecord-ACNL-Plugin wiki!
 This wiki will explain how to install the plugin and how to use the features of it!
 
-![](https://cdn.discordapp.com/attachments/635194808859623444/780453717518450788/Snickerstream_-_29_FPS_23_11_2020_16_23_24.png)
+![](https://cdn.discordapp.com/attachments/635194808859623444/787825102841970728/Snickerstream_-_23_FPS_14_12_2020_00_35_21.png)
 
 ### [How to install](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-install)
 ### [How to use](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use)
