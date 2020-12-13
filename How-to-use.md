@@ -570,37 +570,107 @@ The Show Player On The Map cheat shows every player which is currently on the sa
 ### Player Info
 The Player Info cheat shows you many different useful information about the current selected player. For example the players coordinates, the animation which the player is currently executing, the item the player is standing on and more!
 ### Disable Non-Hacker Commands
-The Disable Non-Hacker Commands cheat lets you disable the [Non-Hacker Commands](), which are enabled by default.
+The Disable Non-Hacker Commands cheat lets you disable the [Non-Hacker Commands](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#non-hacker-commands), which are enabled by default.
 ### Quick Menu
-[WIP]
+The Quick Menu cheat is a menu with different useful cheats:
+* Building Modifier
+
+The Building Modifier lets you place/move/remove buildings in your town. `Place at your location...` will let you place the entered building ID at your players position. `Move to your location...` lets you move the selected building to your location. `Remove Building...` lets you remove the selected building which deletes it completely. To see most of the changes you need to save & quit your game and restart it (for example to remove the collisions of the moved/removed buildings).
+* Remove All Items
+
+The Remove All Items cheat will remove every single item on the current map. Includes every tree/bush/rock, every flower, etc. Make sure you are certain what you are about to do!
+* Clear Inventory
+
+The Clear Inventory cheat will remove every single item present in your inventory. Make sure you are certain what you are about to do!
+* Search and replace
+
+The Search and replace cheat lets you search for items on the map and replace them an entered item. First enter the Item ID of the item you are searching for and then the Item ID of the item which will replace the searched item.
+* Reload Room
+
+The Reload Room cheat lets you reload the current room you are in, useful if you are somehow stuck or your menu is all glitched up!
+* Lock spot
+
+The Lock spot cheat lets you lock the spot you are standing on. Locking a spot means you can't drop items onto it, you can't bury there, etc.
+* Unlock spot
+
+The Unlock spot cheat lets you unlock the spot you are standing on. Unlocking it lets you drop items onto it, bury things there, etc.
+* Lock Map 
+
+The Lock Map cheat lets you lock the whole map. Locking the map means you can't drop items anywhere, bury items anywhere, etc. Useful if someone visits your town and you don't want them to steal items from you or break your flowers!
+* Unlock Map
+
+The Unlock Map cheat lets you unlock the whole map. Unlocking the map lets you drop items everywhere, bury things everywhere, etc.
 ### More Than 3 Number On Island
-[WIP]
+The More Than 3 Number On Island cheat will let you enter an unlimited amount of numbers in the online chat. The base game lets you only type in 3 Numbers per message, this cheat bypasses it!
 ### Large FOV
-[WIP]
+The Large FOV cheat will zoom out the screen so you can see more stuff around you. Doesn't work on the main street.
 ### Move Furniture
-[WIP]
+The Move Furniture cheat lets you move around any furniture in any house, it doesn't matter who owns the house. It even lets you move around furniture while you are playing online.
 ### Can Walk When Talk
-[WIP]
+The Can Walk When Talk cheat lets you walk around while interacting with any text box. Talking to villagers, reading signs, etc.
 ### Keyboard Extender
-[WIP]
+The Keyboard Extender cheat lets you extend the limit of the letters you can type into the chat, which lets you write much longer messages, it also enables the `@` symbol and lets you use the `Enter` button.
 ### Custom Keyboard Symbols
-[WIP]
+The Custom Keyboard Symbols cheat will edit the symbols in your symbol tab inside your keyboard to custom symbols which are through the standard game not obtainable/usable.
 ### Faint
-[WIP]
+The Faint cheat will faint the player just like if he got stung by a scorpion/tarantula. After waking up the player will be at the same spot they fainted.
 ### Beans Particle Changer
-[WIP]
+The Beans Particle Changer lets you change the particles which the bean tool produces by usage (the beans which get thrown). Just enter the Particle ID you want by pressing `DPadLeft` + `L`.
 ### Always Daytime
-[WIP]
+The Always Daytime cheat sets a custom shader to the game. The shader makes the game generally much brighter, which gives the illusion that its always daytime.
 ### Fast Mode
-[WIP]
+The Fast Mode will make certain functions faster, to enable/disable it press `DPadDown` + `R`.
+
+The functions are:
+- [Map Editor](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#map-editor)
+- [Drop Items](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#drop-items)
+- [Touch Drop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#touch-drop)
+- [Slot Drop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#slot-drop)
 ### Fast Text Speed
-[WIP]
+The Fast Text Speed cheat will instantly show the whole text inside the text box (every text box, like if you are talking to villagers), which makes it much faster to skip through it.
 ### Fast Game Speed
-[WIP]
+The Fast Game Speed cheat will speed up the whole game to make it much faster.
 ## Special Codes (**CHEATS WHICH AREN'T IN ANY FOLDERS**)
 ### Plugin Settings
-[WIP]
+* Set Color Mode
+
+The Set Color Mode cheats lets you set the color mode for the plugin folder colors! If you want to choose the `Custom` make sure you have the `color.txt` inside your plugin directory!
+* Set Language
+
+The Set Language cheat lets you set one of the choosable languages which will be used for the plugins text, if you don't have the correct language file the language can't load.
+* Set Standard Colors
+
+The Set Standard Colors cheat lets you set custom standard colors. The standard colors include stuff like the plugin background, the plugin keyboards, plugin notifications, etc. For it to work you need the `FWKSetting.txt` file. To set it back just select Standard Colors. 
+* Reset Settings
+
+The Reset Settings cheat will reset every setting you set, includes the language, color, standard color. To see changes restart the plugin.
 ### Random Colors
-[WIP]
+The Random Colors cheat will randomize every folder color every time you open the plugin menu (Note: Randomized Colors will not stay!, after the plugin was restarted the standard colors will be back).
 ### Non-Hacker Commands
-[WIP]
+The Non-Hacker Commands cheat is a hidden cheat which is enabled by default (to disable it see [Disable Non-Hacker Commands](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#disable-non-hacker-commands)). Non Hacker Commands are executable commands you can set by just typing them in the chat, therefore even non hackers can use these commands while you are in the same room as them. 
+
+Here are the different non hacker commands you can use:
+
+| Commands       | Type           | Description                                                                                       |
+| -------------- | -------------- | ------------------------------------------------------------------------------------------------- |
+| `A:XX`         | Animation      | Replace `XX` with an animation ID: It will execute the entered animation.                         |
+| `S:XXX`        | Snake          | Replace `XXX` with an snake ID: It will execute the entered snake animation.                      |
+| `M:XXX`        | Music          | Replace `XXX` with an sound ID: It will play the entered sound.                                   |
+| `E:XX`         | Emotion        | Replace `XX` with an emotion ID: It will execute the entered emotion.                             |
+| `I:XXXX`       | Item           | Replace `XXXX` with an item ID: It will drop the entered item.                                    |
+| `I:XXXXF:YYYY` | Item with Flag | Replace `XXXX` with an item ID and `YYYY` with a flag ID: It will drop the entered item + flag.   |
+
+You can also set these commands onto other players by adding this after the command:
+
+| Commands       | Type           | Description                                                                                            |
+| -------------- | -------------- | ------------------------------------------------------------------------------------------------------ |
+| `P:X`          | Player         | Replace `X` with the player (`one`,`ONE`,`One` and `1` works for example).<br> Chooses player where the command gets executed, if no player is selected your own player will be used. |
+
+
+
+
+Example:
+
+`I:2117P:one` | `I:2117P:1`
+
+This will drop the item `2117` at player `1`.
