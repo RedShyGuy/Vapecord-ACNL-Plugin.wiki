@@ -140,20 +140,20 @@ These are the Room ID's used for Animal Crossing New Leaf!
 | 88        | Unknown | Island_Hut7 | Unknown |  
 | 89        | Unknown | Island_Hut8 | Unknown |  
 | 8A        | Unknown | Island_Hut9 | Unknown |  
-| 8B        | Test | RandomMatchingEntry | Test |  
-| 8C        | Test | RandomMatchingRetire | Test |  
-| 8D        | Test | PrepareTour | Test |  
-| 8E        | Test | Exhibition_Entrance | Test |  
-| 8F        | Test | Exhibition_North | Test |  
-| 90        | Test | Exhibition_East | Test |  
-| 91        | Test | Exhibition_West | Test |  
-| 92        | Test | ModelHouse_1F | Test |  
-| 93        | Test | ModelHouse_2F | Test |  
-| 94        | Test | ModelHouse_BF | Test |  
-| 95        | Test | ModelHouse_Right | Test |  
-| 96        | Test | ModelHouse_Left | Test |  
-| 97        | Test | ModelHouse_Back | Test |  
-| 98        | Test | IncludeSave | Test |  
+| 8B        | Unknown | RandomMatchingEntry | Unknown |  
+| 8C        | Unknown | RandomMatchingRetire | Unknown |  
+| 8D        | Unknown | PrepareTour | Unknown |  
+| 8E        | Happy Home Showcase Entrance | Exhibition_Entrance | Outdoor |  
+| 8F        | Happy Home Showcase North Section | Exhibition_North | Outdoor |  
+| 90        | Happy Home Showcase East Section | Exhibition_East | Outdoor |  
+| 91        | Happy Home Showcase West Section | Exhibition_West | Outdoor |  
+| 92        | Model House Main Room | ModelHouse_1F | Indoor |  
+| 93        | Model House Upstairs | ModelHouse_2F | Indoor |  
+| 94        | Model House Basement | ModelHouse_BF | Indoor |  
+| 95        | Model House Right Room | ModelHouse_Right | Indoor |  
+| 96        | Model House Left Room | ModelHouse_Left | Indoor |  
+| 97        | Model House Top Room | ModelHouse_Back | Indoor |  
+| 98        | Unknown | IncludeSave | Unknown |  
 | 99        | Move town to AC:WA version of game | GardenManualImport | Sequence |  
 | 9A        | Isabelle on stage, talking about AC:HHD in ACNL | TakumiImport | Sequence |  
 | 9B        | Isabelle on train, introduction to WA features | GardenPlusUpdate | Cutscene |  
