@@ -1,6 +1,8 @@
 # How to use the Vapecord-ACNL-Plugin
 To open the Cheat-Menu press the `SELECT` Button.
 
+The ID Lists for the different cheats is located [here](https://redshyguy.github.io/ACNL_ID_Lists/).
+
 **Quick Search:**
 
 <details>
