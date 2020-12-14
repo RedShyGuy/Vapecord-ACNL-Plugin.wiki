@@ -106,7 +106,6 @@ These are the Room ID's used for Animal Crossing New Leaf!
 | 66        | On Kappn's Boat Leaving The Island | SeaReturn | Cutscene | 
 | 67        | Island Shack | TourDesk | Indoor | 
 | 68        | Island | LobbyIsland | Outdoor | 
-
 | 69        | Tour - Hide and Seek | Island_HideAndSeek | Outdoor | 
 | 6A        | Tour - Hide and Seek (Results) | Island_HideAndSeekResult | Cutscene | 
 | 6B        | Tour - Gardening Tour | Island_FlowerPicking | Outdoor | 
@@ -167,4 +166,4 @@ These are the Room ID's used for Animal Crossing New Leaf!
 | A2        | Villager RV | CampingCarB | Indoor |  
 | A3        | Move Furniture Like AC:HHD Tutorial (w/ Lottie) | ChipTutorial | Indoor |  
 | A4        | Amiibo Camera | AmiiboCamera | Sequence? |  
-| A5        | Default (Invalid) Value | - | - |     
+| A5        | Default (Invalid) Value | - | - |   
