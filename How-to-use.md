@@ -228,26 +228,23 @@ To enter the name just press `A` and enter the new name.
 The TPC Message Changer lets you change the TPC Message of the current player you are using. The cheat is only usable if a player is loaded!
 To enter the name just press `A` and enter the new Message.
 ### Save Options
-* Save Dumper
+| Option | Description                   |
+| ------ | ----------------------------- |
+| Save Dumper | The Save Dumper lets you dump your current Game Save to the SD-Card. If you dump the Game Save while in a Dream-Town you will dump the Game Save of the person you are dreaming about (the same applies to you visiting other towns)! To create a dump you need to name the dump and it will create the Game Save Dump for you! |
+| Save Restore | The Save Restorer lets you restore a selected dump of a Game Save that is saved on your SD-Card. To restore the save just press onto a dump (if there is none you did not create one) while being in your own town and it will restore it for you. |
 
-The Save Dumper lets you dump your current Game Save to the SD-Card. If you dump the Game Save while in a Dream-Town you will dump the Game Save of the person you are dreaming about (the same applies to you visiting other towns)! To create a dump you need to name the dump and it will create the Game Save Dump for you!
-* Save Restore
-
-The Save Restorer lets you restore a selected dump of a Game Save that is saved on your SD-Card. To restore the save just press onto a dump (if there is none you did not create one) while being in your own town and it will restore it for you.
 ### TPC Settings
-* Dump TPC Picture
+| Option | Description                   |
+| ------ | ----------------------------- |
+| Dump TPC Picture | The TPC Picture dumper lets you dump a specific TPC Picture to the SD-Card (into `.jpg` picture format). The cheat is only usable if a player is loaded! To dump a TPC Picture just select the wanted player and name the dump how you like (if the player is not loaded it will not create a dump). |
+| Restore TPC Picture | The TPC Picture Restorer lets you restore a selected TPC Picture that is saved on your SD-Card. The cheat is only usable if a player is loaded! To restore a TPC Picture just select the wanted TPC Picture (if there is none you did not create one) and it will restore it onto your TPC Image! |
 
-The TPC Picture dumper lets you dump a specific TPC Picture to the SD-Card (into `.jpg` picture format). The cheat is only usable if a player is loaded! To dump a TPC Picture just select the wanted player and name the dump how you like (if the player is not loaded it will not create a dump).
-* Restore TPC Picture
-
-The TPC Picture Restorer lets you restore a selected TPC Picture that is saved on your SD-Card. The cheat is only usable if a player is loaded! To restore a TPC Picture just select the wanted TPC Picture (if there is none you did not create one) and it will restore it onto your TPC Image!
 ### Design Dumper
-* Dump Design
+| Option | Description                   |
+| ------ | ----------------------------- |
+| Dump Design | The Design Dumper lets you dump one of your designs to your SD-Card. The cheat is only usable if a player is loaded! To dump a design just select the wanted design and name the dump how you like. |
+| Restore Design | The Design Restorer lets you restore a selected design that is saved on your SD-Card. The cheat is only usable if a player is loaded! To restore a design just select the wanted design (if there is none you did not create one) and it will restore it onto the selected design slot! |
 
-The Design Dumper lets you dump one of your designs to your SD-Card. The cheat is only usable if a player is loaded! To dump a design just select the wanted design and name the dump how you like.
-* Restore Design
-
-The Design Restorer lets you restore a selected design that is saved on your SD-Card. The cheat is only usable if a player is loaded! To restore a design just select the wanted design (if there is none you did not create one) and it will restore it onto the selected design slot!
 ### Emotion List
 Emotion List lets you fill/clear your Emotion List. The cheat is only usable if a player is loaded!
 ### Encyclopedia List
@@ -257,12 +254,11 @@ The Dream Code Modifier lets you modify your current Dream Code. The cheat is on
 ### Debug Menu
 The Debug Menu is an unused menu in New Leaf, the correct name is "Census Menu". It is present in the TPC Menu. The cheat is only usable if a player is loaded!
 ### Bulletin Board Dumper
-* Backup Message
+| Option | Description                   |
+| ------ | ----------------------------- |
+| Backup Message | Backup Message lets you dump a selected Bulletin Board Message to your SD-Card. The cheat is only usable if a player is loaded! To use it just select a message and name the dump how you like. |
+| Restore Message | Restore Message lets you restore a wanted Bulletin Board Message that is saved on your SD-Card. The cheat is only usable if a player is loaded! To restore a dump just select the wanted dump (if there is none you did not create one) and it will restore it onto the selected message slot! |
 
-Backup Message lets you dump a selected Bulletin Board Message to your SD-Card. The cheat is only usable if a player is loaded! To use it just select a message and name the dump how you like.
-* Restore Message
-
-Restore Message lets you restore a wanted Bulletin Board Message that is saved on your SD-Card. The cheat is only usable if a player is loaded! To restore a dump just select the wanted dump (if there is none you did not create one) and it will restore it onto the selected message slot!
 ### Tree Size
 Tree Size lets you change the size of your towns tree. The cheat is only usable if a player is loaded!
 ### Song List
@@ -279,12 +275,12 @@ Fill Catalog lets you fill/clear your Catalog. The cheat is only usable if a pla
 Grass Type Changer lets you change the Grass Type of your town. The cheat is only usable if a player is loaded!
 ### House Editor
 The House Editor lets you fully customize the exterior and the interior of your player house! First select the player, then select if you want to customize the exterior or the interior:
-* Exterior
 
-You can customize the House Size, the House Style, the House Door Shape, the House Brick, the House Roof, the House Door, the House Fence, the House Pavement and the House Mailbox. Select the one you want to customize and enter the ID for it.
-* Interior
+| Option | Description                   |
+| ------ | ----------------------------- |
+| Exterior | You can customize the House Size, the House Style, the House Door Shape, the House Brick, the House Roof, the House Door, the House Fence, the House Pavement and the House Mailbox. Select the one you want to customize and enter the ID for it. |
+| Interior | You can customize the sizes of the different rooms with this. Just select the room you want to use and enter one of the ID's which are given on the top screen! |
 
-You can customize the sizes of the different rooms with this. Just select the room you want to use and enter one of the ID's which are given on the top screen!
 ### Mayor Permit 100%
 Mayor Permit 100% lets you finish your mayor permit instantly. The cheat is only usable if a player is loaded!
 ### Real Time Acre Editor
@@ -314,15 +310,12 @@ The Speed Modifier lets you change the speed of your player (the walking speed. 
 Room Warping lets you warp to any room you want to. To warp to a room press `L` + `X`. The two options `Arrive at Hut` and `Return to town` will teleport every player in your session to that room.
 ## Inventory Codes
 ### Text To Items
-* Write Item in first slot
+| Option | Description                   |
+| ------ | ----------------------------- |
+| Write Item in first slot | Text To Items lets you spawn an item into the first slot of your inventory by pressing `X` + `DPadRight` and typing in the item ID you want. |
+| Write Item Set to Inventory | Write Item Set will fill your inventory with a set starting with the ID you type in by pressing `X` + `DPadUp`. For example type in `2117` and the set will be `2117`;`2118`;`2119`;etc.. |
+| Write Item you are standing on | This will write the item your player is standing on to the first slot of your inventory by pressing `X` + `DPadDown`. |
 
-Text To Items lets you spawn an item into the first slot of your inventory by pressing `X` + `DPadRight` and typing in the item ID you want.
-* Write Item Set to Inventory
-
-Write Item Set will fill your inventory with a set starting with the ID you type in by pressing `X` + `DPadUp`. For example type in `2117` and the set will be `2117`;`2118`;`2119`;etc..
-* Write Item you are standing on
-
-This will write the item your player is standing on to the first slot of your inventory by pressing `X` + `DPadDown`.
 ### Duplicate Items
 Duplicate Items will duplicate the item that is on your first inventory slot. To duplicate it to the second slot press `R`, to fill your whole inventory with that item press `R` + `X`.
 ### Catalog To Pockets
@@ -336,15 +329,12 @@ Chat Text To Item lets you spawn any item you type in the **ACNL Keyboard** into
 
 ![](https://cdn.discordapp.com/attachments/635194808859623444/780833468799385641/Snickerstream_-_17_FPS_24_11_2020_17_32_55.png)
 ### Item Settings
-* Show Off Everything
+| Option | Description                   |
+| ------ | ----------------------------- |
+| Show Off Everything | Lets you show off every item from your inventory, such as trees, tools etc. |
+| Infinite Items | If you drop an item from your inventory it will not disappear which lets you drop it infinite times. |
+| Eat Everything | Lets you eat every item from your inventory, such as trees, tools etc. |
 
-Lets you show off every item from your inventory, such as trees, tools etc.
-* Infinite Items
-
-If you drop an item from your inventory it will not disappear which lets you drop it infinite times.
-* Eat Everything
-
-Lets you eat every item from your inventory, such as trees, tools etc.
 ### Design Menu Changer
 The Design Menu Changer lets you change the menu which appears if you edit designs (see image). Just change the Menu to one of the given ones or a custom one.
 
@@ -360,12 +350,11 @@ Player Appearance lets you change your players appearance and outfit. Just selec
 ### Random Player
 Random Player can randomize your outfit and whole players appearance. Just select if you only want to randomize the outfit or randomize the outfit and appearance.
 ### Player Backup
-* Backup Player
+| Option | Description                   |
+| ------ | ----------------------------- |
+| Backup Player | Backup Player lets you dump your players data to the SD-Card. To dump your player just name the dump how you like and it will create the dump for you. |
+| Restore Player | Restore Player lets you restore your dumped player data which is saved on the SD-Card. To restore your player just select the wanted player data you dumped and it will restore it (if there is no dump you did not create one). |
 
-Backup Player lets you dump your players data to the SD-Card. To dump your player just name the dump how you like and it will create the dump for you.
-* Restore Player
-
-Restore Player lets you restore your dumped player data which is saved on the SD-Card. To restore your player just select the wanted player data you dumped and it will restore it (if there is no dump you did not create one).
 ### Player Loader
 Player Loader lets you load one of your players of your town directly without the need of Saving And Quitting the game. Just select the player you want while you are in your town.
 ## Animation Codes
@@ -374,26 +363,18 @@ Player Selector lets you select other players to put animations onto them, drop 
 ### Anti Animation
 Anti Animations prevents other hackers to teleport you around or put animations onto you.
 ### Animation Modifier
-The Animation Modifier lets you modify the current animation of the selected player (selectable through the [Player Selector](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-selector)). There are several animation modes which you can set with `A` + `DPadRight`. Here is a short explanation what which mode does:
+The Animation Modifier lets you modify the current animation of the selected player (selectable through the [Player Selector](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-selector)). There are several animation modes which you can set with `A` + `DPadRight`. 
 
-* Animation Mode
+Here is a short explanation what which mode does:
 
-Is the main mode, which can do almost everything and needs Animation ID's to be inputted.
-* Tool Mode
-
-The tool mode lets you spawn a given tool into the hands of your player, only Tool Item ID's work with it.
-* Snake Mode
-
-The snake mode lets you use snake animations (more precised animations), uses Snake ID's.
-* Emotion Mode
-
-The emotion mode lets you use emotions, uses Emotion ID's.
-* Sound Mode
-
-The sound mode lets you play any sound/music you want, uses Sound ID's.
-* Appearance Mode
-
-The appearance mode lets you change the selected players hairstyle, hair color and eye color, uses Hair Style/Color and Eye Color ID's
+| Mode | Description                   |
+| ------ | ----------------------------- |
+| Animation Mode   | Is the main mode, which can do almost everything and needs Animation ID's to be inputted. |
+| Tool Mode | The tool mode lets you spawn a given tool into the hands of your player, only Tool Item ID's work with it. |
+| Snake Mode | The snake mode lets you use snake animations (more precised animations), uses Snake ID's. |
+| Emotion Mode   | The emotion mode lets you use emotions, uses Emotion ID's. |
+| Sound Mode   | The sound mode lets you play any sound/music you want, uses Sound ID's. |
+| Appearance Mode   | The appearance mode lets you change the selected players hairstyle, hair color and eye color, uses Hair Style/Color and Eye Color ID's |
 
 If you selected the wanted mode you can now type in the wanted ID for it by pressing `A` + `DPadLeft`.
 After setting the ID you can execute the mode by pressing `A` + `B`. If you want the specific mode to be executed faster you can set the speed by pressing `A` + `DPadUp`.
@@ -425,18 +406,13 @@ The Item Sequencer is a cheat which allows you to drop a chain of different item
 
 For example: Drop Chain(`2117`, `335B`, `0070`), if you now drop, the first item will be `2117`, drop again and the next one is `335B`, the next one will be `0070` and then the chain begins from the start again!
 ### Drop Modifiers
-* Change Drop Animation
+| Option                  | Description                   |
+| ----------------------- | ----------------------------- |
+| Change Drop Animation   | The drop animation is the animation which appears if you use one of the dropper cheats ([Drop Items](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#drop-items), [Auto Drop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#auto-drop), [Touch Drop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#touch-drop), [Slot Drop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#slot-drop)). To set the animation press `A` + `DPadRight` and choose the wanted animation. |
+| Change Drop Radius | The drop radius is how big of a radius you can drop items, the standard game only allows 3x3, the plugin will allow a far bigger radius! To set the radius just press `A` + `DPadLeft` and set the radius, there are different patterns you can choose. |
+| Change Item To Replace | The Item To Replace is the item that gets replaced if you drop an Item. Normally you can only replace `7FFE` (which is a Blank Spot with no item on it), but you can change it to any Item you want by pressing `A` + `DPadDown`. If you enter `FFFFFFFF` you will be able to replace every item. Example of replacing item `2117`: If you set it to `2117` you can now **only** drop items onto the item `2117`, which will replace it with the wanted item. |
+| Item Sequencer | Here you can set the chain for the [Item Sequencer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#item-sequencer). Just press `A` + `DPadUp` and set the items you want to use for the chain, if you want to remove items out of the chain just press onto the item you want to remove and press `B`. |
 
-The drop animation is the animation which appears if you use one of the dropper cheats ([Drop Items](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#drop-items), [Auto Drop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#auto-drop), [Touch Drop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#touch-drop), [Slot Drop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#slot-drop)). To set the animation press `A` + `DPadRight` and choose the wanted animation.
-* Change Drop Radius
-
-The drop radius is how big of a radius you can drop items, the standard game only allows 3x3, the plugin will allow a far bigger radius! To set the radius just press `A` + `DPadLeft` and set the radius, there are different patterns you can choose.
-* Change Item To Replace
-
-The Item To Replace is the item that gets replaced if you drop an Item. Normally you can only replace `7FFE` (which is a Blank Spot with no item on it), but you can change it to any Item you want by pressing `A` + `DPadDown`. If you enter `FFFFFFFF` you will be able to replace every item. Example of replacing item `2117`: If you set it to `2117` you can now **only** drop items onto the item `2117`, which will replace it with the wanted item.
-* Item Sequencer
-
-Here you can set the chain for the [Item Sequencer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#item-sequencer). Just press `A` + `DPadUp` and set the items you want to use for the chain, if you want to remove items out of the chain just press onto the item you want to remove and press `B`.
 ### Drop Items
 Drop Items lets you drop items instantly with no need of opening the inventory or having items in the inventory. To set an Item ID you want to drop press `Y` + `DPadRight`. To drop the item press `L` + `DPadDown`.
 ### Auto Drop
@@ -463,18 +439,14 @@ The Bank cheat lets you choose a wanted amount of bells which will be transferre
 The Meow Coupons cheat lets you choose a wanted amount of meow coupons which will be transferred to your coupons.
 ### Badges
 The Badges cheat lets you choose of 4 different options:
-* Gold
 
-Gives you every gold badge.
-* Silver
+| Option | Description                   |
+| ------ | ----------------------------- |
+| Gold   | Gives you every gold badge.   |
+| Silver | Gives you every silver badge. |
+| Bronze | Gives you every bronze badge. |
+| None   | Clears your badge list.       |
 
-Gives you every silver badge.
-* Bronze
-
-Gives you every bronze badge.
-* None
-
-Clears your badge list.
 ### Medals
 The Medals cheat lets you choose a wanted amount of medals which will be transferred to your medals.
 ### Turnips
@@ -549,18 +521,12 @@ The Change Tool Animation cheat lets you edit the animation for every tool you c
 The Change Gametype cheat lets you change the current game type of the game. 
 
 There are 4 different game types: 
-* `Offline`
-* `Online (Mode 1)`
-* `Online (Mode 2)`
-* `Dream`
-
-`Offline` is the standard mode if you are in your town alone with no other players. 
-
-`Online (Mode 1)` is the online mode if you are in others towns or in your town with other players. 
-
-`Online (Mode 2)` is the online mode if you are on the online island.
-
-`Dream` is the mode if you are in a dream town.
+| Game Type       | Description                |
+| --------------  | --------------------------  |
+| `Offline`       | The standard mode if you are in your town alone with no other players.  |
+| `Online (Mode 1)`       | The online mode if you are in others towns or in your town with other players.   |
+| `Online (Mode 2)`       | The online mode if you are on the online island.  |
+| `Dream`       | The mode if you are in a dream town.  |
 
 The `Offline` mode is pretty boring, but if you are on the online island and use the `Online (Mode 1)` you can add other players to your friend list just like you could online in yours or others towns! The `Dream` mode also has something cool, if you enable it and go into your own player house you may see a clone of your player inside of it! If you change any mode during an online session and a loading screen appears it could happen that the connection breaks, make sure to only have a different mode active if you really need it!
 ### Unbreakable Flowers
@@ -577,33 +543,19 @@ The Player Info cheat shows you many different useful information about the curr
 The Disable Non-Hacker Commands cheat lets you disable the [Non-Hacker Commands](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#non-hacker-commands), which are enabled by default.
 ### Quick Menu
 The Quick Menu cheat is a menu with different useful cheats:
-* Building Modifier
 
-The Building Modifier lets you place/move/remove buildings in your town. `Place at your location...` will let you place the entered building ID at your players position. `Move to your location...` lets you move the selected building to your location. `Remove Building...` lets you remove the selected building which deletes it completely. To see most of the changes you need to save & quit your game and restart it (for example to remove the collisions of the moved/removed buildings).
-* Remove All Items
+| Cheat          | Description |
+| -------------- | --------------------------------------------  |
+| Building Modifier  | The Building Modifier lets you place/move/remove buildings in your town. `Place at your location...` will let you place the entered building ID at your players position. `Move to your location...` lets you move the selected building to your location. `Remove Building...` lets you remove the selected building which deletes it completely. To see most of the changes you need to save & quit your game and restart it (for example to remove the collisions of the moved/removed buildings).  |
+| Remove All Items  | The Remove All Items cheat will remove every single item on the current map. Includes every tree/bush/rock, every flower, etc. Make sure you are certain what you are about to do!  |
+| Clear Inventory  | The Clear Inventory cheat will remove every single item present in your inventory. Make sure you are certain what you are about to do! |
+| Search and replace  | The Search and replace cheat lets you search for items on the map and replace them an entered item. First enter the Item ID of the item you are searching for and then the Item ID of the item which will replace the searched item.  |
+| Reload Room  | The Reload Room cheat lets you reload the current room you are in, useful if you are somehow stuck or your menu is all glitched up!  |
+| Lock spot  | The Lock spot cheat lets you lock the spot you are standing on. Locking a spot means you can't drop items onto it, you can't bury there, etc. |
+| Unlock spot  | The Unlock spot cheat lets you unlock the spot you are standing on. Unlocking it lets you drop items onto it, bury things there, etc. |
+| Lock Map | The Lock Map cheat lets you lock the whole map. Locking the map means you can't drop items anywhere, bury items anywhere, etc. Useful if someone visits your town and you don't want them to steal items from you or break your flowers! |
+| Unlock Map | The Unlock Map cheat lets you unlock the whole map. Unlocking the map lets you drop items everywhere, bury things everywhere, etc. |
 
-The Remove All Items cheat will remove every single item on the current map. Includes every tree/bush/rock, every flower, etc. Make sure you are certain what you are about to do!
-* Clear Inventory
-
-The Clear Inventory cheat will remove every single item present in your inventory. Make sure you are certain what you are about to do!
-* Search and replace
-
-The Search and replace cheat lets you search for items on the map and replace them an entered item. First enter the Item ID of the item you are searching for and then the Item ID of the item which will replace the searched item.
-* Reload Room
-
-The Reload Room cheat lets you reload the current room you are in, useful if you are somehow stuck or your menu is all glitched up!
-* Lock spot
-
-The Lock spot cheat lets you lock the spot you are standing on. Locking a spot means you can't drop items onto it, you can't bury there, etc.
-* Unlock spot
-
-The Unlock spot cheat lets you unlock the spot you are standing on. Unlocking it lets you drop items onto it, bury things there, etc.
-* Lock Map 
-
-The Lock Map cheat lets you lock the whole map. Locking the map means you can't drop items anywhere, bury items anywhere, etc. Useful if someone visits your town and you don't want them to steal items from you or break your flowers!
-* Unlock Map
-
-The Unlock Map cheat lets you unlock the whole map. Unlocking the map lets you drop items everywhere, bury things everywhere, etc.
 ### More Than 3 Number On Island
 The More Than 3 Number On Island cheat will let you enter an unlimited amount of numbers in the online chat. The base game lets you only type in 3 Numbers per message, this cheat bypasses it!
 ### Large FOV
@@ -636,18 +588,13 @@ The Fast Text Speed cheat will instantly show the whole text inside the text box
 The Fast Game Speed cheat will speed up the whole game to make it much faster.
 ## Special Codes (**CHEATS WHICH AREN'T IN ANY FOLDERS**)
 ### Plugin Settings
-* Set Color Mode
+| Plugin Setting       | Description                |
+| --------------  | --------------------------  |
+| Set Color Mode       | The Set Color Mode cheats lets you set the color mode for the plugin folder colors! If you want to choose the `Custom` make sure you have the `color.txt` inside your plugin directory!  |
+| Set Language | The Set Language cheat lets you set one of the choosable languages which will be used for the plugins text, if you don't have the correct language file the language can't load. |
+| Set Standard Colors | The Set Standard Colors cheat lets you set custom standard colors. The standard colors include stuff like the plugin background, the plugin keyboards, plugin notifications, etc. For it to work you need the `FWKSetting.txt` file. To set it back just select Standard Colors.   |
+| Reset Settings | The Reset Settings cheat will reset every setting you set, includes the language, color, standard color. To see changes restart the plugin. |
 
-The Set Color Mode cheats lets you set the color mode for the plugin folder colors! If you want to choose the `Custom` make sure you have the `color.txt` inside your plugin directory!
-* Set Language
-
-The Set Language cheat lets you set one of the choosable languages which will be used for the plugins text, if you don't have the correct language file the language can't load.
-* Set Standard Colors
-
-The Set Standard Colors cheat lets you set custom standard colors. The standard colors include stuff like the plugin background, the plugin keyboards, plugin notifications, etc. For it to work you need the `FWKSetting.txt` file. To set it back just select Standard Colors. 
-* Reset Settings
-
-The Reset Settings cheat will reset every setting you set, includes the language, color, standard color. To see changes restart the plugin.
 ### Random Colors
 The Random Colors cheat will randomize every folder color every time you open the plugin menu (Note: Randomized Colors will not stay!, after the plugin was restarted the standard colors will be back).
 ### Non-Hacker Commands
