@@ -106,88 +106,65 @@ These are the Room ID's used for Animal Crossing New Leaf!
 | 66        | On Kappn's Boat Leaving The Island | SeaReturn | Cutscene | 
 | 67        | Island Shack | TourDesk | Indoor | 
 | 68        | Island | LobbyIsland | Outdoor | 
-| 69        | Tour - Hide n' Seek | Island_HideAndSeek | Outdoor | 
-| 6A        | Tour - Hide n' Seek - (Results) | Island_HideAndSeekResult | Cutscene | 
-| 6B        | Tour - Flower Picking | Island_FlowerPicking | Outdoor | 
-| 6C        | Tour - Flower Picking (Results) | Island_FlowerPickingResult | Cutscene | 
-| 6D        | Island Tour - Fishing | Island_Fishing | Outdoor | 
-| 6E        | Island Tour - Fishing (Results) | Island_FishingResult | Cutscene | 
+
+| 69        | Tour - Hide and Seek | Island_HideAndSeek | Outdoor | 
+| 6A        | Tour - Hide and Seek (Results) | Island_HideAndSeekResult | Cutscene | 
+| 6B        | Tour - Gardening Tour | Island_FlowerPicking | Outdoor | 
+| 6C        | Tour - Gardening Tour (Results) | Island_FlowerPickingResult | Cutscene | 
+| 6D        | Tour - Fishing | Island_Fishing | Outdoor | 
+| 6E        | Tour - Fishing (Results) | Island_FishingResult | Cutscene | 
 | 6F        | Tour - Bug Catching | Island_InsectCatching | Outdoor | 
 | 70        | Tour - Bug Catching (Results) | Island_InsectCatchingResult | Cutscene | 
-| 71        | Tour - Balloon Popping | Island_Balloon | Outdoor | 
-| 72        | Tour - Balloon Popping (Results) | Island_BalloonResult | Cutscene | 
-| 73        | Test | Test | Test | 
-| 74        | Test | Test | Test | 
-| 75        | Test | Test | Test | 
-| 76        | Test | Test | Test |
-| 77        | Test | Test | Test | 
-| 78        | Test | Test | Test | 
-| 79        | Test | Test | Test | 
-| 7A        | Test | Test | Test | 
-| 7B        | Test | Test | Test | 
-| 7C        | Test | Test | Test | 
-| 7D        | Test | Test | Test | 
-| 7E        | Test | Test | Test | 
-| 7F        | Test | Test | Test | 
-| 80        | Test | Test | Test | 
-| 81        | Test | Test | Test | 
-| 82        | Test | Test | Test | 
-| 83        | Test | Test | Test | 
-| 84        | Test | Test | Test | 
-| 85        | Test | Test | Test | 
-| 86        | Test | Test | Test | 
-| 87        | Test | Test | Test |  
-     
-           
-
-73                                                            Outdoor               Island_TreasureHunt
-74                                                            Cutscene              Island_TreasureHuntResult
-75                                                            Outdoor               Island_PikoHan
-76                                                            Cutscene              Island_PikoHanResult
-77      Island Tour - Labyrinth                               Outdoor               Island_Maze
-78      Island Tour - Labyrinth - End Results                 Cutscene              Island_MazeResult
-79                                                            Outdoor               Island_Mining
-7A                                                            Cutscene              Island_MiningResult
-7B                                                            Outdoor               Island_FossilDig
-7C                                                            Cutscene              Island_FossilDigResult
-7D                                                            Outdoor               Island_Diving
-7E                                                            Cutscene              Island_DivingResult
-7F                                                            Outdoor               Island_BorrowingRace
-80                                                            Cutscene              Island_BorrowingRaceResult
-81                                                                                  Island_Hut0
-82                                                                                  Island_Hut1
-83                                                                                  Island_Hut2
-84                                                                                  Island_Hut3
-85                                                                                  Island_Hut4
-86                                                                                  Island_Hut5
-87                                                                                  Island_Hut6
-88                                                                                  Island_Hut7
-89                                                                                  Island_Hut8
-8A                                                                                  Island_Hut9
-8B                                                                                  RandomMatchingEntry
-8C                                                                                  RandomMatchingRetire
-8D                                                                                  PrepareTour
-8E                                                                                  Exhibition_Entrance
-8F                                                                                  Exhibition_North
-90                                                                                  Exhibition_East
-91                                                                                  Exhibition_West
-92                                                                                  ModelHouse_1F
-93                                                                                  ModelHouse_2F
-94                                                                                  ModelHouse_BF
-95                                                                                  ModelHouse_Right
-96                                                                                  ModelHouse_Left
-97                                                                                  ModelHouse_Back
-98                                                                                  IncludeSave
-99      Move town to AC:WA version of game                    Sequence              GardenManualImport
-9A      Isabelle on stage, talking about AC:HHD in ACNL       Sequence              TakumiImport
-9B      Isabelle on train, introduction to WA features        Cutscene              GardenPlusUpdate
-9C      Player select for Isabelle on train (9C -> 9B)        Sequence              UpdateSelect
-9D      Desert Island Escape Minigame (Wii U)                 Outdoor               MiniGame0
-9E      Puzzle League Minigame                                Outdoor               MiniGame1
-9F      Campground - West                                     Outdoor               AutoCampL
-A0      Campground - East                                     Outdoor               AutoCampR
-A1      Special Character RV                                  Indoor                CampingCarA
-A2      Villager RV                                           Indoor                CampingCarB
-A3      Move Furniture Like AC:HHD Tutorial (w/ Lottie)       Indoor                ChipTutorial
-A4      Amiibo Camera                                         Sequence?             AmiiboCamera
-A5      Default (Invalid) Value
+| 71        | Tour - Balloon-Hunt | Island_Balloon | Outdoor | 
+| 72        | Tour - Balloon-Hunt (Results) | Island_BalloonResult | Cutscene | 
+| 73        | Tour - Scavenger Hunt | Island_TreasureHunt | Outdoor | 
+| 74        | Tour - Scavenger Hunt (Results) | Island_TreasureHuntResult | Cutscene | 
+| 75        | Tour - Hammer Tour | Island_PikoHan | Outdoor | 
+| 76        | Tour - Hammer Tour (Results) | Island_PikoHanResult | Cutscene |
+| 77        | Tour - Labyrinth Tours | Island_Maze | Outdoor | 
+| 78        | Tour - Labyrinth Tours (Results) | Island_MazeResult | Cutscene | 
+| 79        | Tour - Ore Tours | Island_Mining | Outdoor | 
+| 7A        | Tour - Ore Tours (Results) | Island_MiningResult | Cutscene | 
+| 7B        | Tour - Fossil Hunter Tours | Island_FossilDig | Outdoor | 
+| 7C        | Tour - Fossil Hunter Tours (Results) | Island_FossilDigResult | Cutscene | 
+| 7D        | Tour - Diving Tour | Island_Diving | Outdoor | 
+| 7E        | Tour - Diving Tour (Results) | Island_DivingResult | Cutscene | 
+| 7F        | Tour - Item-Matching | Island_BorrowingRace | Outdoor | 
+| 80        | Tour - Item-Matching (Results) | Island_BorrowingRaceResult | Cutscene | 
+| 81        | Unknown | Island_Hut0 | Unknown | 
+| 82        | Unknown | Island_Hut1 | Unknown | 
+| 83        | Unknown | Island_Hut2 | Unknown | 
+| 84        | Unknown | Island_Hut3 | Unknown | 
+| 85        | Unknown | Island_Hut4 | Unknown | 
+| 86        | Unknown | Island_Hut5 | Unknown | 
+| 87        | Unknown | Island_Hut6 | Unknown |  
+| 88        | Unknown | Island_Hut7 | Unknown |  
+| 89        | Unknown | Island_Hut8 | Unknown |  
+| 8A        | Unknown | Island_Hut9 | Unknown |  
+| 8B        | Test | RandomMatchingEntry | Test |  
+| 8C        | Test | RandomMatchingRetire | Test |  
+| 8D        | Test | PrepareTour | Test |  
+| 8E        | Test | Exhibition_Entrance | Test |  
+| 8F        | Test | Exhibition_North | Test |  
+| 90        | Test | Exhibition_East | Test |  
+| 91        | Test | Exhibition_West | Test |  
+| 92        | Test | ModelHouse_1F | Test |  
+| 93        | Test | ModelHouse_2F | Test |  
+| 94        | Test | ModelHouse_BF | Test |  
+| 95        | Test | ModelHouse_Right | Test |  
+| 96        | Test | ModelHouse_Left | Test |  
+| 97        | Test | ModelHouse_Back | Test |  
+| 98        | Test | IncludeSave | Test |  
+| 99        | Move town to AC:WA version of game | GardenManualImport | Sequence |  
+| 9A        | Isabelle on stage, talking about AC:HHD in ACNL | TakumiImport | Sequence |  
+| 9B        | Isabelle on train, introduction to WA features | GardenPlusUpdate | Cutscene |  
+| 9C        | Player select for Isabelle on train (9C -> 9B) | UpdateSelect | Sequence |  
+| 9D        | Desert Island Escape Minigame (Wii U) | MiniGame0 | Outdoor |  
+| 9E        | Puzzle League Minigame | MiniGame1 | Outdoor |  
+| 9F        | Campground - West | AutoCampL | Outdoor |  
+| A0        | Campground - East | AutoCampR | Outdoor |  
+| A1        | Special Character RV | CampingCarA | Indoor |  
+| A2        | Villager RV | CampingCarB | Indoor |  
+| A3        | Move Furniture Like AC:HHD Tutorial (w/ Lottie) | ChipTutorial | Indoor |  
+| A4        | Amiibo Camera | AmiiboCamera | Sequence? |  
+| A5        | Default (Invalid) Value | - | - |     
