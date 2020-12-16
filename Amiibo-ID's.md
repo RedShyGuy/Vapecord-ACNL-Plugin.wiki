@@ -1,3 +1,4 @@
+These are the Amiibo ID's used for Animal Crossing New Leaf!
 <details>
  <summary>Quick Search</summary>
 
