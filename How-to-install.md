@@ -7,9 +7,9 @@
 5. While in the Home Menu of your 3DS/2DS press `L` + `DPadDown` + `SELECT` to open the Rosalina Menu.
 6. Activate the Plugin Loader. (If the Plugin Loader is not present in the Rosalina Menu redo the third step!)
 7. Make sure you have the newest Version of Animal Crossing New Leaf Welcome Amiibo
-* Both of these Game Icons work!
+* All of these Game Icons work!
 
-   ![](https://cdn.discordapp.com/emojis/690328140316541028.png?v=1) ![](https://cdn.discordapp.com/emojis/690327952357064825.png?v=1)
+   ![](https://cdn.discordapp.com/emojis/690328140316541028.png?v=1) ![](https://cdn.discordapp.com/emojis/690327952357064825.png?v=1) ![](https://cdn.discordapp.com/emojis/803730441718857778.png?v=1)
 
 8. Now just start your game and on the top screen should appear a blue screen for a moment, then the plugin is ready to be used!
 
@@ -20,9 +20,9 @@
 4. While in the Home Menu of your 3DS/2DS press `L` + `DPadDown` + `SELECT` to open the Rosalina Menu.
 5. Activate the Plugin Loader. (If the Plugin Loader is not present in the Rosalina Menu redo the third step!)
 6. Make sure you have the newest Version of Animal Crossing New Leaf Welcome Amiibo
-* Both of these Game Icons work!
+* All of these Game Icons work!
 
-   ![](https://cdn.discordapp.com/emojis/690328140316541028.png?v=1) ![](https://cdn.discordapp.com/emojis/690327952357064825.png?v=1)
+   ![](https://cdn.discordapp.com/emojis/690328140316541028.png?v=1) ![](https://cdn.discordapp.com/emojis/690327952357064825.png?v=1) ![](https://cdn.discordapp.com/emojis/803730441718857778.png?v=1)
 
 
 7. Now just start your game and on the top screen should appear a blue screen for a moment, then the plugin is ready to be used!
