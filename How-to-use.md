@@ -263,7 +263,7 @@ Any cheat marked with a 🔴 needs a player loaded to work!
 </details>
 
 ## Save Codes
-### Town Name Changer 🔴
+### Town Name Changer🔴
 This lets you change your town name.
 
 ### Save Options
@@ -298,10 +298,10 @@ This lets you modify the currently visiting caravan villagers from your campgrou
 ### Camping Villager Changer
 This lets you modify or remove the currently visiting campground villager from your town.
 
-### Shop Unlocker 🔴
+### Shop Unlocker🔴
 This lets you unlock any shop from the main street.
 
-### House Editor 🔴
+### House Editor🔴
 This lets you fully customize the exterior and the interior of your player house! First select the player, then select if you want to customize the exterior or the interior:
 
 | Option | Description                   |
@@ -309,13 +309,13 @@ This lets you fully customize the exterior and the interior of your player house
 | Exterior | You can customize the House Size, the House Style, the House Door Shape, the House Brick, the House Roof, the House Door, the House Fence, the House Pavement and the House Mailbox. Select the one you want to customize and enter the ID for it. |
 | Interior | You can customize the sizes of the different rooms with this. Just select the room you want to use and enter one of the ID's which are given on the top screen! | 
 
-### Unlock QR Machine 🔴
+### Unlock QR Machine🔴
 This lets you unlock/lock the QR Machine inside the tailor shop.
 
-### 100% Mayor Permit 🔴
+### 100% Mayor Permit🔴
 This lets you finish your mayor permit instantly.
 
-### Town Acre Editor 🔴
+### Town Acre Editor🔴
 This lets you edit your towns acre tiles. Just press onto the tiles and type in a new Acre ID (you can then scroll through the different acre to choose one). 
 Warning Invalid acre-structures can break your save, always make save backups before using this cheat.
 
@@ -553,8 +553,6 @@ The Ultimate Party Popper cheat will modify the party popper tool to edit the pa
 ## Extra Codes
 ### Shops Always Open
 The Shops Always Open cheat will bypass any closing times of the shops which will make every shop open 24/7.
-### Shop Unlocker
-The Shop Unlocker Cheat lets you unlock or lock the shops of the main street. Already unlocked shops will be displayed green and locked shops red. To unlock or lock them just press onto them in the list. If you want to upgrade the nook store just select one of the different stages!
 ### Disable Save Menus
 The Disable Save Menus cheat disables the appearing of the save menu which will appear if `SELECT`/`START` is pressed. Which removes the annoying opening of it after the Plugin Cheat Menu has been opened (because the standard hotkey for the plugin `SELECT` is).
 ### Disable Item Locks
