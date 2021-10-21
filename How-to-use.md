@@ -269,7 +269,7 @@ This lets you change your town name.
 ### Save Options
 | Option | Description                   |
 | ------ | ----------------------------- |
-| Save Backup | This lets you backup your current Game Save (only the `garden_plus.dat`!) to the SD-Card. If you dump the Game Save while located in a Dream Town, you will dump the Game Save of the person you are dreaming about (the same applies to you visiting other towns)!
+| Save Backup | This lets you backup your current Game Save (only the `garden_plus.dat`!) to the SD-Card. If you dump the Game Save while located in a Dream Town, you will dump the Game Save of the person you are dreaming about (the same applies to you visiting other towns)! |
 | Save Restore | This lets you restore a selected backup of a Game Save that is saved on your SD-Card. To restore the save just press onto a backup while being in your own town and it will restore it for you. |
 | Delete File | Lets you delete created backups from the SD-Card. |
 
