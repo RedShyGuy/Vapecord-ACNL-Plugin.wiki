@@ -33,29 +33,29 @@ Any cheat marked with a 🔴 needs a player loaded to work!
  <summary>2. Movement Codes</summary>
 
 * [Others Can't Push You](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#others-cant-push-you)
-* [Coordinate Modifier](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#coordinate-modifier)
-* [Moonjump](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#moonjump)	
-* [Touch Warp](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#touch-warp)
+* [Coordinate Modifier🔴](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#coordinate-modifier)
+* [Moonjump🔴](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#moonjump)	
+* [Touch Warp🔴](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#touch-warp)
 * [Walk Over Things](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#walk-over-things)
 * [Movement Type Changer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#movement-type-changer)
 * [Walk Particle Changer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#walk-particle-changer)
-* [Player Teleporter](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-teleporter)
+* [Player Teleporter🔴](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-teleporter)
 * [Visibility Modifier](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#visibility-modifier)
 * [Walking Speed Modifier](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#walking-speed-modifier)
-* [Room Warping](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#room-warping)
+* [Room Warping🔴](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#room-warping)
 
 </details>
 
 <details>
  <summary>3. Inventory Codes</summary>
 
-* [Text To Item](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#text-to-item)
-* [Duplicate Items](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#duplicate-items)
-* [Catalog To Pocket](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#catalog-to-pockets)
-* [Chat Text To Item](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#chat-text-to-item)
+* [Text To Item🔴](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#text-to-item)
+* [Duplicate Items🔴](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#duplicate-items)
+* [Catalog To Pocket🔴](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#catalog-to-pockets)
+* [Chat Text To Item🔴](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#chat-text-to-item)
 * [Item Settings](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#item-settings)
 * [Save Menu Changer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#save-menu-changer)
-* [Get Inventory Set](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#get-inventory-set)
+* [Get Inventory Set🔴](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#get-inventory-set)
 * [Custom Inventory Buttons](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#custom-inventory-buttons)
 
 </details>
@@ -322,11 +322,11 @@ Warning Invalid acre-structures can break your save, always make save backups be
 ## Movement Codes
 ### Others Can't Push You
 This disables other players being able to push you around.
-### Coordinate Modifier
+### Coordinate Modifier🔴
 This lets you move around your player without actually walking. To move around press the `A` Button and one of the Directions of the `DPad`. To modify the speed the player is moving press the Keyboard Symbol on the bottom screen while on the cheat!
-### Moonjump
+### Moonjump🔴
 This lets you move your player up/down. To move press `L` and `DPadUp`/`DPadDown`.
-### Touch Warp
+### Touch Warp🔴
 This lets you move around your player by tapping onto the Map on the bottom screen.
 ### Walk Over Things
 This disables collisions for your player so you can walk over buildings etc. To enable/disable it press `L` + `DPadUp`.
@@ -334,32 +334,31 @@ This disables collisions for your player so you can walk over buildings etc. To 
 This lets you switch between swimming and walking. To switch press `B` + `L`.
 ### Walk Particle Changer
 This lets you change the particles the player is creating while walking. To change the particle effect press `L` + `X` and enter a new Particle ID.
-### Player Teleporter
+### Player Teleporter🔴
 This lets you teleport a selected player to your position. To switch between players press `R` + `DPadLeft`. To teleport the player to you press `R` + `DPadRight`.
 ### Visibility Modifier
 This lets you modify your players visibility. To change the visibility press `A` + `L`.
 ### Walking Speed Modifier
 This lets you change the walking speed of your player (To change the speed press the Keyboard on the bottom screen while on the cheat and type in a speed value.)
-### Room Warping
+### Room Warping🔴
 This lets you warp to any room you want to. To warp to a room press `L` + `X`.
+
 ## Inventory Codes
-### Text To Items
+### Text To Item🔴
 | Option | Description                   |
 | ------ | ----------------------------- |
-| Write Item in first slot | Text To Items lets you spawn an item into the first slot of your inventory by pressing `X` + `DPadRight` and typing in the item ID you want. |
-| Write Item Set to Inventory | Write Item Set will fill your inventory with a set starting with the ID you type in by pressing `X` + `DPadUp`. For example type in `2117` and the set will be `2117`;`2118`;`2119`;etc.. |
-| Write Item you are standing on | This will write the item your player is standing on to the first slot of your inventory by pressing `X` + `DPadDown`. |
+| Write Item in first slot | This lets you spawn an item into the first slot of your inventory by pressing `X` + `DPadRight` and typing in the item ID you want. |
+| Write Item Set to Inventory | This will fill your inventory with a set starting with the ID you type in by pressing `X` + `DPadUp`. For example type in `2117` and the set will be `2117`;`2118`;`2119`;etc.. |
+| Write Item you are standing on | This will write the item your player is standing into the first slot of your inventory by pressing `X` + `DPadDown`. |
 
-### Duplicate Items
-Duplicate Items will duplicate the item that is on your first inventory slot. To duplicate it to the second slot press `R`, to fill your whole inventory with that item press `R` + `X`.
-### Catalog To Pockets
-Catalog To Pockets lets you spawn any item that is located in the catalog to your inventory. To open the catalog either open it the regular way (through the catalog inside the shop) or by pressing `DPadRight` + `L`. Then select the item you want and press `L` + `Y` to spawn it into your inventory.
+### Duplicate Items🔴
+This will duplicate the item that is on your first inventory slot. To duplicate it to the second slot press `R`, to fill your whole inventory with that item press `R` + `X`.
+### Catalog To Pockets🔴
+This lets you spawn any item that is located in the catalog to your inventory. To open the catalog either open it the regular way (through the catalog inside the shop) or by pressing `DPadRight` + `L`. Then select the item you want and press `L` + `Y` to spawn it into your inventory.
+(Note: The Search Function of the Catalog doesn't work while not in Nooks Shop)
 
-**WARNING!** Do **NOT** press the red **CRASH** box, it will **crash** your game and will force you to reboot your 3DS (will not break your game/break your 3DS, you just need to restart your 3DS, mainly annoying).
-
-![](https://cdn.discordapp.com/attachments/635194808859623444/780832517355208704/Snickerstream_-_17_FPS_24_11_2020_17_29_07.png)
-### Chat Text2Item
-Chat Text To Item lets you spawn any item you type in the **ACNL Keyboard** into your inventory. To spawn the item type in the Item ID like the image shows and press `R` + `DPadLeft` (you do not need to send the message).
+### Chat Text To Item🔴
+This lets you spawn any item you type in the **ACNL Keyboard** into your inventory. To spawn the item, type in the Item ID like the image shows and press `R` + `DPadLeft` (you do not need to send the message).
 
 ![](https://cdn.discordapp.com/attachments/635194808859623444/780833468799385641/Snickerstream_-_17_FPS_24_11_2020_17_32_55.png)
 ### Item Settings
@@ -369,13 +368,18 @@ Chat Text To Item lets you spawn any item you type in the **ACNL Keyboard** into
 | Infinite Items | If you drop an item from your inventory it will not disappear which lets you drop it infinite times. |
 | Eat Everything | Lets you eat every item from your inventory, such as trees, tools etc. |
 
-### Design Menu Changer
-The Design Menu Changer lets you change the menu which appears if you edit designs (see image). Just change the Menu to one of the given ones or a custom one.
+### Save Menu Changer
+This lets you change the menu which appears if you want to save the game. Just change the Menu to one of the given ones or a custom one.
 
-![](https://cdn.discordapp.com/attachments/635194808859623444/780836353855193149/Snickerstream_-_17_FPS_24_11_2020_17_43_10.png)
-### Get Set
-Get Set lets you spawn a Item Set to your inventory, just press on the given sets to spawn it.
-To create a custom Item Set place the Items you want to be in the set into your inventory, then press `Backup Custom Set` and name the custom set how you want. To use the custom Item Set just go to `Restore Custom Set` and select your wanted custom set (if there is no set you did not create any).
+### Get Inventory Set🔴
+This lets you spawn a Item Set to your inventory, just press on the given sets to spawn it.
+To create a custom Item Set place the Items you want to be in the set into your inventory, then press `Backup Custom Set`. To use the custom Item Set, just go to `Restore Custom Set` and select your wanted custom set.
+
+### Custom Inventory Buttons
+This lets you modify existing inventory options to custom ones. 
+- `Item Button 1` will replace the "Take Medicine" Button
+- `Item Button 2` will replace the "Release" Button
+- `Outfit Button 1` will replace the "Remove Wet Suit" Button
 
 ## Player Codes
 
