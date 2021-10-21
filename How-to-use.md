@@ -12,7 +12,7 @@ Any cheat marked with a 🔴 needs a player loaded to work!
 <details>
  <summary>1. Save Codes</summary>
 
-* [Town Name Changer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#town-name-changer)
+* [Town Name Changer🔴](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#town-name-changer)
 * [Save Options](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#save-options)
 * [Bulletin Board Backup](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#bulletin-board-backup)
 * [Tree Size Changer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#tree-size-changer)
@@ -21,11 +21,11 @@ Any cheat marked with a 🔴 needs a player loaded to work!
 * [Grass Type Changer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#grass-type-changer)
 * [Caravan Villager Changer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#caravan-villager-changer)
 * [Camping Villager Changer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#camping-villager-changer)
-* [Shop Unlocker](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#shop-unlocker)
-* [House Editor](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#house-editor)
-* [Unlock QR Machine](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#unlock-qr-machine)
-* [100% Mayor Permit](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#100-mayor-permit)
-* [Town Acre Editor](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#town-acre-editor)
+* [Shop Unlocker🔴](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#shop-unlocker)
+* [House Editor🔴](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#house-editor)
+* [Unlock QR Machine🔴](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#unlock-qr-machine)
+* [100% Mayor Permit🔴](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#100-mayor-permit)
+* [Town Acre Editor🔴](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#town-acre-editor)
 
 </details>
 
