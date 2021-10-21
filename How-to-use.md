@@ -5,6 +5,8 @@ To open the Cheat-Menu press the `SELECT` Button.
 
 The ID Lists for the different cheats is located [here](https://redshyguy.github.io/ACNL_ID_Lists/).
 
+Any cheat marked with a 🔴 needs a player loaded to work!
+
 **Quick Search:**
 
 <details>
@@ -261,70 +263,62 @@ The ID Lists for the different cheats is located [here](https://redshyguy.github
 </details>
 
 ## Save Codes
-### Name Changer
-The Name Changer lets you change the name of the current player you are using. The cheat is only usable if a player is loaded!
-To enter the name just press `A` and enter the new name.
-### TPC Message Changer
-The TPC Message Changer lets you change the TPC Message of the current player you are using. The cheat is only usable if a player is loaded!
-To enter the name just press `A` and enter the new Message.
+### Town Name Changer 🔴
+This lets you change your town name.
+
 ### Save Options
 | Option | Description                   |
 | ------ | ----------------------------- |
-| Save Dumper | The Save Dumper lets you dump your current Game Save to the SD-Card. If you dump the Game Save while in a Dream-Town you will dump the Game Save of the person you are dreaming about (the same applies to you visiting other towns)! To create a dump you need to name the dump and it will create the Game Save Dump for you! |
-| Save Restore | The Save Restorer lets you restore a selected dump of a Game Save that is saved on your SD-Card. To restore the save just press onto a dump (if there is none you did not create one) while being in your own town and it will restore it for you. |
+| Save Backup | This lets you backup your current Game Save (only the `garden_plus.dat`!) to the SD-Card. If you dump the Game Save while located in a Dream Town, you will dump the Game Save of the person you are dreaming about (the same applies to you visiting other towns)!
+| Save Restore | This lets you restore a selected backup of a Game Save that is saved on your SD-Card. To restore the save just press onto a backup while being in your own town and it will restore it for you. |
+| Delete File | Lets you delete created backups from the SD-Card. |
 
-### TPC Settings
+### Bulletin Board Backup
 | Option | Description                   |
 | ------ | ----------------------------- |
-| Dump TPC Picture | The TPC Picture dumper lets you dump a specific TPC Picture to the SD-Card (into `.jpg` picture format). The cheat is only usable if a player is loaded! To dump a TPC Picture just select the wanted player and name the dump how you like (if the player is not loaded it will not create a dump). |
-| Restore TPC Picture | The TPC Picture Restorer lets you restore a selected TPC Picture that is saved on your SD-Card. The cheat is only usable if a player is loaded! To restore a TPC Picture just select the wanted TPC Picture (if there is none you did not create one) and it will restore it onto your TPC Image! |
+| Backup Message | This lets you backup a selected Bulletin Board Message to your SD-Card. |
+| Restore Message | This lets you restore a wanted Bulletin Board Message that is saved on your SD-Card. |
+| Delete File | Lets you delete created backups from the SD-Card. |
 
-### Design Dumper
-| Option | Description                   |
-| ------ | ----------------------------- |
-| Dump Design | The Design Dumper lets you dump one of your designs to your SD-Card. The cheat is only usable if a player is loaded! To dump a design just select the wanted design and name the dump how you like. |
-| Restore Design | The Design Restorer lets you restore a selected design that is saved on your SD-Card. The cheat is only usable if a player is loaded! To restore a design just select the wanted design (if there is none you did not create one) and it will restore it onto the selected design slot! |
+### Tree Size Changer
+This lets you change the size of your towns tree.
 
-### Emotion List
-Emotion List lets you fill/clear your Emotion List. The cheat is only usable if a player is loaded!
-### Encyclopedia List
-The Encyclopedia List lets you fill/clear your Encyclopedia List. The cheat is only usable if a player is loaded!
-### Dream Code Modifier
-The Dream Code Modifier lets you modify your current Dream Code. The cheat is only usable if a player is loaded and if you already have a Dream Code! To enter a new Dream Code just type in all the 12 Digits of the Dream Code. It will not replace your Dream Code!! Other players will see the custom Dream Code in your TPC but it will not function as a new Dream Code!
-### Debug Menu
-The Debug Menu is an unused menu in New Leaf, the correct name is "Census Menu". It is present in the TPC Menu. The cheat is only usable if a player is loaded!
-### Bulletin Board Dumper
-| Option | Description                   |
-| ------ | ----------------------------- |
-| Backup Message | Backup Message lets you dump a selected Bulletin Board Message to your SD-Card. The cheat is only usable if a player is loaded! To use it just select a message and name the dump how you like. |
-| Restore Message | Restore Message lets you restore a wanted Bulletin Board Message that is saved on your SD-Card. The cheat is only usable if a player is loaded! To restore a dump just select the wanted dump (if there is none you did not create one) and it will restore it onto the selected message slot! |
+### Native Fruit Changer
+This lets you change your native town fruit to a different one.
 
-### Tree Size
-Tree Size lets you change the size of your towns tree. The cheat is only usable if a player is loaded!
-### Song List
-Song List lets you fill/clear your K.K. Song List. The cheat is only usable if a player is loaded!
-### Change Native Fruit
-Change Native Fruit lets you change your native town fruit to a different one. The cheat is only usable if a player is loaded!
-### Unlock PWP's
-Unlock PWP's lets you unlock/lock all the Public Work Projects. The cheat is only usable if a player is loaded!
-### Unlock QR Machine
-Unlock QR Machine lets you unlock/lock the QR Machine inside the tailor shop. The cheat is only usable if a player is loaded!
-### Fill Catalog
-Fill Catalog lets you fill/clear your Catalog. The cheat is only usable if a player is loaded!
+### PWP List
+This lets you unlock/lock all the Public Work Projects. 
+
 ### Grass Type Changer
-Grass Type Changer lets you change the Grass Type of your town. The cheat is only usable if a player is loaded!
-### House Editor
-The House Editor lets you fully customize the exterior and the interior of your player house! First select the player, then select if you want to customize the exterior or the interior:
+This lets you change the Grass Type of your town. 
+
+### Caravan Villager Changer
+This lets you modify the currently visiting caravan villagers from your campground.
+
+### Camping Villager Changer
+This lets you modify or remove the currently visiting campground villager from your town.
+
+### Shop Unlocker 🔴
+This lets you unlock any shop from the main street.
+
+### House Editor 🔴
+This lets you fully customize the exterior and the interior of your player house! First select the player, then select if you want to customize the exterior or the interior:
 
 | Option | Description                   |
 | ------ | ----------------------------- |
 | Exterior | You can customize the House Size, the House Style, the House Door Shape, the House Brick, the House Roof, the House Door, the House Fence, the House Pavement and the House Mailbox. Select the one you want to customize and enter the ID for it. |
-| Interior | You can customize the sizes of the different rooms with this. Just select the room you want to use and enter one of the ID's which are given on the top screen! |
+| Interior | You can customize the sizes of the different rooms with this. Just select the room you want to use and enter one of the ID's which are given on the top screen! | 
 
-### Mayor Permit 100%
-Mayor Permit 100% lets you finish your mayor permit instantly. The cheat is only usable if a player is loaded!
-### Real Time Acre Editor
-The Real Time Acre Editor lets you edit your towns acre tiles. Just press onto the tiles and type in a new Acre ID. Warning Invalid acre-structures can break your save, always make save backups before using this cheat. The cheat is only usable if a player is loaded!
+### Unlock QR Machine 🔴
+This lets you unlock/lock the QR Machine inside the tailor shop.
+
+### 100% Mayor Permit 🔴
+This lets you finish your mayor permit instantly.
+
+### Town Acre Editor 🔴
+This lets you edit your towns acre tiles. Just press onto the tiles and type in a new Acre ID (you can then scroll through the different acre to choose one). 
+Warning Invalid acre-structures can break your save, always make save backups before using this cheat.
+
 ## Movement Codes
 ### Other Players Can't Push You
 This cheats disables other players being able to push you around.
@@ -382,7 +376,38 @@ The Design Menu Changer lets you change the menu which appears if you edit desig
 ### Get Set
 Get Set lets you spawn a Item Set to your inventory, just press on the given sets to spawn it.
 To create a custom Item Set place the Items you want to be in the set into your inventory, then press `Backup Custom Set` and name the custom set how you want. To use the custom Item Set just go to `Restore Custom Set` and select your wanted custom set (if there is no set you did not create any).
+
 ## Player Codes
+
+### Song List
+Song List lets you fill/clear your K.K. Song List. The cheat is only usable if a player is loaded!
+
+### Fill Catalog
+Fill Catalog lets you fill/clear your Catalog. The cheat is only usable if a player is loaded!
+
+### Design Dumper
+| Option | Description                   |
+| ------ | ----------------------------- |
+| Dump Design | The Design Dumper lets you dump one of your designs to your SD-Card. The cheat is only usable if a player is loaded! To dump a design just select the wanted design and name the dump how you like. |
+| Restore Design | The Design Restorer lets you restore a selected design that is saved on your SD-Card. The cheat is only usable if a player is loaded! To restore a design just select the wanted design (if there is none you did not create one) and it will restore it onto the selected design slot! |
+
+### Emotion List
+Emotion List lets you fill/clear your Emotion List. The cheat is only usable if a player is loaded!
+### Encyclopedia List
+The Encyclopedia List lets you fill/clear your Encyclopedia List. The cheat is only usable if a player is loaded!
+### Dream Code Modifier
+The Dream Code Modifier lets you modify your current Dream Code. The cheat is only usable if a player is loaded and if you already have a Dream Code! To enter a new Dream Code just type in all the 12 Digits of the Dream Code. It will not replace your Dream Code!! Other players will see the custom Dream Code in your TPC but it will not function as a new Dream Code!
+### Debug Menu
+The Debug Menu is an unused menu in New Leaf, the correct name is "Census Menu". It is present in the TPC Menu. The cheat is only usable if a player is loaded!
+
+### TPC Settings
+| Option | Description                   |
+| ------ | ----------------------------- |
+| Dump TPC Picture | The TPC Picture dumper lets you dump a specific TPC Picture to the SD-Card (into `.jpg` picture format). The cheat is only usable if a player is loaded! To dump a TPC Picture just select the wanted player and name the dump how you like (if the player is not loaded it will not create a dump). |
+| Restore TPC Picture | The TPC Picture Restorer lets you restore a selected TPC Picture that is saved on your SD-Card. The cheat is only usable if a player is loaded! To restore a TPC Picture just select the wanted TPC Picture (if there is none you did not create one) and it will restore it onto your TPC Image! |
+
+### Name Changer
+The Name Changer lets you change the name of the current player you are using. The cheat is only usable if a player is loaded!
 ### Wear Helmet And Accessory
 Wear Helmet And Accessory lets you wear helmets and accessories at the same time, make sure to wear the accessory first!
 ### Player Appearance
