@@ -320,28 +320,28 @@ This lets you edit your towns acre tiles. Just press onto the tiles and type in 
 Warning Invalid acre-structures can break your save, always make save backups before using this cheat.
 
 ## Movement Codes
-### Other Players Can't Push You
-This cheats disables other players being able to push you around.
+### Others Can't Push You
+This disables other players being able to push you around.
 ### Coordinate Modifier
-The Coordinate Modifier lets you move around your player without actually walking. To move around press the `A` Button and one of the Directions of the `DPad`. To modify the speed the player is moving press the Keyboard Symbol on the bottom screen while on the cheat!
+This lets you move around your player without actually walking. To move around press the `A` Button and one of the Directions of the `DPad`. To modify the speed the player is moving press the Keyboard Symbol on the bottom screen while on the cheat!
 ### Moonjump
-The Moonjump cheat lets you move your player up/down. To move press `L` and `DPadUp`/`DPadDown`.
+This lets you move your player up/down. To move press `L` and `DPadUp`/`DPadDown`.
 ### Touch Warp
-Touch Warp lets you move around your player by tapping onto the Town Map on the bottom screen.
+This lets you move around your player by tapping onto the Map on the bottom screen.
 ### Walk Over Things
-Walk Over Things disables collisions for your player so you can walk over buildings etc. To enable/disable it press `L` + `DPadUp`.
-### Movement Changer
-Movement Changer lets you switch between swimming and walking. To switch press `B` + `L`.
+This disables collisions for your player so you can walk over buildings etc. To enable/disable it press `L` + `DPadUp`.
+### Movement Type Changer
+This lets you switch between swimming and walking. To switch press `B` + `L`.
 ### Walk Particle Changer
-Walk Particle Changer lets you change the particles the player is creating while walking. To change the particle effect press `L` + `X` and enter a new Particle ID.
+This lets you change the particles the player is creating while walking. To change the particle effect press `L` + `X` and enter a new Particle ID.
 ### Player Teleporter
-Player Teleporter lets you teleport a selected player to your position. To switch between players press `R` + `DPadLeft`. To teleport the player to you press `R` + `DPadRight`.
+This lets you teleport a selected player to your position. To switch between players press `R` + `DPadLeft`. To teleport the player to you press `R` + `DPadRight`.
 ### Visibility Modifier
-The Visibility Modifier lets you modify your players visibility. To change the visibility press `A` + `L`.
-### Speed Modifier
-The Speed Modifier lets you change the speed of your player (the walking speed. To change the speed press the Keyboard on the bottom screen while on the cheat and type in a speed value.
+This lets you modify your players visibility. To change the visibility press `A` + `L`.
+### Walking Speed Modifier
+This lets you change the walking speed of your player (To change the speed press the Keyboard on the bottom screen while on the cheat and type in a speed value.)
 ### Room Warping
-Room Warping lets you warp to any room you want to. To warp to a room press `L` + `X`. The two options `Arrive at Hut` and `Return to town` will teleport every player in your session to that room.
+This lets you warp to any room you want to. To warp to a room press `L` + `X`.
 ## Inventory Codes
 ### Text To Items
 | Option | Description                   |
