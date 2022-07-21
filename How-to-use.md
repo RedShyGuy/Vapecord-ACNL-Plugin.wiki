@@ -1,4 +1,4 @@
-# How to use the Vapecord-ACNL-Plugin [1.9.5]
+# How to use the Vapecord-ACNL-Plugin [1.9.6]
 # UNDER CONSTRUCTION!
 
 To open the Cheat-Menu press the `SELECT` Button.
@@ -22,8 +22,10 @@ Any cheat marked with a 🔴 needs a player loaded to work!
 * [Caravan Villager Changer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#caravan-villager-changer)
 * [Camping Villager Changer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#camping-villager-changer)
 * [Shop Unlocker🔴](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#shop-unlocker)
-* [House Editor🔴](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#house-editor)
+* ~House Editor🔴~
 * [Unlock QR Machine🔴](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#unlock-qr-machine)
+* [Building Modifier🔴](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#building-modifier)
+* [Fill Museum](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fill-museum)
 * [100% Mayor Permit🔴](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#100-mayor-permit)
 * [Town Acre Editor🔴](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#town-acre-editor)
 
