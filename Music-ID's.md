@@ -4,7 +4,7 @@
 | 01             | Load Game | | https://youtu.be/qxrTyVpWpcc?si=24SnW4CTrXW5Jr2n |
 | 02             | Happy Home Showcase | | https://youtu.be/hGJd1wIFxyo?si=4G4k8OrnR2vG_jQk |
 | 03             | Train Arriving (Prologue) | | https://youtu.be/ubqpk1U1FzE?si=8S3_sEY_neavDwt5 |
-| 04             | Coming Out of the Station (Prologue) | https://youtu.be/MzCZ9iJTgwI?si=B_xjnmI-fo74vm9o |
+| 04             | Coming Out of the Station (Prologue) | | https://youtu.be/MzCZ9iJTgwI?si=B_xjnmI-fo74vm9o |
 | 05             | Coming Out of the Station (Prologue) First Villager | | - |
 | 06             | Coming Out of the Station (Prologue) Second Villager | | - |
 | 07             | Coming Out of the Station (Prologue) Third Villager | | - |
