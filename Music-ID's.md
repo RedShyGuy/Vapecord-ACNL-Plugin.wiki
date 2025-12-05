@@ -213,7 +213,10 @@
 | D0             |  |  |
 | D0             |  |  |
 | D0             |  |  |
-
+| D0             |  |  |
+| D0             |  |  |
+| D0             |  |  |
+| D0             |  |  |
 
         { "", 0xC5 },
         { "", 0xC6 }, //Figure out how the 30 seconds left applies and the result
