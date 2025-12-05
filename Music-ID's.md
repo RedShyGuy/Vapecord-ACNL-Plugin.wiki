@@ -160,84 +160,72 @@
 | 9D             | Taken Out! |  |
 | 9E             | Success |  |
 | 9F             | Success Copy |  |
-| A0             |  |  |
-| A0             |  |  |
-| A0             |  |  |
-| A0             |  |  |
-| A0             |  |  |
-| A0             |  |  |
-| A0             |  |  |
-| A0             |  |  |
-| A0             |  |  |
-| A0             |  |  |
-| A0             |  |  |
-| A0             |  |  |
+| A0             | Amazing Coffee! |  |
+| A1             | Train Arrival |  |
+| A2             | Train Departure |  |
+| A3             | Town Hall |  |
+| A4             | Train Station |  |
+| A5             | The Roost |  |
+| A6             | Crazy Redd's |  |
+| A7             | Igloo |  |
+| A8             | Nookling Junction |  |
+| A9             | T&T Mart |  |
+| AA             | Super T&T |  |
+| AB             | T.I.Y. |  |
+| AC             | T&T Emporium |  |
+| AD             | We'll Be Closing Shortly... |  |
+| AE             | Gardening Store |  |
+| AF             | GracieGrace |  |
+| B0             | Nook's Homes |  |
+| B1             | Able Sisters |  |
+| B2             | Shampoodle |  |
+| B3             | Kicks |  |
+| B4             | Club LOL |  |
+| B5             | Fortune Shop |  |
+| B6             | Katrina's Fortune Telling |  |
+| B7             | Dream Suite |  |
+| B8             | Museum |  |
+| B9             | Post Office (Day) |  |
+| BA             | Post Office (Night) |  |
+| BB             | Museum (Personal Exhibit) |  |
+| BC             | Police Station |  |
+| BD             | Re-Tail |  |
+| BE             | Resetti |  |
+| BF             | Don Resetti |  |
+| C0             | Reset Surveillance Center |  |
+| C1             | Award Ceremony |  |
+| C2             | Award Fanfare |  |
+| C3             | Tortimer Island (Indoors) |  |
+| C4             | Tortimer Island (Day) |  |
+| C5             | Tortimer Island (Night) |  |
+| C6             | Island Tour (Day) |  |
+| C7             | Island Tour (Day - 30 Seconds Remaining) |  |
+| C8             | Island Tour (Night) |  |
+| C9             | Island Tour (Night - 30 Seconds Remaining) |  |
+| CA             | Island Tour (Hammer) |  |
+| CB             | Island Tour (Hammer - 30 Seconds Remaining) |  |
+| CC             | Island Tour (Hide and Seek) |  |
+| CD             | Island Tour (Hide and Seek - 30 Seconds Remaining) |  |
+| CE             | Island Tour 30 Seconds Remaining Notifier |  |
+| CF             | Island Tour Awards Ceremony |  |
+| D0             |  |  |
+| D0             |  |  |
+| D0             |  |  |
+| D0             |  |  |
+| D0             |  |  |
 
 
-        { "", 0x90 },
-        { "", 0x91 },
-        { "", 0x92 },
-        { "", 0x93 },
-        { "", 0x94 },
-        { "", 0x95 },
-        { "", 0x96 },
-        { "", 0x97 },
-        { "", 0x98 },
-        { "", 0x99 },
-        { "", 0x9A },
-        { "", 0x9B }, //Stops some other music actually, sadly not all of them | Doesn't work with animation sound
-        { "", 0x9C },
-        { "", 0x9D },
-        { "", 0x9E }, //Used at many different places
-        { "Success Copy", 0x9F }, //Idk where this one is used
-        { "Amazing Coffee!", 0xA0 },
-        { "Train Arrival", 0xA1 },
-        { "Train Departure", 0xA2 },
-        { "Town Hall", 0xA3 },
-        { "Train Station", 0xA4 },
-        { "The Roost", 0xA5 },
-        { "Crazy Redd's", 0xA6 },
-        { "Igloo", 0xA7 },
-        { "Nookling Junction", 0xA8 },
-        { "T&T Mart", 0xA9 },
-        { "Super T&T", 0xAA },
-        { "T.I.Y.", 0xAB }, //Figure out how the different section sounds apply
-        { "T&T Emporium", 0xAC },
-        { "We'll Be Closing Shortly...", 0xAD },
-        { "Gardening Store", 0xAE },
-        { "GracieGrace", 0xAF },
-        { "Nook's Homes", 0xB0 },
-        { "Able Sisters", 0xB1 }, //Figure out how the different section sounds apply
-        { "Shampoodle", 0xB2 },
-        { "Kicks", 0xB3 },
-        { "Club LOL", 0xB4 },
-        { "Fortune Shop", 0xB5 },
-        { "Katrina's Fortune Telling", 0xB6 },
-        { "Dream Suite", 0xB7 },
-        { "Museum", 0xB8 }, //Figure out how the different section sounds apply
-        { "Post Office (Day)", 0xB9 },
-        { "Post Office (Night)", 0xBA },
-        { "Museum (Personal Exhibit)", 0xBB },
-        { "Police Station", 0xBC },
-        { "Re-Tail", 0xBD },
-        { "Resetti", 0xBE },
-        { "Don Resetti", 0xBF },
-        { "Reset Surveillance Center", 0xC0 },
-        { "Award Ceremony", 0xC1 },
-        { "Award Fanfare", 0xC2 }, 
-        { "Tortimer Island (Indoors)", 0xC3 },
-        { "Tortimer Island (Day)", 0xC4 },
-        { "Tortimer Island (Night)", 0xC5 },
-        { "Island Tour (Day)", 0xC6 }, //Figure out how the 30 seconds left applies and the result
-        { "Island Tour (Day - 30 Seconds Remaining)", 0xC7 },
-        { "Island Tour (Night)", 0xC8 }, //Figure out how the 30 seconds left applies and the result
-        { "Island Tour (Night - 30 Seconds Remaining)", 0xC9 },
-        { "Island Tour (Hammer)", 0xCA },
-        { "Island Tour (Hammer - 30 Seconds Remaining)", 0xCB },
-        { "Island Tour (Hide and Seek)", 0xCC },
-        { "Island Tour (Hide and Seek - 30 Seconds Remaining)", 0xCD },
-        { "Island Tour 30 Seconds Remaining Notifier", 0xCE },
-        { "Island Tour Awards Ceremony", 0xCF },
+        { "", 0xC5 },
+        { "", 0xC6 }, //Figure out how the 30 seconds left applies and the result
+        { "", 0xC7 },
+        { "", 0xC8 }, //Figure out how the 30 seconds left applies and the result
+        { "", 0xC9 },
+        { "", 0xCA },
+        { "", 0xCB },
+        { "", 0xCC },
+        { "", 0xCD },
+        { "", 0xCE },
+        { "", 0xCF },
         { "New Year's Eve (1 Hour Remaining)", 0xD0 }, //Doesnt show up
         { "New Year's Eve (30 Minutes Remaining)", 0xD1 },
         { "New Year's Eve (10 Minutes Remaining)", 0xD2 },
