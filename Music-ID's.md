@@ -191,7 +191,7 @@
 | BC             | Police Station | | https://youtu.be/t1qDEHLrMLs?si=HUHP_L17hhvWNJaq |
 | BD             | Re-Tail | | https://youtu.be/yUHm6wPHjLM?si=NoKU7YDQIrziCwIO |
 | BE             | Resetti | | https://youtu.be/nPdR_kFFuTQ?si=NzNglCgSa6qJbGSU |
-| BF             | Don Resetti | https://youtu.be/GMXhEfVgess?si=_YPt3jcF7VfgUHqR |
+| BF             | Don Resetti | | https://youtu.be/GMXhEfVgess?si=_YPt3jcF7VfgUHqR |
 | C0             | Reset Surveillance Center | | https://youtu.be/oZT_Y_m-u-4?si=wCaDprCmXta0kG38 |
 | C1             | Award Ceremony | | https://youtu.be/9vtqzMzbfao?si=YYK5juS2efNql99c |
 | C2             | Award Fanfare | | https://youtu.be/ykqWIJj7OaI?si=4Z_1wgGwJ7apj9TJ |
