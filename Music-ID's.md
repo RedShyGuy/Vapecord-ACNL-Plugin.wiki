@@ -208,39 +208,45 @@
 | CD             | Island Tour (Hide and Seek - 30 Seconds Remaining) |  |
 | CE             | Island Tour 30 Seconds Remaining Notifier |  |
 | CF             | Island Tour Awards Ceremony |  |
-| D0             |  |  |
-| D0             |  |  |
-| D0             |  |  |
-| D0             |  |  |
-| D0             |  |  |
-| D0             |  |  |
-| D0             |  |  |
-| D0             |  |  |
-| D0             |  |  |
+| D0             | New Year's Eve (1 Hour Remaining) |  |
+| D1             | New Year's Eve (30 Minutes Remaining) |  |
+| D2             | New Year's Eve (10 Minutes Remaining) |  |
+| D3             | New Year's Eve (5 Minutes Remaining) |  |
+| D4             | New Year's (2 A.M. to 6 A.M.) |  |
+| D5             | Happy New Year! |  |
+| D6             | New Year's (6 A.M. On) |  |
+| D7             | Fireworks Festival |  |
+| D8             | Bunny Day (With Zipper) |  |
+| D9             | Shrunk's Performance |  |
+| DA             | Shrunk's Outro |  |
+| DB             | Public Works Project Dedication Ceremony |  |
+| DC             |  |  |
+| DD             |  |  |
+| DE             |  |  |
+| DF             |  |  |
+| E0             |  |  |
+| E1             |  |  |
+| E2             |  |  |
+| E3             |  |  |
+| E4             |  |  |
+| E5             |  |  |
+| E6             |  |  |
+| E7             |  |  |
+| E8             |  |  |
+| E9             |  |  |
+| EA             |  |  |
+| EB             |  |  |
+| EC             |  |  |
+| ED             |  |  |
+| EE             |  |  |
+| EF             |  |  |
+| F0             |  |  |
+| F0             |  |  |
+| F0             |  |  |
+| F0             |  |  |
+| F0             |  |  |
+| F0             |  |  |
 
-        { "", 0xC5 },
-        { "", 0xC6 }, //Figure out how the 30 seconds left applies and the result
-        { "", 0xC7 },
-        { "", 0xC8 }, //Figure out how the 30 seconds left applies and the result
-        { "", 0xC9 },
-        { "", 0xCA },
-        { "", 0xCB },
-        { "", 0xCC },
-        { "", 0xCD },
-        { "", 0xCE },
-        { "", 0xCF },
-        { "New Year's Eve (1 Hour Remaining)", 0xD0 }, //Doesnt show up
-        { "New Year's Eve (30 Minutes Remaining)", 0xD1 },
-        { "New Year's Eve (10 Minutes Remaining)", 0xD2 },
-        { "New Year's Eve (5 Minutes Remaining)", 0xD3 },
-        { "New Year's (2 A.M. to 6 A.M.)", 0xD4 },
-        { "Happy New Year!", 0xD5 },
-        { "New Year's (6 A.M. On)", 0xD6 },
-        { "Fireworks Festival", 0xD7 },
-        { "Bunny Day (With Zipper)", 0xD8 },
-        { "Shrunk's Performance", 0xD9 },
-        { "Shrunk's Outro", 0xDA },
-        { "Public Works Project Dedication Ceremony", 0xDB },
         { "CRASH", 0xDC },
         { "CRASH", 0xDD },
         { "CRASH", 0xDE },
