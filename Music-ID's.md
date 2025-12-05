@@ -1,20 +1,20 @@
 | ID (Hex)       | Music Title  | Sound File | Link To Music  |
 | -------------- | ------------ | ------------ | -------------- |
-| 00             | Title Theme | | https://youtu.be/YdRj7VxbDHY?si=AE3tT0ict4VSYt_5 |
-| 01             | Load Game | | https://youtu.be/qxrTyVpWpcc?si=24SnW4CTrXW5Jr2n |
-| 02             | Happy Home Showcase | | https://youtu.be/hGJd1wIFxyo?si=4G4k8OrnR2vG_jQk |
-| 03             | Train Arriving (Prologue) | | https://youtu.be/ubqpk1U1FzE?si=8S3_sEY_neavDwt5 |
-| 04             | Coming Out of the Station (Prologue) | | https://youtu.be/MzCZ9iJTgwI?si=B_xjnmI-fo74vm9o |
-| 05             | Coming Out of the Station (Prologue) First Villager | | - |
-| 06             | Coming Out of the Station (Prologue) Second Villager | | - |
-| 07             | Coming Out of the Station (Prologue) Third Villager | | - |
-| 08             | Welcome to Our Village, Mayor! (Prologue) | | https://youtu.be/xA4Mvk_lMhE?si=vStimA8KEh3jCgmf |
-| 09             | Welcome to Our Village, Player! (Prologue) | | https://youtu.be/ZUWfzujPDIY?si=hkO5n_qE5ISAgplU |
-| 0A             | Go See Tom Nook (Prologue) | | https://youtu.be/M3Ysg9KjnF0?si=MvS-xZDWpFp9Q-SP |
-| 0B             | Where Do You Want Your House? (Prologue) | | https://youtu.be/XJWu1f2khkA?si=NsObkhA5TwV54_GR |
-| 0C             | House Location Chosen (Prologue) | | https://youtu.be/e2JVIsg0-2k?si=Oa0w7lWL1oaAcAKY |
-| 0D             | After Choosing House Location (Prologue) | | https://youtu.be/qLpvpx58eVw?si=sZEV1wmC_4n25uWl |
-| 0E             | On This Day, You Became Mayor! (Prologue) | | https://youtu.be/DQm7eZMK_cg?si=bzbh0So8LZSv4Fw- |
+| 00             | Title Theme | STRM_BGM_TITLE | https://youtu.be/YdRj7VxbDHY?si=AE3tT0ict4VSYt_5 |
+| 01             | Load Game | STRM_BGM_PLAYERSELECT | https://youtu.be/qxrTyVpWpcc?si=24SnW4CTrXW5Jr2n |
+| 02             | Happy Home Showcase | STRM_BGM_EXHIBITION | https://youtu.be/hGJd1wIFxyo?si=4G4k8OrnR2vG_jQk |
+| 03             | Train Arriving (Prologue) | STRM_BGM_PROLOGUE_01 | https://youtu.be/ubqpk1U1FzE?si=8S3_sEY_neavDwt5 |
+| 04             | Coming Out of the Station (Prologue) | STRM_BGM_PROLOGUE_02 | https://youtu.be/MzCZ9iJTgwI?si=B_xjnmI-fo74vm9o |
+| 05             | Coming Out of the Station (Prologue) First Villager | STRM_BGM_PROLOGUE_03 | - |
+| 06             | Coming Out of the Station (Prologue) Second Villager | STRM_BGM_PROLOGUE_04 | - |
+| 07             | Coming Out of the Station (Prologue) Third Villager | STRM_BGM_PROLOGUE_05 | - |
+| 08             | Welcome to Our Village, Mayor! (Prologue) | STRM_BGM_PROLOGUE_06 | https://youtu.be/xA4Mvk_lMhE?si=vStimA8KEh3jCgmf |
+| 09             | Welcome to Our Village, Player! (Prologue) | STRM_BGM_PROLOGUE_07 | https://youtu.be/ZUWfzujPDIY?si=hkO5n_qE5ISAgplU |
+| 0A             | Go See Tom Nook (Prologue) | STRM_BGM_PROLOGUE_08 | https://youtu.be/M3Ysg9KjnF0?si=MvS-xZDWpFp9Q-SP |
+| 0B             | Where Do You Want Your House? (Prologue) | STRM_BGM_PROLOGUE_09 | https://youtu.be/XJWu1f2khkA?si=NsObkhA5TwV54_GR |
+| 0C             | House Location Chosen (Prologue) | STRM_BGM_PROLOGUE_10 | https://youtu.be/e2JVIsg0-2k?si=Oa0w7lWL1oaAcAKY |
+| 0D             | After Choosing House Location (Prologue) | STRM_BGM_PROLOGUE_11 | https://youtu.be/qLpvpx58eVw?si=sZEV1wmC_4n25uWl |
+| 0E             | On This Day, You Became Mayor! (Prologue) | STRM_BGM_PROLOGUE_13 | https://youtu.be/DQm7eZMK_cg?si=bzbh0So8LZSv4Fw- |
 | 0F             | 12 A.M. | | https://youtu.be/bqP9jR764x4?si=rJARJUahPeJVBnpc |
 | 10             | 1 A.M. | | https://youtu.be/SmC8SxTXm8M?si=N37Zgt5ap8BC5MTv |
 | 11             | 2 A.M. | | https://youtu.be/8iBXHE4v3Rc?si=g1vWKTt6msl_cm9N |
@@ -148,64 +148,64 @@
 | 91             | Main Street 3 (Day - Snow) | | https://youtu.be/tym_1jP5arE?si=v-ACvZkT0pdH83ng |
 | 92             | Main Street 3 (Day - Snow) Copy | | https://youtu.be/tym_1jP5arE?si=v-ACvZkT0pdH83ng |
 | 93             | Festivale | | https://youtu.be/jpE5-UIIMP8?si=EG6toqvDzrHPE209 |
-| 94             | Halloween | | https://youtu.be/OS8_uRbVOIE?si=7s_K2t1biNq6FbAc |
-| 95             | Harvest Festival | | https://youtu.be/bv5ugfgUrks?si=KmaolX2zBIXjWk_9 |
+| 94             | Halloween | STRM_BGM_EVT_HALLOWEEN | https://youtu.be/OS8_uRbVOIE?si=7s_K2t1biNq6FbAc |
+| 95             | Harvest Festival | STRM_BGM_EVT_HARVEST | https://youtu.be/bv5ugfgUrks?si=KmaolX2zBIXjWk_9 |
 | 96             | Toy Day | | https://youtu.be/pAJ2rto1fYw?si=jsLMJOcBxhMnJEsr |
 | 97             | Toy Day Copy | | https://youtu.be/pAJ2rto1fYw?si=jsLMJOcBxhMnJEsr |
-| 98             | Chased by Bees | | https://youtu.be/5zdaYfNfYTc?si=SHI4MVlWe-kpUWrG |
-| 99             | Town Tree | | https://youtu.be/UYtqotvT2nA?si=RyXduASvA3_yk_AD |
-| 9A             | Saharah | | https://youtu.be/jf3qv4BGFX0?si=PX2ICGhF_VJsbbM1 |
-| 9B             | Bingo | | https://youtu.be/ttGpfTsjz4A?si=1wNUeJt8rCyOeRfR |
+| 98             | Chased by Bees | STRM_BGM_FLD_HORNET | https://youtu.be/5zdaYfNfYTc?si=SHI4MVlWe-kpUWrG |
+| 99             | Town Tree | STRM_BGM_FLD_SYMBOLTREE | https://youtu.be/UYtqotvT2nA?si=RyXduASvA3_yk_AD |
+| 9A             | Saharah | STRM_BGM_FLD_CML | https://youtu.be/jf3qv4BGFX0?si=PX2ICGhF_VJsbbM1 |
+| 9B             | Bingo | STRM_BGM_FLD_BINGO | https://youtu.be/ttGpfTsjz4A?si=1wNUeJt8rCyOeRfR |
 | 9C             | How Unfortunate! | | https://youtu.be/lZxqiZv4Al0?si=r8lXxRgQEDAf0WUt |
 | 9D             | Taken Out! | | https://youtu.be/Q-rla7mplIQ?si=4iB2p8OW_I7kstay |
-| 9E             | Success | | https://youtu.be/iVFtnBtUnAk?si=8Nvj1aUstwv-dt7i |
+| 9E             | Success | STRM_BGM_FNFR_COMPLETE | https://youtu.be/iVFtnBtUnAk?si=8Nvj1aUstwv-dt7i |
 | 9F             | Success Copy | | https://youtu.be/iVFtnBtUnAk?si=8Nvj1aUstwv-dt7i |
-| A0             | Amazing Coffee! | | https://youtu.be/nEi1F08dDoc?si=H4ZhptZ6zRyx50p4 |
-| A1             | Train Arrival | | https://youtu.be/Hsy29kP3Z6g?si=Eav2X3Yai1ToQkaQ |
-| A2             | Train Departure | | https://youtu.be/11fWHJRMsOo?si=_CAFZSbMeiqgsDOc |
-| A3             | Town Hall | | https://youtu.be/i5QXe5xvlEo?si=I_kLjrgW6IZ0gKGQ |
-| A4             | Train Station | | https://youtu.be/aPYxvlfVyFk?si=vsm84zBAprbE2rvt |
-| A5             | The Roost | | https://youtu.be/z2j6x-oxkAc?si=gVmMjIgeQaJ99ZPs |
-| A6             | Crazy Redd's | | https://youtu.be/1i0UHTC2ymI?si=Ftk7McMbOp_dK_BL |
-| A7             | Igloo | | https://youtu.be/IUf_olWiSEE?si=EjPwfTpuRAtJsyqP |
+| A0             | Amazing Coffee! | STRM_BGM_FNFR_COFFEE | https://youtu.be/nEi1F08dDoc?si=H4ZhptZ6zRyx50p4 |
+| A1             | Train Arrival | STRM_BGM_FNFR_TRAIN_ENTRY | https://youtu.be/Hsy29kP3Z6g?si=Eav2X3Yai1ToQkaQ |
+| A2             | Train Departure | STRM_BGM_FNFR_TRAIN_RETIRE | https://youtu.be/11fWHJRMsOo?si=_CAFZSbMeiqgsDOc |
+| A3             | Town Hall | STRM_BGM_IND_OFFICE | https://youtu.be/i5QXe5xvlEo?si=I_kLjrgW6IZ0gKGQ |
+| A4             | Train Station | STRM_BGM_IND_STATION | https://youtu.be/aPYxvlfVyFk?si=vsm84zBAprbE2rvt |
+| A5             | The Roost | STRM_BGM_IND_CAFE | https://youtu.be/z2j6x-oxkAc?si=gVmMjIgeQaJ99ZPs |
+| A6             | Crazy Redd's | STRM_BGM_IND_GALLERY | https://youtu.be/1i0UHTC2ymI?si=Ftk7McMbOp_dK_BL |
+| A7             | Igloo | STRM_BGM_IND_IGLOO | https://youtu.be/IUf_olWiSEE?si=EjPwfTpuRAtJsyqP |
 | A8             | Nookling Junction | | https://youtu.be/LnlUlnM4Xc0?si=-5ejMGXMKS3Nljc5 |
 | A9             | T&T Mart | | https://youtu.be/YS22pw912sc?si=vf1D9xXtA0bxWWPc |
 | AA             | Super T&T | | https://youtu.be/243TJSANKJE?si=PXcMFLrHpnARIjI_ |
 | AB             | T.I.Y. | | https://youtu.be/rFist-JTTRw?si=2RMxoWRGTgUuzLOU |
 | AC             | T&T Emporium | | https://youtu.be/D5fw8pA227c?si=ACWBgnuj2YP0Lfc4 |
-| AD             | We'll Be Closing Shortly... | | https://youtu.be/Hz_Nnf-d8QI?si=eNg1SzaGpZgqRnbr |
-| AE             | Gardening Store | | https://youtu.be/y-oWcEHj7PU?si=eqGoe6tCcEqyjWD6 |
-| AF             | GracieGrace | | https://youtu.be/8kkGeX84Fzo?si=EEe559F9f5GtIrnz |
-| B0             | Nook's Homes | | https://youtu.be/VF2fRfQIv_U?si=xiB0wuu5nRhzYEEX |
-| B1             | Able Sisters | | https://youtu.be/u8abuHoFo6M?si=dy0jtFKsBBM0eR1X |
-| B2             | Shampoodle | | https://youtu.be/7gyz5_-avRI?si=p31l8h2hzpM-PeME |
-| B3             | Kicks | | https://youtu.be/PbDdW1Paz-A?si=3KN8VArokkc7eNrG |
-| B4             | Club LOL | | https://youtu.be/XVkvekCfDjM?si=GmPfARvprz_u4wuX |
-| B5             | Fortune Shop | | https://youtu.be/vU7DcKzosqA?si=MH0OTbDJA_DFOuu5 |
-| B6             | Katrina's Fortune Telling | | https://youtu.be/iDAcdNUwfqs?si=uLpvnGLJtnRD0-72 |
-| B7             | Dream Suite | | https://youtu.be/B6LLZKyU8_Y?si=Lw1MBiPFVioq-ZQV |
+| AD             | We'll Be Closing Shortly... | STRM_BGM_IND_KODANUKI_CLOSE | https://youtu.be/Hz_Nnf-d8QI?si=eNg1SzaGpZgqRnbr |
+| AE             | Gardening Store | STRM_BGM_IND_FLORISTS | https://youtu.be/y-oWcEHj7PU?si=eqGoe6tCcEqyjWD6 |
+| AF             | GracieGrace | STRM_BGM_IND_GRACE | https://youtu.be/8kkGeX84Fzo?si=EEe559F9f5GtIrnz |
+| B0             | Nook's Homes | STRM_BGM_IND_TANUKICHI | https://youtu.be/VF2fRfQIv_U?si=xiB0wuu5nRhzYEEX |
+| B1             | Able Sisters | STRM_BGM_IND_ABLESISTERS | https://youtu.be/u8abuHoFo6M?si=dy0jtFKsBBM0eR1X |
+| B2             | Shampoodle | STRM_BGM_IND_BEAUTYSALON | https://youtu.be/7gyz5_-avRI?si=p31l8h2hzpM-PeME |
+| B3             | Kicks | STRM_BGM_IND_SHOESHOP | https://youtu.be/PbDdW1Paz-A?si=3KN8VArokkc7eNrG |
+| B4             | Club LOL | STRM_BGM_IND_CLUB444 | https://youtu.be/XVkvekCfDjM?si=GmPfARvprz_u4wuX |
+| B5             | Fortune Shop | STRM_BGM_IND_FORTUNE | https://youtu.be/vU7DcKzosqA?si=MH0OTbDJA_DFOuu5 |
+| B6             | Katrina's Fortune Telling | STRM_BGM_IND_FORTUNEDEMO | https://youtu.be/iDAcdNUwfqs?si=uLpvnGLJtnRD0-72 |
+| B7             | Dream Suite | STRM_BGM_IND_YUMEMI | https://youtu.be/B6LLZKyU8_Y?si=Lw1MBiPFVioq-ZQV |
 | B8             | Museum | | https://youtu.be/5quv5apg5TI?si=iPoUgAkduZ6HLw0P |
-| B9             | Post Office (Day) | | https://youtu.be/TcCmg4ZsrPg?si=_LlCTi_6eyYQjTWl |
-| BA             | Post Office (Night) | | https://youtu.be/YerzYnmjkcQ?si=LoQfQIU6XJHW-eSc |
+| B9             | Post Office (Day) | STRM_BGM_IND_POST_DAY | https://youtu.be/TcCmg4ZsrPg?si=_LlCTi_6eyYQjTWl |
+| BA             | Post Office (Night) | STRM_BGM_IND_POST_NIGHT | https://youtu.be/YerzYnmjkcQ?si=LoQfQIU6XJHW-eSc |
 | BB             | Museum (Personal Exhibit) | | https://youtu.be/2e_EPe_iTI4?si=jdm-PTE1Ki0d-3wB |
-| BC             | Police Station | | https://youtu.be/t1qDEHLrMLs?si=HUHP_L17hhvWNJaq |
-| BD             | Re-Tail | | https://youtu.be/yUHm6wPHjLM?si=NoKU7YDQIrziCwIO |
-| BE             | Resetti | | https://youtu.be/nPdR_kFFuTQ?si=NzNglCgSa6qJbGSU |
-| BF             | Don Resetti | | https://youtu.be/GMXhEfVgess?si=_YPt3jcF7VfgUHqR |
-| C0             | Reset Surveillance Center | | https://youtu.be/oZT_Y_m-u-4?si=wCaDprCmXta0kG38 |
+| BC             | Police Station | STRM_BGM_IND_POLICEBOX | https://youtu.be/t1qDEHLrMLs?si=HUHP_L17hhvWNJaq |
+| BD             | Re-Tail | STRM_BGM_IND_RECYCLE | https://youtu.be/yUHm6wPHjLM?si=NoKU7YDQIrziCwIO |
+| BE             | Resetti | STRM_BGM_FLD_RESET | https://youtu.be/nPdR_kFFuTQ?si=NzNglCgSa6qJbGSU |
+| BF             | Don Resetti | STRM_BGM_FLD_RACKET | https://youtu.be/GMXhEfVgess?si=_YPt3jcF7VfgUHqR |
+| C0             | Reset Surveillance Center | STRM_BGM_IND_RESET_SCRAMBLE | https://youtu.be/oZT_Y_m-u-4?si=wCaDprCmXta0kG38 |
 | C1             | Award Ceremony | | https://youtu.be/9vtqzMzbfao?si=YYK5juS2efNql99c |
 | C2             | Award Fanfare | | https://youtu.be/ykqWIJj7OaI?si=4Z_1wgGwJ7apj9TJ |
-| C3             | Tortimer Island (Indoors) | | https://youtu.be/zgSXgyLwLtU?si=GBAqPahoiVhXE7nP |
-| C4             | Tortimer Island (Day) | | https://youtu.be/wmL6JKxTxqs?si=-aKM8_eQNPlV1SXB |
-| C5             | Tortimer Island (Night) | | https://youtu.be/oikomQB2Hac?si=q4ghM7nXxq-cjhtV |
-| C6             | Island Tour (Day) | | https://youtu.be/NIhBxsvPwdw?si=f9FhowkMZ8jxaW0q |
-| C7             | Island Tour (Day - 30 Seconds Remaining) | | https://youtu.be/a2KNvoFaLsE?si=nLCPk0wWZSpauO8x |
-| C8             | Island Tour (Night) | | https://youtu.be/x7WnxrxHF6U?si=MNK_xMb0e4hZFnro |
-| C9             | Island Tour (Night - 30 Seconds Remaining) | | https://youtu.be/nbI2tX--5n0?si=Afdfd3-0WECgnFco |
-| CA             | Island Tour (Hammer) | | https://youtu.be/fgaUazufPXY?si=-Es_iplrkLJQ2S66 |
-| CB             | Island Tour (Hammer - 30 Seconds Remaining) | | https://youtu.be/nFi-NVdN6zw?si=mcvkrz1aOwtS_sHJ |
-| CC             | Island Tour (Hide and Seek) | | https://youtu.be/m3C4vgrFJs8?si=lAmpHp43zZt3yS2o |
-| CD             | Island Tour (Hide and Seek - 30 Seconds Remaining) | | https://youtu.be/CFV6GSTogpY?si=TJXwtabvjc-bffE6 |
+| C3             | Tortimer Island (Indoors) | STRM_BGM_ISL_TOURDESK | https://youtu.be/zgSXgyLwLtU?si=GBAqPahoiVhXE7nP |
+| C4             | Tortimer Island (Day) | STRM_BGM_ISL_LOBBY_DAY | https://youtu.be/wmL6JKxTxqs?si=-aKM8_eQNPlV1SXB |
+| C5             | Tortimer Island (Night) | STRM_BGM_ISL_LOBBY_NIGHT | https://youtu.be/oikomQB2Hac?si=q4ghM7nXxq-cjhtV |
+| C6             | Island Tour (Day) | STRM_BGM_ISL_GAME_DAY | https://youtu.be/NIhBxsvPwdw?si=f9FhowkMZ8jxaW0q |
+| C7             | Island Tour (Day - 30 Seconds Remaining) | STRM_BGM_ISL_GAME_DAY_FAST | https://youtu.be/a2KNvoFaLsE?si=nLCPk0wWZSpauO8x |
+| C8             | Island Tour (Night) | STRM_BGM_ISL_GAME_NIGHT | https://youtu.be/x7WnxrxHF6U?si=MNK_xMb0e4hZFnro |
+| C9             | Island Tour (Night - 30 Seconds Remaining) | STRM_BGM_ISL_GAME_NIGHT_FAST | https://youtu.be/nbI2tX--5n0?si=Afdfd3-0WECgnFco |
+| CA             | Island Tour (Hammer) | STRM_BGM_ISL_GAME_HAMMER | https://youtu.be/fgaUazufPXY?si=-Es_iplrkLJQ2S66 |
+| CB             | Island Tour (Hammer - 30 Seconds Remaining) | STRM_BGM_ISL_GAME_HAMMER_FAST | https://youtu.be/nFi-NVdN6zw?si=mcvkrz1aOwtS_sHJ |
+| CC             | Island Tour (Hide and Seek) | STRM_BGM_ISL_GAME_KAKURENBO | https://youtu.be/m3C4vgrFJs8?si=lAmpHp43zZt3yS2o |
+| CD             | Island Tour (Hide and Seek - 30 Seconds Remaining) | STRM_BGM_ISL_GAME_KAKURENBO_FAST | https://youtu.be/CFV6GSTogpY?si=TJXwtabvjc-bffE6 |
 | CE             | Island Tour 30 Seconds Remaining Notifier | | - |
 | CF             | Island Tour Awards Ceremony | | https://youtu.be/nQBCTF5QbCI?si=SIyeOsLVz2AvYOSl |
 | D0             | New Year's Eve (1 Hour Remaining) | | https://youtu.be/IefHr49WWCU?si=zumZBy0O6rgIL0p_ |
@@ -215,10 +215,10 @@
 | D4             | New Year's (2 A.M. to 6 A.M.) | | https://youtu.be/nOe_muNo-XY?si=8Z3D_MstAvv_V0W2 |
 | D5             | Happy New Year! | | https://youtu.be/yK1z_ZMP6F0?si=EzZYnBKfqNWN2_JX |
 | D6             | New Year's (6 A.M. On) | | https://youtu.be/dSEiONxPNdk?si=0CyoFCR903gY7VW9 |
-| D7             | Fireworks Festival | | https://youtu.be/pfP1xVtWGvk?si=x4ZMOBFsq6D7VbGR |
+| D7             | Fireworks Festival | STRM_BGM_EVT_FIREWORKS | https://youtu.be/pfP1xVtWGvk?si=x4ZMOBFsq6D7VbGR |
 | D8             | Bunny Day (With Zipper) | | https://youtu.be/2jFEVe2dPbE?si=r-hL6nAP4QAKWpVb |
-| D9             | Shrunk's Performance | | https://youtu.be/riItTWvdpgo?si=gI3M7tufW8K29HwA |
-| DA             | Shrunk's Outro | | https://youtu.be/rxm8rAyRt4g?si=1LWCWGocSVEMoLj- |
+| D9             | Shrunk's Performance | STRM_BGM_UPA_OPEN | https://youtu.be/riItTWvdpgo?si=gI3M7tufW8K29HwA |
+| DA             | Shrunk's Outro | STRM_BGM_UPA_CLOSE | https://youtu.be/rxm8rAyRt4g?si=1LWCWGocSVEMoLj- |
 | DB             | Public Works Project Dedication Ceremony | | https://youtu.be/Ob_zJ8WmpL8?si=74vvpCboiIGgDYkU |
 | DC             | CRASH | | - |
 | DD             | CRASH | | - |
@@ -228,13 +228,13 @@
 | E1             | CRASH | | - |
 | E2             | CRASH | | - |
 | E3             | CRASH | | - |
-| E4             | Campground (Day) | | https://youtu.be/64PY-x0ZwhY?si=MBWyiEm30sCCvNdk |
-| E5             | Campground (Day - Rain) | | https://youtu.be/Ud4COcMu1Y0?si=oA8YmqyAbnifa_yg |
-| E6             | Campground (Day - Snow) | | https://youtu.be/A1AzWywZTAg?si=yHXVBGZh0fkyV2p7 |
+| E4             | Campground (Day) | STRM_BGM_AUTOCAMP_DAY_SUNNY | https://youtu.be/64PY-x0ZwhY?si=MBWyiEm30sCCvNdk |
+| E5             | Campground (Day - Rain) | STRM_BGM_AUTOCAMP_DAY_RAINY | https://youtu.be/Ud4COcMu1Y0?si=oA8YmqyAbnifa_yg |
+| E6             | Campground (Day - Snow) | STRM_BGM_AUTOCAMP_DAY_SNOWY | https://youtu.be/A1AzWywZTAg?si=yHXVBGZh0fkyV2p7 |
 | E7             | CRASH | | - |
-| E8             | Campground (Night) | | https://youtu.be/PucU8RlIeyE?si=OQsRlAk6abbROjAc |
-| E9             | Campground (Night - Rain) | | https://youtu.be/zic5ji0kLvg?si=BD7MjSJTvxm5XziH |
-| EA             | Campground (Night - Snow) | | https://youtu.be/byXK5TB4JAM?si=MdBi8x-_Pr63qhlK |
+| E8             | Campground (Night) | STRM_BGM_AUTOCAMP_NIGHT_SUNNY | https://youtu.be/PucU8RlIeyE?si=OQsRlAk6abbROjAc |
+| E9             | Campground (Night - Rain) | STRM_BGM_AUTOCAMP_NIGHT_RAINY | https://youtu.be/zic5ji0kLvg?si=BD7MjSJTvxm5XziH |
+| EA             | Campground (Night - Snow) | STRM_BGM_AUTOCAMP_NIGHT_SNOWY | https://youtu.be/byXK5TB4JAM?si=MdBi8x-_Pr63qhlK |
 | EB             | CRASH | | - |
 | EC             | CRASH | | - |
 | ED             | CRASH | | - |
