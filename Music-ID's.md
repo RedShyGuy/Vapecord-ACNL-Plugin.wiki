@@ -257,6 +257,11 @@
 | FE             | CRASH | - | - |
 | FF             | CRASH | - | - |
 
+<audio controls>
+  <source src="https://example.com/path/to/audio.mp3" type="audio/mpeg">
+  ...
+</audio>
+
 Other Music ID's (ID not found yet):
 | ID (Hex)       | Music Title  | Sound File | Link To Music  |
 | -------------- | ------------ | ------------ | -------------- |
