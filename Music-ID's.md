@@ -184,10 +184,10 @@
 | B5             | Fortune Shop | STRM_BGM_IND_FORTUNE | https://youtu.be/vU7DcKzosqA?si=MH0OTbDJA_DFOuu5 |
 | B6             | Katrina's Fortune Telling | STRM_BGM_IND_FORTUNEDEMO | https://youtu.be/iDAcdNUwfqs?si=uLpvnGLJtnRD0-72 |
 | B7             | Dream Suite | STRM_BGM_IND_YUMEMI | https://youtu.be/B6LLZKyU8_Y?si=Lw1MBiPFVioq-ZQV |
-| B8             | Museum | | https://youtu.be/5quv5apg5TI?si=iPoUgAkduZ6HLw0P |
+| B8             | Museum | STRM_BGM_IND_MUSEUM | https://youtu.be/5quv5apg5TI?si=iPoUgAkduZ6HLw0P |
 | B9             | Post Office (Day) | STRM_BGM_IND_POST_DAY | https://youtu.be/TcCmg4ZsrPg?si=_LlCTi_6eyYQjTWl |
 | BA             | Post Office (Night) | STRM_BGM_IND_POST_NIGHT | https://youtu.be/YerzYnmjkcQ?si=LoQfQIU6XJHW-eSc |
-| BB             | Museum (Personal Exhibit) | | https://youtu.be/2e_EPe_iTI4?si=jdm-PTE1Ki0d-3wB |
+| BB             | Museum (Personal Exhibit) | STRM_BGM_IND_SHOWROOM | https://youtu.be/2e_EPe_iTI4?si=jdm-PTE1Ki0d-3wB |
 | BC             | Police Station | STRM_BGM_IND_POLICEBOX | https://youtu.be/t1qDEHLrMLs?si=HUHP_L17hhvWNJaq |
 | BD             | Re-Tail | STRM_BGM_IND_RECYCLE | https://youtu.be/yUHm6wPHjLM?si=NoKU7YDQIrziCwIO |
 | BE             | Resetti | STRM_BGM_FLD_RESET | https://youtu.be/nPdR_kFFuTQ?si=NzNglCgSa6qJbGSU |
@@ -207,7 +207,7 @@
 | CC             | Island Tour (Hide and Seek) | STRM_BGM_ISL_GAME_KAKURENBO | https://youtu.be/m3C4vgrFJs8?si=lAmpHp43zZt3yS2o |
 | CD             | Island Tour (Hide and Seek - 30 Seconds Remaining) | STRM_BGM_ISL_GAME_KAKURENBO_FAST | https://youtu.be/CFV6GSTogpY?si=TJXwtabvjc-bffE6 |
 | CE             | Island Tour 30 Seconds Remaining Notifier | STRM_BGM_ISL_LAST30FANFARE | - |
-| CF             | Island Tour Awards Ceremony | | https://youtu.be/nQBCTF5QbCI?si=SIyeOsLVz2AvYOSl |
+| CF             | Island Tour Awards Ceremony | STRM_BGM_ISL_AWARD | https://youtu.be/nQBCTF5QbCI?si=SIyeOsLVz2AvYOSl |
 | D0             | New Year's Eve (1 Hour Remaining) | | https://youtu.be/IefHr49WWCU?si=zumZBy0O6rgIL0p_ |
 | D1             | New Year's Eve (30 Minutes Remaining) | | https://youtu.be/D80fXoJ_dms?si=nQbajTz_P2LftlAL |
 | D2             | New Year's Eve (10 Minutes Remaining) | | https://youtu.be/E4tGAtnKvq0?si=wiDVjlRrytcQaowE |
@@ -219,40 +219,40 @@
 | D8             | Bunny Day (With Zipper) | STRM_BGM_EVT_EASTER | https://youtu.be/2jFEVe2dPbE?si=r-hL6nAP4QAKWpVb |
 | D9             | Shrunk's Performance | STRM_BGM_UPA_OPEN | https://youtu.be/riItTWvdpgo?si=gI3M7tufW8K29HwA |
 | DA             | Shrunk's Outro | STRM_BGM_UPA_CLOSE | https://youtu.be/rxm8rAyRt4g?si=1LWCWGocSVEMoLj- |
-| DB             | Public Works Project Dedication Ceremony | | https://youtu.be/Ob_zJ8WmpL8?si=74vvpCboiIGgDYkU |
-| DC             | CRASH | | - |
-| DD             | CRASH | | - |
-| DE             | CRASH | | - |
-| DF             | CRASH | | - |
-| E0             | CRASH | | - |
-| E1             | CRASH | | - |
-| E2             | CRASH | | - |
-| E3             | CRASH | | - |
+| DB             | Public Works Project Dedication Ceremony | STRM_BGM_FLD_CEREMONY | https://youtu.be/Ob_zJ8WmpL8?si=74vvpCboiIGgDYkU |
+| DC             | CRASH | - | - |
+| DD             | CRASH | - | - |
+| DE             | CRASH | - | - |
+| DF             | CRASH | - | - |
+| E0             | CRASH | - | - |
+| E1             | CRASH | - | - |
+| E2             | CRASH | - | - |
+| E3             | CRASH | - | - |
 | E4             | Campground (Day) | STRM_BGM_AUTOCAMP_DAY_SUNNY | https://youtu.be/64PY-x0ZwhY?si=MBWyiEm30sCCvNdk |
 | E5             | Campground (Day - Rain) | STRM_BGM_AUTOCAMP_DAY_RAINY | https://youtu.be/Ud4COcMu1Y0?si=oA8YmqyAbnifa_yg |
 | E6             | Campground (Day - Snow) | STRM_BGM_AUTOCAMP_DAY_SNOWY | https://youtu.be/A1AzWywZTAg?si=yHXVBGZh0fkyV2p7 |
-| E7             | CRASH | | - |
+| E7             | CRASH | - | - |
 | E8             | Campground (Night) | STRM_BGM_AUTOCAMP_NIGHT_SUNNY | https://youtu.be/PucU8RlIeyE?si=OQsRlAk6abbROjAc |
 | E9             | Campground (Night - Rain) | STRM_BGM_AUTOCAMP_NIGHT_RAINY | https://youtu.be/zic5ji0kLvg?si=BD7MjSJTvxm5XziH |
 | EA             | Campground (Night - Snow) | STRM_BGM_AUTOCAMP_NIGHT_SNOWY | https://youtu.be/byXK5TB4JAM?si=MdBi8x-_Pr63qhlK |
-| EB             | CRASH | | - |
-| EC             | CRASH | | - |
-| ED             | CRASH | | - |
-| EE             | CRASH | | - |
-| EF             | CRASH | | - |
-| F0             | CRASH | | - |
-| F1             | CRASH | | - |
-| F2             | CRASH | | - |
-| F3             | CRASH | | - |
-| F4             | CRASH | | - |
-| F5             | CRASH | | - |
-| F6             | CRASH | | - |
-| F7             | CRASH | | - |
-| F8             | CRASH | | - |
-| F9             | CRASH | | - |
-| FA             | CRASH | | - |
-| FB             | CRASH | | - |
-| FC             | CRASH | | - |
-| FD             | CRASH | | - |
-| FE             | CRASH | | - |
-| FF             | CRASH | | - |
+| EB             | CRASH | - | - |
+| EC             | CRASH | - | - |
+| ED             | CRASH | - | - |
+| EE             | CRASH | - | - |
+| EF             | CRASH | - | - |
+| F0             | CRASH | - | - |
+| F1             | CRASH | - | - |
+| F2             | CRASH | - | - |
+| F3             | CRASH | - | - |
+| F4             | CRASH | - | - |
+| F5             | CRASH | - | - |
+| F6             | CRASH | - | - |
+| F7             | CRASH | - | - |
+| F8             | CRASH | - | - |
+| F9             | CRASH | - | - |
+| FA             | CRASH | - | - |
+| FB             | CRASH | - | - |
+| FC             | CRASH | - | - |
+| FD             | CRASH | - | - |
+| FE             | CRASH | - | - |
+| FF             | CRASH | - | - |
