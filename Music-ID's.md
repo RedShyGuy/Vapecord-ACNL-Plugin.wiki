@@ -193,8 +193,8 @@
 | BE             | Resetti | STRM_BGM_FLD_RESET | https://youtu.be/nPdR_kFFuTQ?si=NzNglCgSa6qJbGSU |
 | BF             | Don Resetti | STRM_BGM_FLD_RACKET | https://youtu.be/GMXhEfVgess?si=_YPt3jcF7VfgUHqR |
 | C0             | Reset Surveillance Center | STRM_BGM_IND_RESET_SCRAMBLE | https://youtu.be/oZT_Y_m-u-4?si=wCaDprCmXta0kG38 |
-| C1             | Award Ceremony | | https://youtu.be/9vtqzMzbfao?si=YYK5juS2efNql99c |
-| C2             | Award Fanfare | | https://youtu.be/ykqWIJj7OaI?si=4Z_1wgGwJ7apj9TJ |
+| C1             | Award Ceremony | STRM_BGM_IND_AWARD | https://youtu.be/9vtqzMzbfao?si=YYK5juS2efNql99c |
+| C2             | Award Fanfare | STRM_BGM_IND_FNFR_AWARD | https://youtu.be/ykqWIJj7OaI?si=4Z_1wgGwJ7apj9TJ |
 | C3             | Tortimer Island (Indoors) | STRM_BGM_ISL_TOURDESK | https://youtu.be/zgSXgyLwLtU?si=GBAqPahoiVhXE7nP |
 | C4             | Tortimer Island (Day) | STRM_BGM_ISL_LOBBY_DAY | https://youtu.be/wmL6JKxTxqs?si=-aKM8_eQNPlV1SXB |
 | C5             | Tortimer Island (Night) | STRM_BGM_ISL_LOBBY_NIGHT | https://youtu.be/oikomQB2Hac?si=q4ghM7nXxq-cjhtV |
@@ -208,13 +208,13 @@
 | CD             | Island Tour (Hide and Seek - 30 Seconds Remaining) | STRM_BGM_ISL_GAME_KAKURENBO_FAST | https://youtu.be/CFV6GSTogpY?si=TJXwtabvjc-bffE6 |
 | CE             | Island Tour 30 Seconds Remaining Notifier | STRM_BGM_ISL_LAST30FANFARE | - |
 | CF             | Island Tour Awards Ceremony | STRM_BGM_ISL_AWARD | https://youtu.be/nQBCTF5QbCI?si=SIyeOsLVz2AvYOSl |
-| D0             | New Year's Eve (1 Hour Remaining) | | https://youtu.be/IefHr49WWCU?si=zumZBy0O6rgIL0p_ |
-| D1             | New Year's Eve (30 Minutes Remaining) | | https://youtu.be/D80fXoJ_dms?si=nQbajTz_P2LftlAL |
-| D2             | New Year's Eve (10 Minutes Remaining) | | https://youtu.be/E4tGAtnKvq0?si=wiDVjlRrytcQaowE |
-| D3             | New Year's Eve (5 Minutes Remaining) | | https://youtu.be/tW_P7ZpqCC8?si=AU371v_DU4sqiPtY |
-| D4             | New Year's (2 A.M. to 6 A.M.) | | https://youtu.be/nOe_muNo-XY?si=8Z3D_MstAvv_V0W2 |
-| D5             | Happy New Year! | | https://youtu.be/yK1z_ZMP6F0?si=EzZYnBKfqNWN2_JX |
-| D6             | New Year's (6 A.M. On) | | https://youtu.be/dSEiONxPNdk?si=0CyoFCR903gY7VW9 |
+| D0             | New Year's Eve (1 Hour Remaining) | STRM_BGM_EVT_COUNTDOWN_2300 | https://youtu.be/IefHr49WWCU?si=zumZBy0O6rgIL0p_ |
+| D1             | New Year's Eve (30 Minutes Remaining) | STRM_BGM_EVT_COUNTDOWN_2330 | https://youtu.be/D80fXoJ_dms?si=nQbajTz_P2LftlAL |
+| D2             | New Year's Eve (10 Minutes Remaining) | STRM_BGM_EVT_COUNTDOWN_2350 | https://youtu.be/E4tGAtnKvq0?si=wiDVjlRrytcQaowE |
+| D3             | New Year's Eve (5 Minutes Remaining) | STRM_BGM_EVT_COUNTDOWN_2355 | https://youtu.be/tW_P7ZpqCC8?si=AU371v_DU4sqiPtY |
+| D4             | New Year's (2 A.M. to 6 A.M.) | STRM_BGM_EVT_COUNTDOWN_0200 | https://youtu.be/nOe_muNo-XY?si=8Z3D_MstAvv_V0W2 |
+| D5             | Happy New Year! | STRM_BGM_EVT_NEWYEAR | https://youtu.be/yK1z_ZMP6F0?si=EzZYnBKfqNWN2_JX |
+| D6             | New Year's (6 A.M. On) | STRM_BGM_EVT_GANTAN | https://youtu.be/dSEiONxPNdk?si=0CyoFCR903gY7VW9 |
 | D7             | Fireworks Festival | STRM_BGM_EVT_FIREWORKS | https://youtu.be/pfP1xVtWGvk?si=x4ZMOBFsq6D7VbGR |
 | D8             | Bunny Day (With Zipper) | STRM_BGM_EVT_EASTER | https://youtu.be/2jFEVe2dPbE?si=r-hL6nAP4QAKWpVb |
 | D9             | Shrunk's Performance | STRM_BGM_UPA_OPEN | https://youtu.be/riItTWvdpgo?si=gI3M7tufW8K29HwA |
@@ -256,3 +256,8 @@
 | FD             | CRASH | - | - |
 | FE             | CRASH | - | - |
 | FF             | CRASH | - | - |
+
+Other Music ID's (ID not found yet):
+| ID (Hex)       | Music Title  | Sound File | Link To Music  |
+| -------------- | ------------ | ------------ | -------------- |
+| -              | CRASH | - | - |
