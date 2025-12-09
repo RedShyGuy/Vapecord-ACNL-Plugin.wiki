@@ -1,10 +1,3 @@
-<div style="width:300px">
-  <iframe
-    style="width: 100%; height: 50px; border:none;"
-    src="https://www.youtube.com/embed/YdRj7VxbDHY?si=AE3tT0ict4VSYt_5?controls=1&modestbranding=1&iv_load_policy=3&rel=0&autohide=1">
-  </iframe>
-</div>
-
 | ID (Hex)       | Music Title  | Sound File | Link To Music  |
 | -------------- | ------------ | ------------ | -------------- |
 | 00             | Title Theme | STRM_BGM_TITLE | https://youtu.be/YdRj7VxbDHY?si=AE3tT0ict4VSYt_5 |
@@ -267,4 +260,4 @@
 Other Music ID's (ID not found yet):
 | ID (Hex)       | Music Title  | Sound File | Link To Music  |
 | -------------- | ------------ | ------------ | -------------- |
-| -              | CRASH | - | - |
+| -              | - | - | - |
