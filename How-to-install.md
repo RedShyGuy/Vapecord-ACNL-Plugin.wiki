@@ -1,6 +1,6 @@
 # How to install the Vapecord-ACNL-Plugin
 ## Direct Install (RECOMMENDED)
-1. Make sure you have [Luma Custom Firmware](https://3ds.hacks.guide/) installed!
+1. Make sure you have [Luma Custom Firmware](https://3ds.hacks.guide/) installed and updated to the newest version!
 2. Download the [Universal Updater](https://universal-team.net/projects/universal-updater.html) and install it on your 3DS/2DS!
 3. Open the App on your 3DS and look for the Vapecord-ACNL-Plugin, there you can install it directly on your 3DS/2DS!
 4. While in the Home Menu of your 3DS/2DS press `L` + `DPadDown` + `SELECT` to open the Rosalina Menu.
@@ -14,7 +14,7 @@
 7. Now just start your game and on the top screen should appear a blue screen for a moment, then the plugin is ready to be used!
 
 ## Manual Install
-1. Make sure you have [Luma Custom Firmware](https://3ds.hacks.guide/) installed!
+1. Make sure you have [Luma Custom Firmware](https://3ds.hacks.guide/) installed and updated to the newest version!
 2. Download the newest release of the Vapecord-ACNL-Plugin from the [releases page](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/releases)!
 3. Extract the `Vapecord.Public.zip` and put the content of it onto the root of your SD-Card, replace files if prompted!
 4. Start your 3DS/2DS and press START if the Luma Configuration Menu appears!
