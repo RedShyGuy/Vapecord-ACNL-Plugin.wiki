@@ -697,7 +697,14 @@ This will modify the party popper tool to edit the particles which it will spawn
 It will also pop instantly without the popping animation and after usage the popper will not disappear, therefore you can use it unlimited times.
 
 ### Camera Mod
-
+This lets you move around your camera freely.
+Following camera options are available:
+| Option | Description                   |
+| ------ | ----------------------------- |
+| Rotate Camera | You can rotate the camera by pressing `R` and `CPad`. |
+| Stop the Camera from following your player  | By pressing `R` and `X` |
+| Lock your player from moving | By pressing `R` and `Y` |
+| Move around the camera | You can move the camera by pressing `B` and `DPad` |
 
 ---
 
