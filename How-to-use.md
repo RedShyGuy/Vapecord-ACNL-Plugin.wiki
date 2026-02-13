@@ -705,7 +705,7 @@ The functions are:
 The Fast Text Speed cheat will instantly show the whole text inside the text box (every text box, like if you are talking to villagers), which makes it much faster to skip through it.
 ### Fast Game Speed
 The Fast Game Speed cheat will speed up the whole game to make it much faster.
-## Special Codes (**CHEATS WHICH AREN'T IN ANY FOLDERS**)
+
 ### Plugin Settings
 | Plugin Setting       | Description                |
 | --------------  | --------------------------  |
@@ -714,8 +714,6 @@ The Fast Game Speed cheat will speed up the whole game to make it much faster.
 | Set Standard Colors | The Set Standard Colors cheat lets you set custom standard colors. The standard colors include stuff like the plugin background, the plugin keyboards, plugin notifications, etc. For it to work you need the `FWKSetting.txt` file. To set it back just select Standard Colors.   |
 | Reset Settings | The Reset Settings cheat will reset every setting you set, includes the language, color, standard color. To see changes restart the plugin. |
 
-### Random Colors
-The Random Colors cheat will randomize every folder color every time you open the plugin menu (Note: Randomized Colors will not stay!, after the plugin was restarted the standard colors will be back).
 ### Non-Hacker Commands
 The Non-Hacker Commands cheat is a hidden cheat which is enabled by default (to disable it see [Disable Non-Hacker Commands](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#disable-non-hacker-commands)). Non Hacker Commands are executable commands you can set by just typing them in the chat, therefore even non hackers can use these commands while you are in the same room as them. 
 
