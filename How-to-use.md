@@ -188,7 +188,7 @@ This displays a few informations about your player, like your current coordinate
 Usually for debugging purposes used.
 
 ### Player Neck Position
-This rather useless cheat allows you to move around the neck of your player.
+This rather useless cheat allows you to move around the neck of your player by pressing `DPadDown` and `L`.
 
 ### Custom Hair&Eye Colors
 This allows you to have custom hair and eye colors!
@@ -200,14 +200,14 @@ By pressing the keyboard symbol on the cheat you get following options:
 | Set Eye Color | Set the [RGB Color](https://rgbcolorpicker.com/) you want to edit the eye color |
 | Save Colors | Lets you save the current colors to a file, the colors will automatically be set again when restarting your game |
 
-By pressing R you can randomize the eye and hair color!
+By pressing `R` you can randomize the eye and hair color!
 
 ### Wear Helmet And Accessory
 This lets you wear helmets and accessories at the same time, make sure to wear the accessory first!
 
 ### Player Faint
 This lets you faint your player like when getting stung by a scorpion or tarantula.
-Just press A + R to faint.
+Just press `A` + `R` to faint.
 
 ### Show Players On The Map
 This will show every player on the map with their respective colors as figures.
@@ -295,54 +295,98 @@ This lets you unlock/lock the QR Machine inside the tailor shop.
 ## Animation Codes
 
 ### Player Selector
-Player Selector lets you select other players to put animations onto them, drop items from their location and more! To select a player press `DPadRight` + `L` and select the wanted player. To deselect the player press `DPadLeft` + `L`.
+This lets you select other players to put animations onto them, drop items from their location and more! 
+To select a player press `DPadRight` + `L` and select the wanted player. 
+To deselect the player press `DPadLeft` + `L`.
 
 ### Anti Animation
-Anti Animations prevents other hackers to teleport you around or put animations onto you.
+This prevents other hackers to teleport you around or put animations onto you.
 
 ### Animation Modifier
-The Animation Modifier lets you modify the current animation of the selected player (selectable through the [Player Selector](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-selector)). There are several animation modes which you can set with `A` + `DPadRight`. 
+This lets you modify the current animation of the selected player (selectable through the [Player Selector](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-selector)). 
+There are several animation modes which you can set with `A` + `DPadRight`. 
 
 Here is a short explanation what which mode does:
 
 | Mode | Description                   |
 | ------ | ----------------------------- |
-| Animation Mode   | Is the main mode, which can do almost everything and needs Animation ID's to be inputted. |
-| Tool Mode | The tool mode lets you spawn a given tool into the hands of your player, only Tool Item ID's work with it. |
-| Snake Mode | The snake mode lets you use snake animations (more precised animations), uses Snake ID's. |
-| Emotion Mode   | The emotion mode lets you use emotions, uses Emotion ID's. |
+| Animation Mode   | Is the main mode, which can do almost everything and needs [Animation ID's](https://raw.githubusercontent.com/RedShyGuy/ACNL_ID_Lists/master/Animation_IDs.txt) to be inputted. |
+| Tool Mode | The tool mode lets you spawn a given tool into the hands of your player, only [Tool Item ID's]() work with it. |
+| Snake Mode | The snake mode lets you use snake animations (more precised animations), uses [Snake ID's](https://raw.githubusercontent.com/RedShyGuy/ACNL_ID_Lists/master/SNAKEIDNAME.txt). |
+| Emotion Mode   | The emotion mode lets you use emotions, uses [Emotion ID's](https://raw.githubusercontent.com/RedShyGuy/redshyguy.github.io/master/Emotion_IDs.txt). |
 | Sound Mode   | The sound mode lets you play any sound/music you want, uses Sound ID's. |
 | Appearance Mode   | The appearance mode lets you change the selected players hairstyle, hair color and eye color, uses Hair Style/Color and Eye Color ID's |
 
 If you selected the wanted mode you can now type in the wanted ID for it by pressing `A` + `DPadLeft`.
-After setting the ID you can execute the mode by pressing `A` + `B`. If you want the specific mode to be executed faster you can set the speed by pressing `A` + `DPadUp`.
-### Emotion Loop
-Emotion Loop lets you loop a selected emotion (selected in the emotion menu) if you hold down `B` while using the emotion.
-### Idle
-Idle lets you idle/reset the selected players (selectable through the [Player Selector](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-selector)) animation, useful if your player is stuck and can't move anymore. To idle just press `R`
-### Slow-Motion Animations
-Slow-Motion Animations lets you slow down your players animations (which will result in a funny way of the player walking around). To enable it press `L` + `DPadLeft`.
-### Set Animations On Everyone
-Set Animations On Everyone lets you set animations on every present player at the same time. The Animation Mode is linked to the [Animation Modifier](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#animation-modifier), refer to that cheat to set the Animation Mode. To put the animation onto the players press `A` + `R`. This cheat also lets you idle all the players at once with `R` + `B`. And you can also make every player fly up by pressing `Y` + `R`.
-## Seeding Codes 
-## Seed Codes (Sub-Folder From [Seeding Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#seeding-codes))
-### PickUp Seeder
-The PickUp Seeder lets you spawn every item to the ground by using one of the pickup modes. To set a pickup mode press `B` + `DPadRight`. After setting a pickup mode you can set an item ID by pressing `B` + `DPadLeft`. To spawn the item just press `Y` (the standard way of picking up items). You can also pickup every item that is on the ground through the PickUp Seeder by switching over to the `Remove Item` Mode by pressing `B` + `DPadDown` (to switch back to spawning items just press the keys again). You can also set the speed how fast you do the animation of the pickup mode by pressing `B` + `DPadUp`. There is also a Auto Pickup which will automatically spam the PickUp Seeder with no need of pressing `Y` anymore, to enable/disable it press `B` + `L`.
-### Walking Remover
-The Walking Remover lets you remove/destroy items you are walking over. To enable/disable it press `B` + `R`.
-### Firework Seeder
-The Firework Seeder lets you change the item which will appear after a fountain firework is used up. To change the ID just go to `Change Item ID`. To spawn a fountain firework into your inventory go to `Spawn Firework to Slot 1`. Here is a GIF showing how the code changes the used fountain firework.
 
-![](https://raw.githubusercontent.com/RedShyGuy/Vapecord-ACNL-Plugin/master/ezgif.com-resize.gif)
+After setting the ID you can execute the mode by pressing `A` + `B`. If you want the specific mode to be executed faster you can set the speed by pressing `A` + `DPadUp`.
+
+### Emotion Loop
+This lets you loop a selected emotion (selected in the emotion menu) if you hold down `B` while using the emotion.
+
+### Idle
+This lets you idle/reset the selected players (selectable through the [Player Selector](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-selector)) animation, useful if your player is stuck and can't move anymore. 
+To idle just press `R`
+
+### Slow-Motion Animations
+This lets you slow down your players animations (which will result in a funny way of the player walking around). 
+To enable it press `L` + `DPadLeft`.
+
+### Set Animations On Everyone
+This lets you set animations on every present player at the same time. 
+The Animation Mode is linked to the [Animation Modifier](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#animation-modifier), refer to that cheat to set the Animation Mode. 
+To put the animation onto the players press `A` + `R`. 
+This cheat also lets you idle all the players at once with `R` + `B`. 
+And you can also make every player fly up by pressing `Y` + `R`.
+
+---
+
+## Seeding Codes 
+
+## Seed Codes
+
+### PickUp Seeder
+This lets you spawn every item to the ground by using one of the pickup modes. 
+To set a pickup mode press `B` + `DPadRight`. 
+After setting a pickup mode you can set an item ID by pressing `B` + `DPadLeft`. 
+To spawn the item just press `Y` (the standard way of picking up items). 
+You can also pickup every item that is on the ground through the PickUp Seeder by switching over to the `Remove Item` Mode by pressing `B` + `DPadDown` (to switch back to spawning items just press the keys again). 
+You can also set the speed how fast you do the animation of the pickup mode by pressing `B` + `DPadUp`. 
+There is also a Auto Pickup which will automatically spam the PickUp Seeder with no need of pressing `Y` anymore, to enable/disable it press `B` + `L`.
+
+### Walking Remover
+This lets you remove/destroy items you are walking over. 
+To enable/disable it press `B` + `R`.
+
+### Firework Seeder
+This lets you change the item which will appear after a fountain firework is used up. To change the ID just go to `Change Item ID`. 
+To spawn a fountain firework into your inventory go to `Spawn Firework to Slot 1`.
+
 ### Map Editor
-The Map Editor lets you precisely spawn one or multiple items at once onto the ground. Enable/Disable it by pressing `START` + `DPadUp`. To move around press the `DPad`-Directions. To spawn the item/items press `A`. To make the spawn-size bigger/smaller to spawn more/less items press `START` + `DPadDown`. To set an Item ID you can either scroll through the Items by pressing `L`/`R` or manually set the Item ID by pressing `START` + `DPadRight`. This cheat can use the [Item Sequencer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#item-sequencer), more to that at the [Item Sequencer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#item-sequencer) part!
+This lets you precisely spawn one or multiple items at once onto the ground. 
+Enable/Disable it by pressing `START` + `DPadUp`. 
+To move around press the `DPad`-Directions. 
+To spawn the item/items press `A`. 
+To make the spawn-size bigger/smaller to spawn more/less items press `R`. 
+To set an Item ID you can either copy the current item on the ground by pressing `Y` or manually set the Item ID by pressing `L`. 
+
+This cheat can use the [Item Sequencer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#item-sequencer), more to that at the [Item Sequencer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#item-sequencer) part!
+
 ### Everything Seeder
-The Everything Seeder lets you change every item you interact with, with the chosen Item ID. To set the ID press the keyboard symbol on the bottom screen while on the cheat. To activate it hold down `L`, if you stop holding down it will not change the Items you interact with. Examples of interactions which will change through the cheat: Dropping Items, Picking Up Items, plucking weed, etc.
-## Drop Codes (Sub-Folder From [Seeding Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#seeding-codes))
+This lets you change every item you interact with, with the chosen Item ID. 
+To set the ID press the keyboard symbol on the bottom screen while on the cheat. 
+To activate it hold down `L`, if you stop holding down it will not change the Items you interact with. 
+Examples of interactions which will change through the cheat: Dropping Items, Picking Up Items, plucking weed, etc.
+
+## Drop Codes
+
 ### Item Sequencer
-The Item Sequencer is a cheat which allows you to drop a chain of different items. To set the chain refer to [Drop Modifiers](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#drop-modifiers). If you set a chain of items and drop an item with one of the dropper cheats ([Drop Items](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#drop-items), [Auto Drop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#auto-drop), [Touch Drop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#touch-drop), [Slot Drop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#slot-drop)) it will now switch over to the next item in the chain every time you drop. 
+This allows you to drop a chain of different items. 
+To set the chain refer to [Drop Modifiers](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#drop-modifiers). 
+If you set a chain of items and drop an item with one of the dropper cheats ([Drop Items](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#drop-items), [Auto Drop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#auto-drop), [Touch Drop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#touch-drop), [Slot Drop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#slot-drop)) it will now switch over to the next item in the chain every time you drop. 
 
 For example: Drop Chain(`2117`, `335B`, `0070`), if you now drop, the first item will be `2117`, drop again and the next one is `335B`, the next one will be `0070` and then the chain begins from the start again!
+
 ### Drop Modifiers
 | Option                  | Description                   |
 | ----------------------- | ----------------------------- |
@@ -351,32 +395,50 @@ For example: Drop Chain(`2117`, `335B`, `0070`), if you now drop, the first item
 | Change Item To Replace | The Item To Replace is the item that gets replaced if you drop an Item. Normally you can only replace `7FFE` (which is a Blank Spot with no item on it), but you can change it to any Item you want by pressing `A` + `DPadDown`. If you enter `FFFFFFFF` you will be able to replace every item. Example of replacing item `2117`: If you set it to `2117` you can now **only** drop items onto the item `2117`, which will replace it with the wanted item. |
 | Item Sequencer | Here you can set the chain for the [Item Sequencer](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#item-sequencer). Just press `A` + `DPadUp` and set the items you want to use for the chain, if you want to remove items out of the chain just press onto the item you want to remove and press `B`. |
 
-### Drop Items
-Drop Items lets you drop items instantly with no need of opening the inventory or having items in the inventory. To set an Item ID you want to drop press `Y` + `DPadRight`. To drop the item press `L` + `DPadDown`.
-### Auto Drop
-Auto Drop lets you drop items automatically while you walk with no need to spam buttons. To set an Item ID you want to drop press `Y` + `DPadRight`. To start/end the auto dropper press `Y` + `DPadLeft`.
-### Touch Drop
-Touch Drop lets you drop items at the position where you tapped on the town map. To set an Item ID you want to drop press `Y` + `DPadRight`.
-### Slot Drop
-Slot Drop lets you drop items which are selected in your inventory, just select the item and either press `R` + `Y` to single drop the item or `R` + `X` to automatically drop that item onto the ground.
-## Tree Codes (Sub-Folder From [Seeding Codes](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#seeding-codes))
+### Instant Item Dropper
+This lets you drop items instantly with no need of opening the inventory or having items in the inventory. 
+To set an Item ID you want to drop press `Y` + `DPadRight`. 
+To drop the item press `L` + `DPadDown`.
+
+### Auto Dropper
+This lets you drop items automatically while you walk with no need to spam buttons. 
+To set an Item ID you want to drop press `Y` + `DPadRight`. To start/end the auto dropper press `Y` + `DPadLeft`.
+
+### Touch Dropper
+This lets you drop items at the position where you tapped on the town map. To set an Item ID you want to drop press `Y` + `DPadRight`.
+
+### Item Slot Dropper
+This lets you drop items which are selected in your inventory, just select the item and either press `R` + `Y` to single drop the item or `R` + `X` to automatically drop that item onto the ground.
+
+## Tree Codes
+
 ### Infinite Fruit Tree
-Infinite Fruit Tree will let you shake fruit trees forever without the tree losing its fruits (or items, refer to [Fruit Tree Item Modifier](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fruit-tree-item-modifier) for more info on that).
+This will let you shake fruit trees forever without the tree losing its fruits (or items, refer to [Fruit Tree Item Modifier](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fruit-tree-item-modifier) for more info on that).
+
 ### Axe Tree Shake
-Axe Tree Shake lets you chop down trees by just shaking them.
+This lets you chop down trees by just shaking them.
+
 ### Fruit Tree Item Modifier
-Fruit Tree Item Modifier lets you modify the item that is present on a tree (for example apples) to whatever Item you want! Just press `A` + `DPadLeft` to set an Item ID which should appear on every tree (not permanent, will be reverted back to previous item (for example apples) after switching off the cheat!
+This lets you modify the item that is present on a tree (for example apples) to whatever Item you want! 
+Just press `A` + `DPadLeft` to set an Item ID which should appear on every tree (not permanent, will be reverted back to previous item (for example apples) after switching off the cheat!
+
 ### Instant Tree Chop
-Instant Tree Chop lets you chop trees by chopping them only once instead of the regular 3 times!
+This lets you chop trees by chopping them only once instead of the regular 3 times!
+
+---
+
 ## Money Codes
 ### Wallet
-The Wallet cheat lets you choose a wanted amount of bells which will be transferred to your wallet.
+This lets you choose a wanted amount of bells which will be transferred to your wallet.
+
 ### Bank
-The Bank cheat lets you choose a wanted amount of bells which will be transferred to your ABD/Bellpoint.
+This lets you choose a wanted amount of bells which will be transferred to your ABD/Bellpoint.
+
 ### Meow Coupons
-The Meow Coupons cheat lets you choose a wanted amount of meow coupons which will be transferred to your coupons.
+This lets you choose a wanted amount of meow coupons which will be transferred to your coupons.
+
 ### Badges
-The Badges cheat lets you choose of 4 different options:
+This lets you choose of 4 different options:
 
 | Option | Description                   |
 | ------ | ----------------------------- |
@@ -386,26 +448,84 @@ The Badges cheat lets you choose of 4 different options:
 | None   | Clears your badge list.       |
 
 ### Medals
-The Medals cheat lets you choose a wanted amount of medals which will be transferred to your medals.
+This lets you choose a wanted amount of medals which will be transferred to your medals.
+
 ### Turnips
-The Turnips cheat lets you edit the turnip price for the whole current week.
+This lets you edit the turnip price for the whole current week.
+
+---
+
 ## Island Codes
-### Fill Inv With Bonus Ore
-Fill Inv With Bonus Ore will fill your inventory with the bonus ore of the current Ore-Hunter Tour.
-### Fill Inv With Needed Fruit
-Fill Inv With Needed Fruit will fill your inventory with the fruits you need for the current Labyrinth Tour.
-### Hacker Island Spoof
-Hacker Island Spoof will let you go to a custom island which is only accessible through this cheat. Just enable the cheat and go to the local online island through talking to Kappn at his boat. There will be only people who also enabled this cheat!
-### Island Country Spoof
-Island Country Spoof will let you go to others countries islands. Just type in a Country ID and go to the local online island through talking to Kappn at his boat.
+
+### Unlock Island
+This lets you unlock/lock kappn and club tortimer. Just choose which of these two options you want to unlock or lock.
+
+### Max Ore Hunting Points
+This will let the game think you have a inventory filled with the bonus ore of the mini game. 
+Therefore you will receive max points at the tour results.
+
+### Instant Labyrinth Tour
+This will let the game think you have all needed fruits in your inventory. If you talk to Tortimer he will end the tour and you get max points.
+
+### Free Kappn Rides
+This lets you go to the island without the need of paying or having money at all.
+
 ### Island Shop Slot Modifier
-Island Shop Slot Modifier lets you modify the items which are present at the island shop in the island hut. Just type in 4 Item ID's (for every different Shop Item). For others to see the changes you must be the first person on the island!
-### All Tours Selectable
-All Tours Selectable lets you unlock every single Island Tour to play. Just enable the cheat and regularly go to Leilani to view the tours list!
+This lets you modify the items which are present at the island shop in the island hut. 
+Just type in 4 Item ID's (for every different Shop Item). 
+For others to see the changes you must be the first person on the island!
+
+### Unlock All Tours
+This fills the tour list with every available tour. 
+It will not actually "unlock" them, after disabling the cheats, you will not have every tour in the tour list!
+
 ### Island Acre Modifier
-Island Acre Modifier lets you modify the different acre tiles on the island. Just enable the cheat and type in the Acre ID's. For you to see it you must enable the cheat before going to the island. For others to see it too you also need to be the first person on the island.
+This lets you modify the different acre tiles on the island. 
+Just enable the cheat and type in the Acre ID's. 
+For you to see it you must enable the cheat before going to the island. 
+For others to see it too you also need to be the first person on the island.
+
 ### Island Buildings Modifier
-Island Building Modifier lets you modify the Island Hut Building and the Lloid Gyroid on the island. Just enable the cheat and enter the Building ID and the X and Y Coordinates of the Buildings. (To know which Coordinates you need to type in see World Coordinates in the [Player Info](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-info) cheat!)
+This lets you modify the Island Hut Building and the Lloid Gyroid on the island. 
+Just enable the cheat and enter the [Building ID](https://raw.githubusercontent.com/RedShyGuy/redshyguy.github.io/master/Building_IDs.txt) and the X and Y Coordinates of the Buildings. (To know which Coordinates you need to type in see: World Coordinates in the [Player Info](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-info) cheat!)
+
+### Island Saver
+This lets you backup and restore a island layout (all items present on the island).
+Following Options are available when pressing `L` and `Y`:
+
+| Option | Description                   |
+| ------ | ----------------------------- |
+| Backup Island | Lets you backup the current island layout to a file. |
+| Restore Island | Lets you restore backuped island layouts and load them onto your current island. |
+| Delete File | Lets you delete created backups. |
+
+---
+
+## NPC Codes
+
+### NPC Selector
+This lets you select a NPC that is currently on the same map as you by pressing `A` + `L`.
+This is needed to do when using the other NPC Codes.
+
+### NPC Animation Modifier
+This lets you set an animation onto the currently selected NPC.
+By pressing on the keyboard symbol while the cheat is selected you can enter the wanted [Animation ID](https://raw.githubusercontent.com/RedShyGuy/ACNL_ID_Lists/master/Animation_IDs.txt).
+After setting the ID, you can execute the animation by pressing `B` + `L`.
+
+### NPC Coordinate Modifier
+This lets you modify the coordinates of the currently selected NPC.
+To move them around press the `L` Button and one of the Directions of the `DPad`.
+
+### NPC Teleport To You
+This lets you teleport the currently selected NPC to your players position.
+This can be done by pressing the `L` and `Y` Button.
+
+### NPC Rotation Modifier
+This lets you modify the rotation of the currently selected NPC.
+This can be done by holding the `L` Button and moving the `CPad` to the wanted rotation.
+
+---
+
 ## Fun Codes
 ### Size Codes
 Size Codes lets you change some of the sizes of different objects in the game. Only you can see the changes. Just select one of the object's you want to change and select if it should be bigger or smaller, setting default will set it back to the standard size. If you want to disable all at once scroll down to the bottom and select `Reset all`.
