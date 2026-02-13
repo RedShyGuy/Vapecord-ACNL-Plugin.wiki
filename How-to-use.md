@@ -526,135 +526,136 @@ This can be done by holding the `L` Button and moving the `CPad` to the wanted r
 
 ---
 
-## Fun Codes
-### Size Codes
-Size Codes lets you change some of the sizes of different objects in the game. Only you can see the changes. Just select one of the object's you want to change and select if it should be bigger or smaller, setting default will set it back to the standard size. If you want to disable all at once scroll down to the bottom and select `Reset all`.
-### T-Pose
-The T-Pose cheat lets you disable the skeletal animations of the player and villager's. Which will end up in a t-shaped form of the player/villager (see picture).
+## Environment Codes
 
-![](https://cdn.discordapp.com/attachments/635194808859623444/787796175004762142/Snickerstream_-_21_FPS_13_12_2020_22_39_48.png)
-### Neck Position
-The Neck Position cheat lets you move your necks position around weirdly. Just press `L` + `DPadDown` to move it around.
-### Take TPC Pic
-The Take TPC Pic cheat lets you make cool TPC Pictures from anywhere you want! First hold down `A` to freeze the picture of the game, it will outline the position of where the TPC Picture will be taken. While holding down `A` press `L` once. Then wait until the shutter sound is finished and let go off `A`, you should now have your custom TPC Picture! If it did not work make sure you followed the tutorial correctly.
-### Force Send Chat
-The Force Send Chat cheat lets you spam the chat message box very quickly by holding down `R`. For it to work you need to send one message manually before hand!
-### Max Turbo Presses
-The Max Turbo Presses cheat makes it so you can spam stuff by just holding down your buttons. For example instead of needing to press `Y` very often to pickup multiple items you can just hold down `A`!
-### Ultimate Party Popper
-The Ultimate Party Popper cheat will modify the party popper tool to edit the particles which it will spawn. It will also pop instantly without the popping animation and after usage the popper will not disappear, therefore you can use it unlimited times.
-## Extra Codes
-### Shops Always Open
-The Shops Always Open cheat will bypass any closing times of the shops which will make every shop open 24/7.
-### Disable Save Menus
-The Disable Save Menus cheat disables the appearing of the save menu which will appear if `SELECT`/`START` is pressed. Which removes the annoying opening of it after the Plugin Cheat Menu has been opened (because the standard hotkey for the plugin `SELECT` is).
-### Disable Item Locks
-The Disable Item Locks cheat disables any items of locking by usage. For example, if you fall into a hole that hole gets locked, which means no other player can fall into the same hole as you. The same happens with tree stumps. If you sit down on a tree stump the stump gets locked, which means no other player can sit down onto it. This cheat disables that! It also makes dropping items much faster!
-### Can't Fall In Holes Or Pitfalls
-The Can't Fall In Holes Or Pitfalls cheat disables the falling into pitfalls/holes. The player can just walk over it with nothing happening!
-### Chat Bubbles Don't Disappear
-The Chat Bubbles Don't Disappear cheat locks any chat bubble from disappearing after it was sent by any of the players which are present. If a new message gets sent the old one will simply disappear and the new one will be locked!
-### Multi-Presses
-The Multi-Presses cheat lets you spam stuff with your buttons much quicker by spamming your buttons, for example you can pickup items super fast by spamming the `Y` button.
-### Show Mail Text
-The Show Mail Text cheat lets you display the contents of a mail in your inventory by just clicking onto the mail. Useful if you want to read the contents of the mail without opening it!
-### Water All Flowers
-The Water All Flowers cheat lets you water every single flower on the whole map in an instant by just pressing `DPadLeft` + `R`. It also works online in other player's town!
-### Weed Remover
-The Weed Remover cheat lets you remove every single weed on the whole map by just pressing `DPadLeft` + `L`. There are two different size modes for it (to edit the size mode press `DPadRight` + `L`), the `Offline Mode` and the `Online Mode`. The `Offline Mode` lets you remove every weed in an instant, but will break the internet connection if used online. To remove weeds online select the `Online Mode`, weeds won't be removed in an instant but still very quick, and it won't break the connection!
-### Fish Bite Always
-The Fish Bite Always cheat will let you instantly catch a fish after it's first bite onto the bobber. So no need to wait for the fish to bite into it!
-### Fish Can't Be Scared
-The Fish Can't Be Scared cheat will disable the disappearing of fish if you scare them by running at them, they will simply stay!
-### Edit Every Pattern
-The Edit Every Pattern cheat will edit every pattern so the game thinks it's your design, which will let you edit every design, even if it is not made by you. You only need to activate this cheat once, it will disable on its own after usage and the designs will stay editable forever if you save your game!
-### Grass Editor
-The Grass Editor cheat lets you edit the grass state instantly. To clear/fill all grass in your town press the keyboard on the bottom screen while on the cheat, there you can select one of the 2 options (clear or fill). To edit the exact grass spot you are standing on you first need to set a mode by pressing `DPadRight` + `R`, either the `clear-mode` or the `fill-mode`. Then press `DPadDown` + `R` to apply the edit to the grass spot, to see the changes reload the room (you can press `DPadUp` + `R` to instantly reload the room!).
-## Misc Codes
-### Change Tool Animation
-The Change Tool Animation cheat lets you edit the animation for every tool you can use, just type in the Animation ID you want for the tools to use. If you want to revert it back to the original animations just type `00` as an Animation ID into the cheat.
-### Change Gametype
-The Change Gametype cheat lets you change the current game type of the game. 
+### Always Daytime
+This sets a custom shader to the game. The shader makes the game generally much brighter, which gives the illusion that its always daytime.
 
-There are 4 different game types: 
-| Game Type       | Description                |
-| --------------  | --------------------------  |
-| `Offline`       | The standard mode if you are in your town alone with no other players.  |
-| `Online (Mode 1)`       | The online mode if you are in others towns or in your town with other players.   |
-| `Online (Mode 2)`       | The online mode if you are on the online island.  |
-| `Dream`       | The mode if you are in a dream town.  |
+### Always Aurora Lights
+This will always show aurora lights where ever you are.
 
-The `Offline` mode is pretty boring, but if you are on the online island and use the `Online (Mode 1)` you can add other players to your friend list just like you could online in yours or others towns! The `Dream` mode also has something cool, if you enable it and go into your own player house you may see a clone of your player inside of it! If you change any mode during an online session and a loading screen appears it could happen that the connection breaks, make sure to only have a different mode active if you really need it!
 ### Unbreakable Flowers
-The Unbreakable Flowers cheat makes every flower unbreakable, which means you can't destroy any flower by running over it.
-### Weather Modifier
-The Weather Modifier lets you modify the current weather (only you can see the changes). Just select one of the given weather. If you want to disable the cheat scroll down and select `Disable`.
-### Music Speed Modifier
-The Music Speed Modifier cheat lets you modify the speed of certain sounds in the game. Just select one of the speed options. If you want to disable the cheat scroll down and select `Disable`.
-### Show Players On The Map
-The Show Player On The Map cheat shows every player which is currently on the same map as you on your map as colored squares. The blue square is player 1, the red square player 2, the green square player 3 and the yellow square player 4.
-### Player Info
-The Player Info cheat shows you many different useful information about the current selected player. For example the players coordinates, the animation which the player is currently executing, the item the player is standing on and more!
-### Disable Non-Hacker Commands
-The Disable Non-Hacker Commands cheat lets you disable the [Non-Hacker Commands](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#non-hacker-commands), which are enabled by default.
-### Quick Menu
-The Quick Menu cheat is a menu with different useful cheats:
+This makes every flower unbreakable, which means you can't destroy any flower by running over it.
 
-| Cheat          | Description |
-| -------------- | --------------------------------------------  |
-| Building Modifier  | The Building Modifier lets you place/move/remove buildings in your town. `Place at your location...` will let you place the entered building ID at your players position. `Move to your location...` lets you move the selected building to your location. `Remove Building...` lets you remove the selected building which deletes it completely. To see most of the changes you need to save & quit your game and restart it (for example to remove the collisions of the moved/removed buildings).  |
-| Remove All Items  | The Remove All Items cheat will remove every single item on the current map. Includes every tree/bush/rock, every flower, etc. Make sure you are certain what you are about to do!  |
-| Clear Inventory  | The Clear Inventory cheat will remove every single item present in your inventory. Make sure you are certain what you are about to do! |
-| Search and replace  | The Search and replace cheat lets you search for items on the map and replace them an entered item. First enter the Item ID of the item you are searching for and then the Item ID of the item which will replace the searched item.  |
-| Reload Room  | The Reload Room cheat lets you reload the current room you are in, useful if you are somehow stuck or your menu is all glitched up!  |
-| Lock spot  | The Lock spot cheat lets you lock the spot you are standing on. Locking a spot means you can't drop items onto it, you can't bury there, etc. |
+### Weather Modifier
+This lets you modify the current weather (only you can see the changes). Just select one of the given weather types. 
+If you want to disable the cheat scroll down and select `Disable`.
+
+### Water All Flowers
+This lets you water every single flower on the whole map in an instant by just pressing `DPadLeft` + `R`. It also works online in other player's town!
+
+### Weed Remover
+This lets you remove every single weed on the whole map.
+Just press the keyboard symbol while the cheat is selected to remove all weeds.
+
+### Grass Editor
+This lets you edit the grass state instantly.
+To clear/fill all grass in your town press the keyboard on the bottom screen while on the cheat, there you can select one of the 2 options (clear or fill).
+To edit the exact grass spot you are standing on you first need to set a mode by pressing `DPadRight` + `R`, either the `clear-mode` or the `fill-mode`. 
+Then press `DPadDown` + `R` to apply the edit to the grass spot, to see the changes reload the room (you can press `DPadUp` + `R` to instantly reload the room!).
+
+### Freeze Grass State
+This will freeze the current grass state. Meaning no new dirt paths will occur. 
+Make sure to enable this cheat before loading your town!
+
+### Buried Item Inspector
+This lets you dig up items by just picking them up. Almost as if they aren't buried but are just laying on the ground.
+
+### Items Don't Disappear
+This cheat will stop the game from removing items on invalid positions, like in front of house doors, on top of buildings, etc..
+Make sure to enable this cheat before loading your town!
+
+## Fish Codes
+
+### Fish Bite Always
+This will let you instantly catch a fish after it's first bite onto the bobber. So no need to wait for the fish to bite into it!
+
+### Fish Can't Be Scared
+This will disable the disappearing of fish if you scare them by running at them, they will simply stay!
+
+## Insect Codes
+
+### Spawn Insects
+This will let you spawn or despawn any insects.
+To spawn insects you first must select the insect you want to use, do that by pressing on the keyboard symbol when the cheat is selected. There you can either directly set the insect ID (just the Item ID of the insect) or choose from list, displaying all insects.
+When choosing random in the choose from list option, every insect you spawn will be a random one.
+Now that you have chosen the insect you want to spawn, simply press `R` + `DPadUp` to spawn it.
+
+As there can only be 12 insects at a time you can despawn all insects on the map instantly by pressing `R` + `DPadDown`.
+
+### Insects Can't Be Scared
+This will disable insect's from getting scared if you run near them, walk too close or hit next to them with a net.
+
+---
+
+## Extra Codes
+
+### Shops Always Open
+This will bypass any closing times of the shops which will make every shop open 24/7.
+
+### Disable Save Menus
+This disables the appearing of the save menu which will appear if `SELECT`/`START` is pressed.
+
+### Disable Item Locks
+This disables any items of locking by usage. 
+For example, if you fall into a hole that hole gets locked, which means no other player can fall into the same hole as you. 
+The same happens with tree stumps. 
+If you sit down on a tree stump the stump gets locked, which means no other player can sit down onto it. 
+This cheat disables that! It also makes dropping items much faster!
+
+### Can't Fall In Holes Or Pitfalls
+This disables the falling into pitfalls/holes. The player can just walk over it with nothing happening!
+
+### Set Spots
+This lets you edit the spot state of an item spot.
+
+| Option | Description                   |
+| ------ | ----------------------------- |
+| Lock spot | The Lock spot cheat lets you lock the spot you are standing on. Locking a spot means you can't drop items onto it, you can't bury there, etc. |
 | Unlock spot  | The Unlock spot cheat lets you unlock the spot you are standing on. Unlocking it lets you drop items onto it, bury things there, etc. |
 | Lock Map | The Lock Map cheat lets you lock the whole map. Locking the map means you can't drop items anywhere, bury items anywhere, etc. Useful if someone visits your town and you don't want them to steal items from you or break your flowers! |
 | Unlock Map | The Unlock Map cheat lets you unlock the whole map. Unlocking the map lets you drop items everywhere, bury things everywhere, etc. |
 
-### More Than 3 Number On Island
-The More Than 3 Number On Island cheat will let you enter an unlimited amount of numbers in the online chat. The base game lets you only type in 3 Numbers per message, this cheat bypasses it!
-### Large FOV
-The Large FOV cheat will zoom out the screen so you can see more stuff around you. Doesn't work on the main street.
-### Move Furniture
-The Move Furniture cheat lets you move around any furniture in any house, it doesn't matter who owns the house. It even lets you move around furniture while you are playing online.
-### Can Walk When Talk
-The Can Walk When Talk cheat lets you walk around while interacting with any text box. Talking to villagers, reading signs, etc.
-### Keyboard Extender
-The Keyboard Extender cheat lets you extend the limit of the letters you can type into the chat, which lets you write much longer messages, it also enables the `@` symbol and lets you use the `Enter` button.
-### Custom Keyboard Symbols
-The Custom Keyboard Symbols cheat will edit the symbols in your symbol tab inside your keyboard to custom symbols which are through the standard game not obtainable/usable.
-### Faint
-The Faint cheat will faint the player just like if he got stung by a scorpion/tarantula. After waking up the player will be at the same spot they fainted.
-### Beans Particle Changer
-The Beans Particle Changer lets you change the particles which the bean tool produces by usage (the beans which get thrown). Just enter the Particle ID you want by pressing `DPadLeft` + `L`.
-### Always Daytime
-The Always Daytime cheat sets a custom shader to the game. The shader makes the game generally much brighter, which gives the illusion that its always daytime.
-### Fast Mode
-The Fast Mode will make certain functions faster, to enable/disable it press `DPadDown` + `R`.
+### Search and Replace
+This lets you search for items on the map and replace them with an entered Item ID. 
+First enter the Item ID of the item you are searching for and then the Item ID of the item which will replace the searched item.
 
-The functions are:
-- [Map Editor](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#map-editor)
-- [Drop Items](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#drop-items)
-- [Touch Drop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#touch-drop)
-- [Slot Drop](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#slot-drop)
-### Fast Text Speed
-The Fast Text Speed cheat will instantly show the whole text inside the text box (every text box, like if you are talking to villagers), which makes it much faster to skip through it.
-### Fast Game Speed
-The Fast Game Speed cheat will speed up the whole game to make it much faster.
+### Clear Map
+This will remove every single item on the current map. Includes every tree/bush/rock, every flower, etc. 
+Make sure you are certain what you are about to do!
 
-### Plugin Settings
-| Plugin Setting       | Description                |
-| --------------  | --------------------------  |
-| Set Color Mode       | The Set Color Mode cheats lets you set the color mode for the plugin folder colors! If you want to choose the `Custom` make sure you have the `color.txt` inside your plugin directory!  |
-| Set Language | The Set Language cheat lets you set one of the choosable languages which will be used for the plugins text, if you don't have the correct language file the language can't load. |
-| Set Standard Colors | The Set Standard Colors cheat lets you set custom standard colors. The standard colors include stuff like the plugin background, the plugin keyboards, plugin notifications, etc. For it to work you need the `FWKSetting.txt` file. To set it back just select Standard Colors.   |
-| Reset Settings | The Reset Settings cheat will reset every setting you set, includes the language, color, standard color. To see changes restart the plugin. |
+### Edit Every Pattern
+This will edit every pattern so the game thinks it's your design, which will let you edit every design, even if it is not made by you. You only need to activate this cheat once, it will disable on its own after usage and the designs will stay editable forever if you save your game!
 
-### Non-Hacker Commands
-The Non-Hacker Commands cheat is a hidden cheat which is enabled by default (to disable it see [Disable Non-Hacker Commands](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#disable-non-hacker-commands)). Non Hacker Commands are executable commands you can set by just typing them in the chat, therefore even non hackers can use these commands while you are in the same room as them. 
+### Amiibo Spoofer
+This lets you spawn in any amiibo at every location.
+Just enable the cheat, start the amiibo scanning process and a menu will open prompting you to choose the amiibo you want to use.
 
-Here are the different non hacker commands you can use:
+### Time Travel
+This lets you freely move the time forward or backward by either pressing `DPadRight` and `R` to forward or `DPadLeft` and `R` to backward time.
+By pressing the keyboard symbol when the cheat is selected you can also set the time it should forward or backward more precised.
+
+## Chat Codes
+
+### Chat Bubbles Don't Disappear
+This locks any chat bubble from disappearing after it was sent by any of the players which are present. If a new message gets sent the old one will simply disappear and the new one will be locked!
+
+### Chat Copy/Paste
+This lets you copy and paste your chat messages.
+Any copied or cut message will be saved to a clipboard file on your sdcard.
+
+To copy a message simply select it in the chat and press `DPadUp` and `L`, this will put the message in the clipboard.
+To cut a message simply select it in the chat and press `DPadDown` and `L`, this will put the message in the clipboard.
+To paste a copied/cut message from the clipboard just place your cursor where you want it to be pasted and press `DPadRight` and `L`.
+To delete a message simply select it in the chat and press `DPadLeft` and `L`, this will not put the message in the clipboard.
+
+### Force Send Chat
+This lets you spam the chat message box very quickly by holding down `R`. For it to work you need to send one message manually before hand!
+
+### Chat Commands
+This enables executable commands you can set by just typing them in the chat, therefore even non hackers can use these commands while you are in the same room as them. 
+
+Here are the different chat commands you can use:
 
 | Commands       | Type           | Description                                                                                       |
 | -------------- | -------------- | ------------------------------------------------------------------------------------------------- |
@@ -665,17 +666,117 @@ Here are the different non hacker commands you can use:
 | `I:XXXX`       | Item           | Replace `XXXX` with an item ID: It will drop the entered item.                                    |
 | `I:XXXXF:YYYY` | Item with Flag | Replace `XXXX` with an item ID and `YYYY` with a flag ID: It will drop the entered item + flag.   |
 
-You can also set these commands onto other players by adding this after the command:
+### Chat Button
+This adds helpful buttons to your chat, working exactly like the Chat Copy/Paste cheat, just not with hotkeys.
 
-| Commands       | Type           | Description                                                                                            |
-| -------------- | -------------- | ------------------------------------------------------------------------------------------------------ |
-| `P:X`          | Player         | Replace `X` with the player (`one`,`ONE`,`One` and `1` works for example).<br> Chooses player where the command gets executed, if no player is selected your own player will be used. |
+## Fun Codes
+
+### Size Codes
+This lets you change some of the sizes of different objects in the game. 
+Only you can see the changes.
+Just select one of the object's you want to change and select if it should be bigger or smaller, setting default will set it back to the standard size. 
+If you want to disable all at once scroll down to the bottom and select `Reset all`.
+
+### T-Pose
+This lets you disable the skeletal animations of the player and villager's. Which will end up in a t-shaped form of the player/villager.
+
+### Take TPC Pic
+This lets you make cool TPC Pictures from anywhere you want! First hold down `A` to freeze the picture of the game, it will outline the position of where the TPC Picture will be taken. 
+While holding down `A` press `DPadRight` once. 
+Then wait until the shutter sound is finished and let go off `A`, you should now have your custom TPC Picture! 
+If it did not work make sure you followed the tutorial correctly.
+
+### Max Turbo Presses
+This makes it so you can spam stuff by just holding down your buttons. For example instead of needing to press `Y` very often to pickup multiple items you can just hold down `A`!
+
+### Multi-Presses
+This lets you spam stuff with your buttons much quicker by spamming your buttons, for example you can pickup items super fast by spamming the `Y` button.
+
+### Ultimate Party Popper
+This will modify the party popper tool to edit the particles which it will spawn. 
+It will also pop instantly without the popping animation and after usage the popper will not disappear, therefore you can use it unlimited times.
+
+### Camera Mod
 
 
+---
 
+## Misc Codes
 
-Example:
+### Change Tool Animation
+This lets you edit the animation for every tool you can use, just type in the Animation ID you want for the tools to use. 
+If you want to revert it back to the original animations just type `00` as an Animation ID into the cheat.
 
-`I:2117P:one` | `I:2117P:1`
+### Change Gametype
+This lets you change the current game type of the game. 
 
-This will drop the item `2117` at player `1`.
+There are 4 different game types: 
+| Game Type       | Description                |
+| --------------  | --------------------------  |
+| `Offline`       | The standard mode if you are in your town alone with no other players.  |
+| `Online (Mode 1)`       | The online mode if you are in others towns or in your town with other players.   |
+| `Online (Mode 2)`       | The online mode if you are on the online island.  |
+| `Dream`       | The mode if you are in a dream town.  |
+
+The `Offline` mode is pretty boring, but if you are on the online island and use the `Online (Mode 1)` you can add other players to your friend list just like you could online in yours or others towns! 
+The `Dream` mode also has something cool, if you enable it and go into your own player house you may see a clone of your player inside of it! If you change any mode during an online session and a loading screen appears it could happen that the connection breaks, make sure to only have a different mode active if you really need it!
+
+### Radio Player
+This will show the currently playing music when the music changes in game.
+
+### Reload Room
+This lets you reload the current room you are in, useful if you are somehow stuck or your menu is all glitched up!
+
+### More Than 3 Number On Island
+This will let you enter an unlimited amount of numbers in the online chat. The base game lets you only type in 3 Numbers per message, this cheat bypasses it!
+
+### Large FOV
+This will zoom out the screen so you can see more stuff around you. Doesn't work on the main street.
+
+### Move Furniture
+This lets you move around any furniture in any house, it doesn't matter who owns the house. It even lets you move around furniture while you are playing online.
+
+### Can Walk When Talk
+This lets you walk around while interacting with any text box. Talking to villagers, reading signs, etc.
+
+### Keyboard Extender
+This lets you extend the limit of the letters you can type into the chat, which lets you write much longer messages, it also enables the `@` symbol and lets you use the `Enter` button.
+
+### Custom Keyboard Symbols
+This will edit the symbols in your symbol tab inside your keyboard to custom symbols which are through the standard game not obtainable/usable.
+
+### Beans Particle Changer
+This lets you change the particles which the bean tool produces by usage (the beans which get thrown). 
+Just enter the [Particle ID](https://raw.githubusercontent.com/RedShyGuy/redshyguy.github.io/master/Particle_IDs(1).txt) you want by pressing `DPadLeft` + `L`.
+
+### Fast Mode
+This will make certain functions faster, to enable/disable it press `DPadDown` + `R`.
+
+The functions are:
+- [Map Editor](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#map-editor)
+- [Instant Item Dropper](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#instant-item-dropper)
+- [Touch Dropper](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#touch-dropper)
+- [Slot Dropper](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#slot-dropper)
+
+### Fast Text Speed
+This will instantly show the whole text inside the text box (every text box, like if you are talking to villagers), which makes it much faster to skip through it.
+
+### Fast Game Speed
+This will speed up the whole game to make it much faster.
+
+### Fast Player Select
+This will automate the player selection screen with Isabelle. It will block any inputs and just spam through it to make it go quicker.
+
+---
+
+## Default Codes
+These Codes are always activated by default!
+If you don't know what you are doing, do not touch them. They need to be active for the plugin to properly work and to fix a lot of crashes that could occur if disabled.
+
+---
+
+### Plugin Settings
+| Plugin Setting       | Description |
+| --------------  | --------------------------  |
+| Change Language | This lets you change the current language to one of the available languages which will be used for the plugins text. |
+| Change Menu Colors | This lets you set the colors for each menu folder and its entries. Just choose the menu folder you want to edit and set the wanted color in [RGB](https://rgbcolorpicker.com/) |
