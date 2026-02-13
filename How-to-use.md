@@ -315,8 +315,8 @@ The ID Lists for the different cheats is located [here](https://redshyguy.github
 ---
 
 ## Save Codes
-### Town Name Changer🔴
-This lets you change your town name.
+### Town Name Changer
+This lets you change your town name. Press the Enter Symbol to confirm your new town name.
 
 ### Save Options
 | Option | Description                   |
@@ -333,7 +333,7 @@ This lets you change your town name.
 | Delete File | Lets you delete created backups from the SD-Card. |
 
 ### Tree Size Changer
-This lets you change the size of your towns tree.
+This lets you change the size of your towns tree. Reload your town to see the changes.
 
 ### Native Fruit Changer
 This lets you change your native town fruit to a different one.
@@ -342,7 +342,7 @@ This lets you change your native town fruit to a different one.
 This lets you unlock/lock all the Public Work Projects. 
 
 ### Grass Type Changer
-This lets you change the Grass Type of your town. 
+This lets you change the Grass Type of your town. Reload your town to see the changes.
 
 ### Caravan Villager Changer
 This lets you modify the currently visiting caravan villagers from your campground.
@@ -350,70 +350,111 @@ This lets you modify the currently visiting caravan villagers from your campgrou
 ### Camping Villager Changer
 This lets you modify or remove the currently visiting campground villager from your town.
 
-### Shop Unlocker🔴
-This lets you unlock any shop from the main street.
+### Shop Unlocker
+This lets you unlock any shop from the main street. It can also change the current state of the nookling store.
 
-### House Editor🔴
-This lets you fully customize the exterior and the interior of your player house! First select the player, then select if you want to customize the exterior or the interior:
+### House Editor
+This lets you upgrade your house and customize its exterior!
+First select the player, then select one of the following options:
 
 | Option | Description                   |
 | ------ | ----------------------------- |
-| Exterior | You can customize the House Size, the House Style, the House Door Shape, the House Brick, the House Roof, the House Door, the House Fence, the House Pavement and the House Mailbox. Select the one you want to customize and enter the ID for it. |
-| Interior | You can customize the sizes of the different rooms with this. Just select the room you want to use and enter one of the ID's which are given on the top screen! | 
+| Upgrade House | Here you can upgrade your house, the options will vary, depending how far your house is already upgraded. |
+| Finish House | This will upgrade your house to the maximum! Also unlocks the secret storage and the room editor. | 
+| Edit Exterior | This will let you customize the exterior of your house. | 
 
-### Unlock QR Machine🔴
-This lets you unlock/lock the QR Machine inside the tailor shop.
+### Building Mod
+This lets you place, move and remove any public work projects in your town.
+Some Buildings cause issues and are therefore disabled. Face-Cutout-Standees and Design-Stands have a maximum amount to be placed, the plugin will stop you from building too many.
+Here are the [Building ID's](https://raw.githubusercontent.com/RedShyGuy/redshyguy.github.io/master/Building_IDs.txt)
 
-### 100% Mayor Permit🔴
+### Museum Mod
+This lets you finish the museum or clear all donations. Choose the player who will appear as the donator of all the donations.
+
+### 100% Mayor Permit
 This lets you finish your mayor permit instantly.
 
-### Town Acre Editor🔴
+### Town Acre Editor
 This lets you edit your towns acre tiles. Just press onto the tiles and type in a new Acre ID (you can then scroll through the different acre to choose one). 
 Warning Invalid acre-structures can break your save, always make save backups before using this cheat.
+Try not to do any crazy layouts.
 
 ## Movement Codes
 ### Others Can't Push You
 This disables other players being able to push you around.
-### Coordinate Modifier🔴
+
+### Coordinate Modifier
 This lets you move around your player without actually walking. To move around press the `A` Button and one of the Directions of the `DPad`. To modify the speed the player is moving press the Keyboard Symbol on the bottom screen while on the cheat!
-### Moonjump🔴
-This lets you move your player up/down. To move press `L` and `DPadUp`/`DPadDown`.
-### Touch Warp🔴
-This lets you move around your player by tapping onto the Map on the bottom screen.
+
+### Moonjump
+This lets you move your player up/down. To move press `L` and `DPadUp`/`DPadDown`. Other players will see you floating.
+
+### Touch Warp
+This lets you teleport your player to a specific location on your map by tapping onto the map on the bottom screen.
+Only works in town, the mainstreet and on the island.
+
 ### Walk Over Things
 This disables collisions for your player so you can walk over buildings etc. To enable/disable it press `L` + `DPadUp`.
+
 ### Movement Type Changer
 This lets you switch between swimming and walking. To switch press `B` + `L`.
+
 ### Walk Particle Changer
 This lets you change the particles the player is creating while walking. To change the particle effect press `L` + `X` and enter a new Particle ID.
-### Player Teleporter🔴
-This lets you teleport a selected player to your position. To switch between players press `R` + `DPadLeft`. To teleport the player to you press `R` + `DPadRight`.
+Here is a list of the [Particle ID's](https://raw.githubusercontent.com/RedShyGuy/redshyguy.github.io/master/Particle_IDs(1).txt)
+
+### Player Teleporter
+This lets you teleport a selected player to your position. To switch between players press `R` + `DPadLeft`. 
+To teleport the player to you press `R` + `DPadRight`.
+
 ### Visibility Modifier
 This lets you modify your players visibility. To change the visibility press `A` + `L`.
+
 ### Walking Speed Modifier
 This lets you change the walking speed of your player (To change the speed press the Keyboard on the bottom screen while on the cheat and type in a speed value.)
-### Room Warping🔴
+The plugin has a maximum speed to ensure no crashes.
+
+### Room Warping
 This lets you warp to any room you want to. To warp to a room press `L` + `X`.
+Here is a list of all [Room ID's](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/Room-ID's)
+
+### Disable Shovel Knockback
+This disables the knock back of the shovel when hitting something (like rocks). Helpful if you are hitting a money rock.
 
 ## Inventory Codes
-### Text To Item🔴
+### Text To Item
+This lets you spawn in any item you want. It has different ways to do that:
 | Option | Description                   |
 | ------ | ----------------------------- |
-| Write Item in first slot | This lets you spawn an item into the first slot of your inventory by pressing `X` + `DPadRight` and typing in the item ID you want. |
-| Write Item Set to Inventory | This will fill your inventory with a set starting with the ID you type in by pressing `X` + `DPadUp`. For example type in `2117` and the set will be `2117`;`2118`;`2119`;etc.. |
+| Item to first slot | This lets you spawn an item into the first slot of your inventory by pressing `X` + `DPadRight` and typing in the item ID you want. |
+| Item Set to Inventory | This will fill your inventory with a set starting with the ID you type in by pressing `X` + `DPadUp`. For example type in `2117` and the set will be `2117`;`2118`;`2119`;etc.. |
 | Write Item you are standing on | This will write the item your player is standing into the first slot of your inventory by pressing `X` + `DPadDown`. |
 
-### Duplicate Items🔴
+By pressing the keyboard symbol on the cheat you can also search for items via their name! Just enter the name (or a part of the name) and choose the item from a list of results.
+Here is a list of all [Item ID's](https://raw.githubusercontent.com/RedShyGuy/redshyguy.github.io/master/All_ACNL_Items.txt)
+
+### Duplicate Items
 This will duplicate the item that is on your first inventory slot. To duplicate it to the second slot press `R`, to fill your whole inventory with that item press `R` + `X`.
-### Catalog To Pockets🔴
-This lets you spawn any item that is located in the catalog to your inventory. To open the catalog either open it the regular way (through the catalog inside the shop) or by pressing `DPadRight` + `L`. Then select the item you want and press `L` + `Y` to spawn it into your inventory.
+
+### Catalog To Pockets
+This lets you spawn any item that is located in the catalog to your inventory. 
+To open the catalog either open it the regular way (through the catalog inside the shop) or by pressing `DPadRight` + `L`. 
+Then select the item you want and press `L` + `Y` to spawn it into your inventory.
 (Note: The Search Function of the Catalog doesn't work while not in Nooks Shop)
 
-### Chat Text To Item🔴
-This lets you spawn any item you type in the **ACNL Keyboard** into your inventory. To spawn the item, type in the Item ID like the image shows and press `R` + `DPadLeft` (you do not need to send the message).
+This cheat also works in the Camping Ground RV Ordering Catalog and the Happy Home Showcase Ordering Catalog!
 
-![](https://cdn.discordapp.com/attachments/635194808859623444/780833468799385641/Snickerstream_-_17_FPS_24_11_2020_17_32_55.png)
+### Chat Text To Item
+This lets you spawn any item you type in the **ACNL Keyboard** into your inventory. 
+To spawn the item, type in the Item ID and press `R` + `DPadLeft` (you do not need to send the message).
+
+### Clear Inventory
+This removes every item in your inventory. You can not get them back after clearing them.
+
 ### Item Settings
+This enables certain item functions like showing off or eating for all items.
+The following options are available:
+
 | Option | Description                   |
 | ------ | ----------------------------- |
 | Show Off Everything | Lets you show off every item from your inventory, such as trees, tools etc. |
@@ -421,11 +462,13 @@ This lets you spawn any item you type in the **ACNL Keyboard** into your invento
 | Eat Everything | Lets you eat every item from your inventory, such as trees, tools etc. |
 
 ### Save Menu Changer
-This lets you change the menu which appears if you want to save the game. Just change the Menu to one of the given ones or a custom one.
+This lets you change the menu which appears if you want to save the game. 
+Just change the Menu to one of the given ones or a custom one.
 
-### Get Inventory Set🔴
+### Get Inventory Set
 This lets you spawn a Item Set to your inventory, just press on the given sets to spawn it.
-To create a custom Item Set place the Items you want to be in the set into your inventory, then press `Backup Custom Set`. To use the custom Item Set, just go to `Restore Custom Set` and select your wanted custom set.
+To create a custom Item Set place the Items you want to be in the set into your inventory, then press `Backup Custom Set`. 
+To use the custom Item Set, just go to `Restore Custom Set` and select your wanted custom set.
 
 ### Custom Inventory Buttons
 This lets you modify existing inventory options to custom ones. 
@@ -440,6 +483,9 @@ Song List lets you fill/clear your K.K. Song List. The cheat is only usable if a
 
 ### Fill Catalog
 Fill Catalog lets you fill/clear your Catalog. The cheat is only usable if a player is loaded!
+
+### Unlock QR Machine🔴
+This lets you unlock/lock the QR Machine inside the tailor shop.
 
 ### Design Dumper
 | Option | Description                   |
