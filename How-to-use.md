@@ -4,6 +4,8 @@ To open the Cheat-Menu press the `SELECT` Button.
 
 The ID Lists for the different cheats is located [here](https://redshyguy.github.io/ACNL_ID_Lists/).
 
+---
+
 **Quick Search:**
 
 <details>
@@ -132,7 +134,6 @@ The ID Lists for the different cheats is located [here](https://redshyguy.github
 * [Item Slot Dropper](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#item-slot-dropper)
 
 </details>
-
 
 <details>
  <summary>6.3. Tree Codes</summary>
@@ -280,36 +281,38 @@ The ID Lists for the different cheats is located [here](https://redshyguy.github
 <details>
  <summary>13. Default Codes</summary>
 
-* [Set Seed Item Legitimacy](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
-* [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
-* [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
-* [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
-* [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
-* [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
-* [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
-* [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
-* [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
-* [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
-* [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
-* [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
-* [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
-* [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
-* [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
-* [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
-* [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
-* [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
-* [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
-* [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
-* [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
-* [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
-* [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
-* [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
-* [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
-* [Fast Mode](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fast-mode)
+* [Set Seed Item Legitimacy](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#set-seed-item-legitimacy)
+* [Online Drop Lag Remover](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#online-drop-lag-remover)
+* [Change Rockbreak Particle](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#change-rockbreak-particle)
+* [Drop Items Everywhere](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#drop-items-everywhere)
+* [Idle After Tree Shake/Cut](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#idle-after-tree-shake-cut)
+* [Replace Drop Functions](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#replace-drop-functions)
+* [Prevent Particle Crash](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#prevent-particle-crash)
+* [Bypass Game Checks](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#bypass-game-checks)
+* [Disable Non Seed Item Check](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#disable-non-seed-item-check)
+* [Patch Drop Function](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#patch-drop-function)
+* [Fix Invalid Badge Crash](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fix-invalid-badge-crash)
+* [Disable Open Save Menu With Start Button](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#disable-open-save-menu-with-start-button)
+* [Disable Catalog Search Function](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#disable-catalog-search-function)
+* [Fix Invalid Pickup Crash](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fix-invalid-pickup-crash)
+* [Fix Invalid Drop/Plant Crash](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fix-invalid-drop-plant-crash)
+* [Fix Invalid Sprite Crash](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fix-invalid-sprite-crash)
+* [Fix Invalid Give Item Crash](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fix-invalid-give-item-crash)
+* [Fix Invalid Hole Crash](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fix-invalid-hole-crash)
+* [Fix Invalid Item Crash](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fix-invalid-item-crash)
+* [Convert Flower From Seed Item To Normal Item](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#convert-flower-from-seed-item-to-normal-item)
+* [Set Seed Item Names](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#set-seed-item-names)
+* [Set Item Replacement Rules](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#set-item-replacement-rules)
+* [Set Drop Rules](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#set-drop-rules)
+* [Set Plant Rules](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#set-plant-rules)
+* [Fix Particles In Puzzle League](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#fix-particles-in-puzzle-league)
+* [Set Custom Sprites For Pro Designs](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#set-custom-sprites-for-pro-designs)
 
 </details>
 
 * [Plugin Settings](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#plugin-settings)
+
+---
 
 ## Save Codes
 ### Town Name Changer🔴
