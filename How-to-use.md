@@ -71,6 +71,8 @@ This lets you edit your towns acre tiles. Just press onto the tiles and type in 
 Warning Invalid acre-structures can break your save, always make save backups before using this cheat.
 Try not to do any crazy layouts.
 
+---
+
 ## Movement Codes
 ### Others Can't Push You
 This disables other players being able to push you around.
@@ -112,6 +114,8 @@ Here is a list of all [Room ID's](https://github.com/RedShyGuy/Vapecord-ACNL-Plu
 
 ### Disable Shovel Knockback
 This disables the knock back of the shovel when hitting something (like rocks). Helpful if you are hitting a money rock.
+
+---
 
 ## Inventory Codes
 ### Text To Item
@@ -163,64 +167,139 @@ To create a custom Item Set place the Items you want to be in the set into your 
 To use the custom Item Set, just go to `Restore Custom Set` and select your wanted custom set.
 
 ### Custom Inventory Buttons
-This lets you modify existing inventory options to custom ones. 
-- `Item Button 1` will replace the "Take Medicine" Button
-- `Item Button 2` will replace the "Release" Button
-- `Outfit Button 1` will replace the "Remove Wet Suit" Button
+This lets you add new custom options to your items. 
+Just press on an item to see the new options.
+
+Following options are available:
+
+| Option | Description                   |
+| ------ | ----------------------------- |
+| Duplicate  | Lets you duplicate the item to the next slot |
+| Wrap It! | Lets you wrap any item to gifts |
+| Put in Storage | Lets you put the item into your locker |
+| Pay Debt | Lets you pay your debt directly with the bells in your inventory |
+
+---
 
 ## Player Codes
 
-### Song List
-Song List lets you fill/clear your K.K. Song List. The cheat is only usable if a player is loaded!
+### Player Info
+This displays a few informations about your player, like your current coordinates, room, item standing on, etc.
+Usually for debugging purposes used.
 
-### Fill Catalog
-Fill Catalog lets you fill/clear your Catalog. The cheat is only usable if a player is loaded!
+### Player Neck Position
+This rather useless cheat allows you to move around the neck of your player.
 
-### Unlock QR Machine🔴
-This lets you unlock/lock the QR Machine inside the tailor shop.
+### Custom Hair&Eye Colors
+This allows you to have custom hair and eye colors!
+By pressing the keyboard symbol on the cheat you get following options:
 
-### Design Dumper
 | Option | Description                   |
 | ------ | ----------------------------- |
-| Dump Design | The Design Dumper lets you dump one of your designs to your SD-Card. The cheat is only usable if a player is loaded! To dump a design just select the wanted design and name the dump how you like. |
-| Restore Design | The Design Restorer lets you restore a selected design that is saved on your SD-Card. The cheat is only usable if a player is loaded! To restore a design just select the wanted design (if there is none you did not create one) and it will restore it onto the selected design slot! |
+| Set Hair Color | Set the [RGB Color](https://rgbcolorpicker.com/) you want to edit the hair color |
+| Set Eye Color | Set the [RGB Color](https://rgbcolorpicker.com/) you want to edit the eye color |
+| Save Colors | Lets you save the current colors to a file, the colors will automatically be set again when restarting your game |
 
-### Emotion List
-Emotion List lets you fill/clear your Emotion List. The cheat is only usable if a player is loaded!
-### Encyclopedia List
-The Encyclopedia List lets you fill/clear your Encyclopedia List. The cheat is only usable if a player is loaded!
-### Dream Code Modifier
-The Dream Code Modifier lets you modify your current Dream Code. The cheat is only usable if a player is loaded and if you already have a Dream Code! To enter a new Dream Code just type in all the 12 Digits of the Dream Code. It will not replace your Dream Code!! Other players will see the custom Dream Code in your TPC but it will not function as a new Dream Code!
-### Debug Menu
-The Debug Menu is an unused menu in New Leaf, the correct name is "Census Menu". It is present in the TPC Menu. The cheat is only usable if a player is loaded!
+By pressing R you can randomize the eye and hair color!
+
+### Wear Helmet And Accessory
+This lets you wear helmets and accessories at the same time, make sure to wear the accessory first!
+
+### Player Faint
+This lets you faint your player like when getting stung by a scorpion or tarantula.
+Just press A + R to faint.
+
+### Show Players On The Map
+This will show every player on the map with their respective colors as figures.
+
+### Never Bedhead
+This prevents your hair from getting messy when starting the game after a long time not playing.
+
+## Player Save Codes
+
+### Player Name Changer
+This lets you edit your player name.
+
+### Player Appearance Changer
+This lets you change your players appearance and outfit. Just select the part you want to change and type in the ID!
+Here are all needed ID's:
+- [Hair Style ID's](https://raw.githubusercontent.com/RedShyGuy/ACNL_ID_Lists/master/HairStyles.jpg)
+- [Hair Color ID's](https://raw.githubusercontent.com/RedShyGuy/ACNL_ID_Lists/master/haircolorID.jpg)
+- [Eye Style ID's](https://raw.githubusercontent.com/RedShyGuy/ACNL_ID_Lists/master/Face_Sytles.jpg)
+- [Eye Color ID's](https://raw.githubusercontent.com/RedShyGuy/ACNL_ID_Lists/master/eyecolorID.jpg)
+- [Outfit ID's](https://raw.githubusercontent.com/RedShyGuy/redshyguy.github.io/master/All_ACNL_Items.txt)
+
+### Random Player
+This lets you randomize your outfit or whole players appearance. 
+Just select if you only want to randomize the outfit or randomize the outfit and appearance.
+Your old outfit will be gone when randomizing!
+
+### Player Backup
+This lets you backup your player looks (outfit and appearance) to a file.
+Following options are available:
+
+| Option | Description                   |
+| ------ | ----------------------------- |
+| Backup Player | This lets you backup your players data to the SD-Card. |
+| Restore Player | This lets you restore your backuped player data which is saved on the SD-Card. |
+
+### TPC Message Changer
+This lets you edit your current tpc message. It sounds useless, but it does allow you to enter special symbols and lets you enter way more characters than usually allowed.
 
 ### TPC Settings
+This lets you backup your TPC Picture and restore it afterwards.
+Following options are available:
+
 | Option | Description                   |
 | ------ | ----------------------------- |
-| Dump TPC Picture | The TPC Picture dumper lets you dump a specific TPC Picture to the SD-Card (into `.jpg` picture format). The cheat is only usable if a player is loaded! To dump a TPC Picture just select the wanted player and name the dump how you like (if the player is not loaded it will not create a dump). |
-| Restore TPC Picture | The TPC Picture Restorer lets you restore a selected TPC Picture that is saved on your SD-Card. The cheat is only usable if a player is loaded! To restore a TPC Picture just select the wanted TPC Picture (if there is none you did not create one) and it will restore it onto your TPC Image! |
+| Backup TPC Picture | This lets you backup a specific TPC Picture to the SD-Card (into `.jpg` picture format) (if the player is not loaded it will not create a backup!). |
+| Restore TPC Picture | This lets you restore a selected TPC Picture that is saved on your SD-Card. |
+| Delete File | This lets you delete saved backups of your TPC Pictures to free space if having many of them |
 
-### Name Changer
-The Name Changer lets you change the name of the current player you are using. The cheat is only usable if a player is loaded!
-### Wear Helmet And Accessory
-Wear Helmet And Accessory lets you wear helmets and accessories at the same time, make sure to wear the accessory first!
-### Player Appearance
-Player Appearance lets you change your players appearance and outfit. Just select the part you want to change and type in the ID!
-### Random Player
-Random Player can randomize your outfit and whole players appearance. Just select if you only want to randomize the outfit or randomize the outfit and appearance.
-### Player Backup
+### Design Backup
+This lets you backup your designs.
+Following options are available:
+
 | Option | Description                   |
 | ------ | ----------------------------- |
-| Backup Player | Backup Player lets you dump your players data to the SD-Card. To dump your player just name the dump how you like and it will create the dump for you. |
-| Restore Player | Restore Player lets you restore your dumped player data which is saved on the SD-Card. To restore your player just select the wanted player data you dumped and it will restore it (if there is no dump you did not create one). |
+| Backup Design | This lets you backup one of your designs to your SD-Card. |
+| Restore Design | This lets you restore a selected design that is saved on your SD-Card. |
 
-### Player Loader
-Player Loader lets you load one of your players of your town directly without the need of Saving And Quitting the game. Just select the player you want while you are in your town.
+### Emotion List
+This lets you fill/clear your Emotion List.
+
+### Encyclopedia List
+This lets you fill/clear your Encyclopedia List.
+
+### Dream Code Modifier
+This lets you modify your current Dream Code. The cheat is only usable if a player is loaded and if you already have a Dream Code! To enter a new Dream Code just type in all the 12 Digits of the Dream Code. 
+It will not replace your Dream Code!! Other players will see the custom Dream Code in your TPC but it will not function as a new Dream Code!
+
+### Census Menu
+This lets you unlock the unused menu. It is present in the TPC Menu. It will show you many statistics about your player/town.
+But by default the text is sadly scrapped. I did restore most of the text though. This mod allows you to restore it as well to use the menu properly:
+https://gamebanana.com/mods/522625#FileInfo_1498936
+It does only work for the US Games currently!
+
+### K.K. Song List
+This lets you fill/clear your K.K. Song List.
+
+### Catalog List
+This lets you fill/clear your whole Catalog.
+
+### Unlock QR Machine
+This lets you unlock/lock the QR Machine inside the tailor shop.
+
+---
+
 ## Animation Codes
+
 ### Player Selector
 Player Selector lets you select other players to put animations onto them, drop items from their location and more! To select a player press `DPadRight` + `L` and select the wanted player. To deselect the player press `DPadLeft` + `L`.
+
 ### Anti Animation
 Anti Animations prevents other hackers to teleport you around or put animations onto you.
+
 ### Animation Modifier
 The Animation Modifier lets you modify the current animation of the selected player (selectable through the [Player Selector](https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki/How-to-use#player-selector)). There are several animation modes which you can set with `A` + `DPadRight`. 
 
